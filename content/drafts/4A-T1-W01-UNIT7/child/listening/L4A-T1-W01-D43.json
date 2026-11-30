@@ -1,0 +1,224 @@
+{
+  "course_id": "L4A-T1-W01-D43",
+  "pair_id": "4A-T1-W01-D43",
+  "study_pack": "4A-T1-W01-D43",
+  "course_version": "181f04f8b0307d5e",
+  "title": "四上·第43课｜Unit 7早餐频率问答（听力）",
+  "week": 9,
+  "day": 3,
+  "course_type": "training",
+  "est_minutes": 17,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D43/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "once a week",
+            "twice a week",
+            "every day"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "three times a week",
+            "twice a week",
+            "once a week"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "every day",
+            "once a week",
+            "three times a week"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "twice a week",
+            "every day",
+            "once a week"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 5,
+          "type": "sentence_judge",
+          "display": "I eat bread once a week.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q05.mp3"
+        },
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "She drinks milk twice a week.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "He has sandwiches three times a week.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "I drink soya milk every day.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 9,
+          "type": "question_response",
+          "options": [
+            "Once or twice a week.",
+            "I like soya milk.",
+            "I drink it for breakfast."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "question_response",
+          "options": [
+            "Bread is easy to eat.",
+            "Once or twice a week.",
+            "He is making a sandwich."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q10.mp3"
+        },
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "What does she drink?",
+            "Why does she drink milk?",
+            "How often does she drink milk?"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "They are easy to make.",
+            "Twice or three times a week.",
+            "I have a sandwich."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 13,
+          "type": "dialogue_choice",
+          "options": [
+            "Twice a week.",
+            "Once a week.",
+            "Every day."
+          ],
+          "question_text": "How often does the second speaker have bread?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "dialogue_choice",
+          "options": [
+            "Once a week.",
+            "Twice a week.",
+            "Every day."
+          ],
+          "question_text": "How often does the first speaker's sister drink milk?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "dialogue_choice",
+          "options": [
+            "Three times a week.",
+            "Once a week.",
+            "Twice a week."
+          ],
+          "question_text": "How often does the second speaker have sandwiches?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q15.mp3"
+        },
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "Every day.",
+            "Twice a week.",
+            "Three times a week."
+          ],
+          "question_text": "How often does the brother drink soya milk?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D43/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D43/p01.mp3",
+      "questions": [
+        {
+          "id": 17,
+          "type": "passage_judge",
+          "statement": "The first child eats bread once a week."
+        },
+        {
+          "id": 18,
+          "type": "passage_judge",
+          "statement": "The first child drinks milk twice a week."
+        },
+        {
+          "id": 19,
+          "type": "passage_judge",
+          "statement": "The brother has sandwiches three times a week."
+        },
+        {
+          "id": 20,
+          "type": "passage_judge",
+          "statement": "Both children have a banana every day."
+        }
+      ]
+    }
+  ]
+}

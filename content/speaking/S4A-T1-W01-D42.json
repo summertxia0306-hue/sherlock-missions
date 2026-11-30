@@ -1,0 +1,104 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D42",
+  "pair_id": "4A-T1-W01-D42",
+  "publication_status": "formal",
+  "week": 9,
+  "day": 2,
+  "scope": "4A Unit 7 p55-p59",
+  "difficulty": "L1",
+  "course_id": "S4A-T1-W01-D42",
+  "title": "四上·第42课｜Unit 7最爱的早餐（口语）",
+  "course_type": "training",
+  "est_minutes": 10,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "James is making a sandwich.",
+      "tag": "A主线·p55-p59·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D42/q01.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It is his favourite breakfast.",
+      "tag": "A主线·p55-p59·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D42/q02.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Sandwiches are easy to make.",
+      "tag": "A主线·p55-p59·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D42/q03.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "He has sandwiches twice or three times a week.",
+      "tag": "A主线·p55-p59·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D42/q04.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Baozi is my favourite breakfast.",
+      "tag": "A主线·p55-p59·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D42/q05.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "There are vegetables and meat in them.",
+      "tag": "A主线·p55-p59·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D42/q06.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What is James making?",
+      "expected": "He is making a sandwich.",
+      "hint": "用完整句回答：他正在做一个三明治。",
+      "tag": "C微调·p55-p59·引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D42/q07.mp3",
+      "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p59，不作未掌握结论"
+    },
+    {
+      "type": "qa",
+      "question": "How often does James have sandwiches?",
+      "expected": "He has sandwiches twice or three times a week.",
+      "hint": "用完整句回答：他每周吃两三次三明治。",
+      "tag": "A主线·p55-p59·引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D42/q08.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Why does James like sandwiches?",
+      "expected": "They are healthy and easy to make.",
+      "hint": "用完整句回答：它们健康又容易做。",
+      "tag": "A主线·p55-p59·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D42/q09.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What is Shenshen's favourite breakfast?",
+      "expected": "His favourite breakfast is baozi.",
+      "hint": "用完整句回答：他最喜欢的早餐是包子。",
+      "tag": "A主线·p55-p59·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D42/q10.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

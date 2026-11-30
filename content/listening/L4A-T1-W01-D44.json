@@ -1,0 +1,520 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D44",
+  "pair_id": "4A-T1-W01-D44",
+  "publication_status": "formal",
+  "week": 9,
+  "day": 4,
+  "scope": "4A Unit 7 p55-p61",
+  "difficulty": "L2",
+  "course_id": "L4A-T1-W01-D44",
+  "title": "四上·第44课｜Unit 7最棒的早餐故事（听力）",
+  "course_type": "training",
+  "est_minutes": 21,
+  "scoring": {
+    "per_question": 4,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D44/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "C微调·p55-p61·早餐词汇辨别",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p61，不作未掌握结论",
+          "options": [
+            "breakfast",
+            "energy",
+            "vitamins"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "energy"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p61·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "options": [
+            "protein",
+            "fruit",
+            "juice"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "protein"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p61·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "options": [
+            "vegetable protein",
+            "orange juice",
+            "vitamin D"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "vegetable protein"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p61·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "options": [
+            "sandwiches",
+            "vegetables",
+            "vitamins"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "vitamins"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q04.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p61·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "options": [
+            "a sweet banana",
+            "a healthy drink",
+            "the best breakfast"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "the best breakfast"
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p61·信息对应",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "display": "Mr Baozi and Ms Shaomai give people energy.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Mr Baozi and Ms Shaomai give people energy."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p61·信息对应",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "display": "Ms Egg has a lot of protein and vitamin D.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Ms Egg has a lot of protein and vitamin D."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p61·信息对应",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "display": "Miss Soya Milk has a lot of vitamin D.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "Miss Soya Milk has a lot of vegetable protein."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q08.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p61·信息对应",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "display": "The fruits have many kinds of vitamins.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "The fruits have many kinds of vitamins."
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q09.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p61·信息对应",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "display": "Only Ms Egg is the best breakfast.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "All of the foods are the best breakfasts."
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "C微调·p55-p61·句型与问答对应",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p61，不作未掌握结论",
+          "options": [
+            "Energy.",
+            "Orange juice.",
+            "A menu."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "What do Mr Baozi and Ms Shaomai give people in the story?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p61·句型与问答对应",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Only vegetable protein.",
+            "Orange juice and milk.",
+            "Protein and vitamin D."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "What does Ms Egg have?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q12.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p61·句型与问答对应",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Vitamin D.",
+            "Meat.",
+            "Vegetable protein."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "What does Miss Soya Milk have a lot of?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q13.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p61·句型与问答对应",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "options": [
+            "They make sandwiches.",
+            "They have many kinds of vitamins.",
+            "They drink milk every day."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "Why do the fruits think they are good breakfasts?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q14.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p61·句型与问答对应",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "options": [
+            "All of you are the best.",
+            "Only Ms Egg is the best.",
+            "No food is good for breakfast."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "What does the voice say at the end of the story?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p61·早餐情境与细节",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "question_text": "Who gives people energy in this part of the story?",
+          "options": [
+            "Mr Baozi and Ms Shaomai.",
+            "Ms Egg and the fruits.",
+            "Miss Soya Milk and Ms Egg."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "We give people energy. They like us."
+            ],
+            [
+              "m",
+              "You are Mr Baozi and Ms Shaomai!"
+            ],
+            [
+              "n",
+              "Question: Who gives people energy in this part of the story?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q16.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p61·早餐情境与细节",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "question_text": "Who helps children grow in this dialogue?",
+          "options": [
+            "Mr Baozi.",
+            "Ms Egg.",
+            "Miss Soya Milk."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "I have a lot of protein and vitamin D."
+            ],
+            [
+              "m",
+              "You must be Ms Egg. You help children grow."
+            ],
+            [
+              "n",
+              "Question: Who helps children grow in this dialogue?"
+            ]
+          ],
+          "id": 17,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q17.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p61·早餐情境与细节",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "question_text": "What does Miss Soya Milk have?",
+          "options": [
+            "Many kinds of fruit.",
+            "Meat and vegetables.",
+            "Vegetable protein."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "I have a lot of vegetable protein."
+            ],
+            [
+              "m",
+              "You are Miss Soya Milk. People need it."
+            ],
+            [
+              "n",
+              "Question: What does Miss Soya Milk have?"
+            ]
+          ],
+          "id": 18,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q18.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p61·早餐情境与细节",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "question_text": "What do the fruits have?",
+          "options": [
+            "Many kinds of vitamins.",
+            "Bread and milk.",
+            "Sandwiches and eggs."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "We are sweet and have many kinds of vitamins."
+            ],
+            [
+              "m",
+              "You are the fruits in the story."
+            ],
+            [
+              "n",
+              "Question: What do the fruits have?"
+            ]
+          ],
+          "id": 19,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q19.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p61·早餐情境与细节",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "question_text": "What does the last voice think?",
+          "options": [
+            "Only the fruits are the best.",
+            "Only the drinks are the best.",
+            "All the foods are the best."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "We all think we are the best breakfast."
+            ],
+            [
+              "m",
+              "All of you are the best!"
+            ],
+            [
+              "n",
+              "Question: What does the last voice think?"
+            ]
+          ],
+          "id": 20,
+          "audio": "static/audio/listening/L4A-T1-W01-D44/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p61·短文取证",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "statement": "The foods all think they are the best breakfast.",
+          "answer": "true",
+          "id": 21
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p61·短文取证",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "statement": "Mr Baozi and Ms Shaomai give people energy.",
+          "answer": "true",
+          "id": 22
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p61·短文取证",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "statement": "Ms Egg says she has vegetable protein.",
+          "answer": "false",
+          "id": 23
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p61·短文取证",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "statement": "The fruits say they are sweet.",
+          "answer": "true",
+          "id": 24
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p61·短文取证",
+          "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组",
+          "statement": "The voice says only one food is the best.",
+          "answer": "false",
+          "id": 25
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D44/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "In the story, the foods all think they are the best breakfast. Mr Baozi and Ms Shaomai say they give people energy. Ms Egg says she has protein and vitamin D and helps children grow. Miss Soya Milk says she has vegetable protein. The fruits say they are sweet and have many kinds of vitamins. A voice tells them that all of them are the best."
+        ]
+      ]
+    }
+  ]
+}

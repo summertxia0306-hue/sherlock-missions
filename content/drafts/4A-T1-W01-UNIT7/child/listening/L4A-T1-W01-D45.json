@@ -1,0 +1,266 @@
+{
+  "course_id": "L4A-T1-W01-D45",
+  "pair_id": "4A-T1-W01-D45",
+  "study_pack": "4A-T1-W01-D45",
+  "course_version": "1c0567e6ef956e6e",
+  "title": "四上·第45课｜Unit 7健康早餐调查与综合（听力）",
+  "week": 9,
+  "day": 5,
+  "course_type": "weekly_test",
+  "est_minutes": 25,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D45/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "a breakfast survey",
+            "an autumn outing",
+            "a birthday party"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "once a week",
+            "twice a week",
+            "three times a week"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "twice a week",
+            "every day",
+            "once a week"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "gives people energy",
+            "makes a sandwich",
+            "drinks soya milk"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q04.mp3"
+        },
+        {
+          "id": 5,
+          "type": "word_choice",
+          "options": [
+            "colourful leaves",
+            "high kites",
+            "healthy breakfast"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 1,
+      "questions": [
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "Judy has shaomai twice a week.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "Judy drinks milk once a week.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "Shaomai gives people energy.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q08.mp3"
+        },
+        {
+          "id": 9,
+          "type": "sentence_judge",
+          "display": "Milk has a lot of protein.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "sentence_judge",
+          "display": "The survey asks only about breakfast foods.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "Shaomai.",
+            "Sandwiches.",
+            "Bread."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "Once a week.",
+            "Every day.",
+            "Twice a week."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q12.mp3"
+        },
+        {
+          "id": 13,
+          "type": "question_response",
+          "options": [
+            "It is easy to make.",
+            "It has a lot of protein.",
+            "It gives the menu colour."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "question_response",
+          "options": [
+            "How often do you have breakfast?",
+            "Why is it healthy?",
+            "What do you have for breakfast?"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "question_response",
+          "options": [
+            "Why is it healthy?",
+            "What do you drink?",
+            "How often do you eat it?"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "Bread.",
+            "Shaomai.",
+            "Sandwiches."
+          ],
+          "question_text": "Which food does Judy have twice a week?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q16.mp3"
+        },
+        {
+          "id": 17,
+          "type": "dialogue_choice",
+          "options": [
+            "It is easy to make.",
+            "It has orange juice.",
+            "It gives people energy."
+          ],
+          "question_text": "What reason does the second speaker give?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q17.mp3"
+        },
+        {
+          "id": 18,
+          "type": "dialogue_choice",
+          "options": [
+            "The speaker drinks milk once a week.",
+            "The speaker drinks milk every day.",
+            "The speaker drinks milk twice a week."
+          ],
+          "question_text": "Which sentence reports the second speaker's habit?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q18.mp3"
+        },
+        {
+          "id": 19,
+          "type": "dialogue_choice",
+          "options": [
+            "Judy.",
+            "The brother.",
+            "They both drink it every day."
+          ],
+          "question_text": "Who drinks milk more often?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q19.mp3"
+        },
+        {
+          "id": 20,
+          "type": "dialogue_choice",
+          "options": [
+            "An egg.",
+            "A banana.",
+            "A sandwich."
+          ],
+          "question_text": "What does the second speaker have every day?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D45/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D45/p01.mp3",
+      "questions": [
+        {
+          "id": 21,
+          "type": "passage_judge",
+          "statement": "The class does a healthy breakfast survey."
+        },
+        {
+          "id": 22,
+          "type": "passage_judge",
+          "statement": "Judy has shaomai every day."
+        },
+        {
+          "id": 23,
+          "type": "passage_judge",
+          "statement": "Judy drinks milk every day."
+        },
+        {
+          "id": 24,
+          "type": "passage_judge",
+          "statement": "The other child has an egg and bread every day."
+        },
+        {
+          "id": 25,
+          "type": "passage_judge",
+          "statement": "The reports say nothing about how often people have the foods."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D41",
+  "pair_id": "4A-T1-W01-D41",
+  "publication_status": "formal",
+  "week": 9,
+  "day": 1,
+  "scope": "4A Unit 7 p55-p57",
+  "difficulty": "L1",
+  "course_id": "S4A-T1-W01-D41",
+  "title": "四上·第41课｜Unit 7早餐菜单（口语）",
+  "course_type": "training",
+  "est_minutes": 10,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "I have breakfast every day.",
+      "tag": "A主线·p55-p57·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D41/q01.mp3",
+      "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "I would like bread for breakfast.",
+      "tag": "A主线·p55-p57·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D41/q02.mp3",
+      "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "I would like some orange juice.",
+      "tag": "A主线·p55-p57·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D41/q03.mp3",
+      "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "There are eggs on the menu.",
+      "tag": "A主线·p55-p57·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D41/q04.mp3",
+      "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "I would like a banana.",
+      "tag": "A主线·p55-p57·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D41/q05.mp3",
+      "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "How about you?",
+      "tag": "A主线·p55-p57·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D41/q06.mp3",
+      "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What would you like to eat for breakfast?",
+      "expected": "I would like bread for breakfast.",
+      "hint": "用完整句回答：我早餐想吃面包。",
+      "tag": "C微调·p55-p57·引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D41/q07.mp3",
+      "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p57，不作未掌握结论"
+    },
+    {
+      "type": "qa",
+      "question": "What would you like to drink?",
+      "expected": "I would like some milk.",
+      "hint": "用完整句回答：我想喝一些牛奶。",
+      "tag": "A主线·p55-p57·引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D41/q08.mp3",
+      "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What fruit would you like?",
+      "expected": "I would like a banana.",
+      "hint": "用完整句回答：我想要一根香蕉。",
+      "tag": "A主线·p55-p57·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D41/q09.mp3",
+      "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What drinks are on the menu?",
+      "expected": "The drinks are milk, orange juice and soya milk.",
+      "hint": "用完整句回答：饮品是牛奶、橙汁和豆浆。",
+      "tag": "A主线·p55-p57·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D41/q10.mp3",
+      "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

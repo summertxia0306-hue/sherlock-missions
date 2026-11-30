@@ -1,0 +1,124 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D45",
+  "pair_id": "4A-T1-W01-D45",
+  "publication_status": "formal",
+  "week": 9,
+  "day": 5,
+  "scope": "4A Unit 7 p55-p62",
+  "difficulty": "L3",
+  "course_id": "S4A-T1-W01-D45",
+  "title": "四上·第45课｜Unit 7健康早餐调查与综合（口语）",
+  "course_type": "weekly_review",
+  "est_minutes": 12,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "We do a healthy breakfast survey.",
+      "tag": "A主线·p55-p62·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D45/q01.mp3",
+      "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Judy has shaomai twice a week.",
+      "tag": "A主线·p55-p62·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D45/q02.mp3",
+      "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "She drinks milk every day.",
+      "tag": "A主线·p55-p62·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D45/q03.mp3",
+      "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Shaomai gives people energy.",
+      "tag": "A主线·p55-p62·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D45/q04.mp3",
+      "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Milk has a lot of protein.",
+      "tag": "A主线·p55-p62·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D45/q05.mp3",
+      "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "How often does she drink milk?",
+      "tag": "A主线·p55-p62·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D45/q06.mp3",
+      "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What does Judy have twice a week?",
+      "expected": "She has shaomai twice a week.",
+      "hint": "用完整句回答：她每周吃两次烧卖。",
+      "tag": "C微调·p55-p62·引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D45/q07.mp3",
+      "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p62，不作未掌握结论"
+    },
+    {
+      "type": "qa",
+      "question": "How often does Judy drink milk?",
+      "expected": "She drinks milk every day.",
+      "hint": "用完整句回答：她每天喝牛奶。",
+      "tag": "A主线·p55-p62·引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D45/q08.mp3",
+      "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Why does Judy have shaomai?",
+      "expected": "It gives people energy.",
+      "hint": "用完整句回答：它给人们提供能量。",
+      "tag": "A主线·p55-p62·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D45/q09.mp3",
+      "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Why does Judy say milk is healthy?",
+      "expected": "It has a lot of protein.",
+      "hint": "用完整句回答：它有很多蛋白质。",
+      "tag": "A主线·p55-p62·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D45/q10.mp3",
+      "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What can you ask to find out someone's breakfast foods?",
+      "expected": "What do you have for breakfast?",
+      "hint": "用完整句回答：你早餐吃什么？",
+      "tag": "A主线·p55-p62·引导问答与信息对应",
+      "id": 11,
+      "audio": "static/audio/speaking/S4A-T1-W01-D45/q11.mp3",
+      "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What can you ask to find out how often someone drinks milk?",
+      "expected": "How often do you drink milk?",
+      "hint": "用完整句回答：你多久喝一次牛奶？",
+      "tag": "A主线·p55-p62·引导问答与信息对应",
+      "id": 12,
+      "audio": "static/audio/speaking/S4A-T1-W01-D45/q12.mp3",
+      "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

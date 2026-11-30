@@ -1,0 +1,85 @@
+{
+  "course_id": "S4A-T1-W01-D44",
+  "pair_id": "4A-T1-W01-D44",
+  "study_pack": "4A-T1-W01-D44",
+  "course_version": "8226cbc5478c2faf",
+  "title": "四上·第44课｜Unit 7最棒的早餐故事（口语）",
+  "week": 9,
+  "day": 4,
+  "course_type": "training",
+  "est_minutes": 12,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "The foods all think they are the best breakfast.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D44/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "Baozi gives people energy.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D44/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "An egg has protein and vitamin D.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D44/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "Eggs help children grow.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D44/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "Soya milk has vegetable protein.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D44/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "Fruits have many kinds of vitamins.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D44/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：包子给人们提供能量。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D44/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：她有蛋白质和维生素D。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D44/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：她帮助孩子们成长。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D44/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：它有植物蛋白。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D44/q10.mp3"
+    },
+    {
+      "id": 11,
+      "type": "qa",
+      "hint": "用完整句回答：它们有多种维生素。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D44/q11.mp3"
+    },
+    {
+      "id": 12,
+      "type": "qa",
+      "hint": "用完整句回答：你们全都是最棒的。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D44/q12.mp3"
+    }
+  ]
+}

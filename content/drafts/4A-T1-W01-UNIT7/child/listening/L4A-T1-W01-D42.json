@@ -1,0 +1,224 @@
+{
+  "course_id": "L4A-T1-W01-D42",
+  "pair_id": "4A-T1-W01-D42",
+  "study_pack": "4A-T1-W01-D42",
+  "course_version": "2a58ce67c416adcc",
+  "title": "四上·第42课｜Unit 7最爱的早餐（听力）",
+  "week": 9,
+  "day": 2,
+  "course_type": "training",
+  "est_minutes": 14,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D42/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "some noodles",
+            "an egg",
+            "a sandwich"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "sweet",
+            "healthy",
+            "easy"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "easy to make",
+            "good to eat",
+            "nice to drink"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "vegetables and meat",
+            "bread and milk",
+            "apples and oranges"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 5,
+          "type": "sentence_judge",
+          "display": "James is making a sandwich.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q05.mp3"
+        },
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "Sandwiches are Shenshen's favourite breakfast.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "Shenshen likes baozi.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "James has sandwiches every day.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 9,
+          "type": "question_response",
+          "options": [
+            "He is making a sandwich.",
+            "He is drinking milk.",
+            "He is eating noodles."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "question_response",
+          "options": [
+            "Sandwiches.",
+            "Bread.",
+            "Baozi."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q10.mp3"
+        },
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "They are healthy and easy to make.",
+            "They have many fruits.",
+            "They are hard to make."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "Milk and juice.",
+            "Vegetables and meat.",
+            "Apples and oranges."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 13,
+          "type": "dialogue_choice",
+          "options": [
+            "Making baozi.",
+            "Making a sandwich.",
+            "Drinking soya milk."
+          ],
+          "question_text": "What is James doing now?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "dialogue_choice",
+          "options": [
+            "Twice or three times a week.",
+            "Every day.",
+            "Once a week."
+          ],
+          "question_text": "How often does James have sandwiches?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "dialogue_choice",
+          "options": [
+            "They are sweet fruits.",
+            "They have orange juice.",
+            "They are healthy and easy to make."
+          ],
+          "question_text": "Why does James like sandwiches?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q15.mp3"
+        },
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "Vegetables and meat.",
+            "Eggs and bread.",
+            "Apples and bananas."
+          ],
+          "question_text": "What is in the baozi?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D42/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D42/p01.mp3",
+      "questions": [
+        {
+          "id": 17,
+          "type": "passage_judge",
+          "statement": "Shenshen is making a video call with James."
+        },
+        {
+          "id": 18,
+          "type": "passage_judge",
+          "statement": "James is making noodles."
+        },
+        {
+          "id": 19,
+          "type": "passage_judge",
+          "statement": "James likes sandwiches because they are healthy and easy to make."
+        },
+        {
+          "id": 20,
+          "type": "passage_judge",
+          "statement": "Shenshen's favourite breakfast is bread."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2058 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "generation_status": "READY_TO_GENERATE",
+  "publication_status": "formal",
+  "expected_listening_outputs": 98,
+  "expected_speaking_outputs": 56,
+  "expected_total_outputs": 154,
+  "items": [
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D41/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "breakfast"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "juice"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "banana"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "soya milk"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "I have bread for breakfast."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "I would like some juice."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "There are bananas on the menu."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "I would like sandwiches for breakfast."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "What would you like to drink for breakfast?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "What fruit would you like?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "Would you like some orange juice?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "What would you like to eat for breakfast?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q13.mp3",
+      "clips": [
+        [
+          "f",
+          "What would you like for breakfast?"
+        ],
+        [
+          "m",
+          "I would like bread and milk."
+        ],
+        [
+          "n",
+          "Question: What would the second speaker like to drink?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q14.mp3",
+      "clips": [
+        [
+          "f",
+          "Would you like an apple?"
+        ],
+        [
+          "m",
+          "No, thank you. I would like a banana."
+        ],
+        [
+          "n",
+          "Question: What fruit would the second speaker like?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q15.mp3",
+      "clips": [
+        [
+          "f",
+          "I would like noodles for breakfast. How about you?"
+        ],
+        [
+          "m",
+          "I would like eggs and bread."
+        ],
+        [
+          "n",
+          "Question: What would the second speaker like to eat?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D41/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "What drinks are on the menu?"
+        ],
+        [
+          "m",
+          "Orange juice, milk and soya milk."
+        ],
+        [
+          "f",
+          "I would like soya milk, please."
+        ],
+        [
+          "n",
+          "Question: Which drink does the first speaker choose?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D41",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D41/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "Two friends look at a breakfast menu. There are noodles, eggs, bread and sandwiches. There are three drinks: orange juice, milk and soya milk. One friend would like bread and milk. The other would like noodles and orange juice. Both friends would like a banana."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D42/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "a sandwich"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "healthy"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "easy to make"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "vegetables and meat"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "James is making a sandwich."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "Sandwiches are James's favourite breakfast."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "Shenshen likes baozi."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "James has sandwiches twice or three times a week."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "What is James making?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "What is Shenshen's favourite breakfast?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "Why does James like sandwiches?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "What is in Shenshen's favourite baozi?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q13.mp3",
+      "clips": [
+        [
+          "f",
+          "Hi, James. Is that a sandwich?"
+        ],
+        [
+          "m",
+          "Yes, I am making a sandwich. It is my favourite breakfast."
+        ],
+        [
+          "n",
+          "Question: What is James doing now?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q14.mp3",
+      "clips": [
+        [
+          "f",
+          "How often do you have sandwiches, James?"
+        ],
+        [
+          "m",
+          "Twice or three times a week."
+        ],
+        [
+          "n",
+          "Question: How often does James have sandwiches?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q15.mp3",
+      "clips": [
+        [
+          "f",
+          "Why do you like sandwiches, James?"
+        ],
+        [
+          "m",
+          "They are healthy and easy to make."
+        ],
+        [
+          "n",
+          "Question: Why does James like sandwiches?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D42/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "Baozi is my favourite breakfast."
+        ],
+        [
+          "m",
+          "What is in it?"
+        ],
+        [
+          "f",
+          "There are vegetables and meat in it."
+        ],
+        [
+          "n",
+          "Question: What is in the baozi?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D42",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D42/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "Shenshen is making a video call with James. James is making a sandwich. Sandwiches are his favourite breakfast. He has them twice or three times a week. He thinks they are healthy and easy to make. Shenshen likes baozi best. There are vegetables and meat in his favourite baozi. They talk about their favourite breakfasts."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D43/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "once a week"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "twice a week"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "three times a week"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "every day"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "I eat bread once a week."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "She drinks milk every day."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "He has sandwiches three times a week."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "I drink soya milk once or twice a week."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "How often do you drink soya milk?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "How often does James eat bread for breakfast?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "She drinks milk every day. Which question asks about how often?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "How often do you have sandwiches?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q13.mp3",
+      "clips": [
+        [
+          "f",
+          "Do you have bread for breakfast every day?"
+        ],
+        [
+          "m",
+          "No. I have it once a week."
+        ],
+        [
+          "n",
+          "Question: How often does the second speaker have bread?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q14.mp3",
+      "clips": [
+        [
+          "f",
+          "My sister drinks milk every day."
+        ],
+        [
+          "m",
+          "How often do you drink milk?"
+        ],
+        [
+          "f",
+          "Twice a week."
+        ],
+        [
+          "n",
+          "Question: How often does the first speaker's sister drink milk?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q15.mp3",
+      "clips": [
+        [
+          "f",
+          "How often do you have sandwiches?"
+        ],
+        [
+          "m",
+          "Three times a week. How about you?"
+        ],
+        [
+          "f",
+          "Once a week."
+        ],
+        [
+          "n",
+          "Question: How often does the second speaker have sandwiches?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D43/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "How often does your brother drink soya milk?"
+        ],
+        [
+          "m",
+          "He drinks it twice a week. I drink it every day."
+        ],
+        [
+          "n",
+          "Question: How often does the brother drink soya milk?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D43",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D43/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "In this breakfast survey, one child eats bread once a week and drinks milk every day. The child's brother has sandwiches three times a week. He drinks soya milk twice a week. They both like bananas, but only the first child has a banana every day."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D44/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "energy"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "protein"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "vegetable protein"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "vitamins"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "the best breakfast"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "Mr Baozi and Ms Shaomai give people energy."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "Ms Egg has a lot of protein and vitamin D."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "Miss Soya Milk has a lot of vegetable protein."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "The fruits have many kinds of vitamins."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "All of the foods are the best breakfasts."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "What do Mr Baozi and Ms Shaomai give people in the story?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "What does Ms Egg have?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q13.mp3",
+      "clips": [
+        [
+          "n",
+          "What does Miss Soya Milk have a lot of?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q14.mp3",
+      "clips": [
+        [
+          "n",
+          "Why do the fruits think they are good breakfasts?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q15.mp3",
+      "clips": [
+        [
+          "n",
+          "What does the voice say at the end of the story?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "We give people energy. They like us."
+        ],
+        [
+          "m",
+          "You are Mr Baozi and Ms Shaomai!"
+        ],
+        [
+          "n",
+          "Question: Who gives people energy in this part of the story?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_17",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q17.mp3",
+      "clips": [
+        [
+          "f",
+          "I have a lot of protein and vitamin D."
+        ],
+        [
+          "m",
+          "You must be Ms Egg. You help children grow."
+        ],
+        [
+          "n",
+          "Question: Who helps children grow in this dialogue?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_18",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q18.mp3",
+      "clips": [
+        [
+          "f",
+          "I have a lot of vegetable protein."
+        ],
+        [
+          "m",
+          "You are Miss Soya Milk. People need it."
+        ],
+        [
+          "n",
+          "Question: What does Miss Soya Milk have?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_19",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q19.mp3",
+      "clips": [
+        [
+          "f",
+          "We are sweet and have many kinds of vitamins."
+        ],
+        [
+          "m",
+          "You are the fruits in the story."
+        ],
+        [
+          "n",
+          "Question: What do the fruits have?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "question_20",
+      "path": "static/audio/listening/L4A-T1-W01-D44/q20.mp3",
+      "clips": [
+        [
+          "f",
+          "We all think we are the best breakfast."
+        ],
+        [
+          "m",
+          "All of you are the best!"
+        ],
+        [
+          "n",
+          "Question: What does the last voice think?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D44",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D44/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "In the story, the foods all think they are the best breakfast. Mr Baozi and Ms Shaomai say they give people energy. Ms Egg says she has protein and vitamin D and helps children grow. Miss Soya Milk says she has vegetable protein. The fruits say they are sweet and have many kinds of vitamins. A voice tells them that all of them are the best."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D45/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "a breakfast survey"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "twice a week"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "every day"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "gives people energy"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "healthy breakfast"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "Judy has shaomai twice a week."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "Judy drinks milk every day."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "Shaomai gives people energy."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "Milk has a lot of protein."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "The survey asks what people have, how often and why."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "What does Judy have twice a week in the survey?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "How often does Judy drink milk?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q13.mp3",
+      "clips": [
+        [
+          "n",
+          "Why does Judy say milk is healthy?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q14.mp3",
+      "clips": [
+        [
+          "n",
+          "You want to know the food in someone's breakfast. What can you ask?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q15.mp3",
+      "clips": [
+        [
+          "n",
+          "You want to know the reason a food is healthy. What can you ask?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "What do you have for breakfast, Judy?"
+        ],
+        [
+          "m",
+          "I have shaomai twice a week and milk every day."
+        ],
+        [
+          "n",
+          "Question: Which food does Judy have twice a week?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_17",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q17.mp3",
+      "clips": [
+        [
+          "f",
+          "Why do you have shaomai for breakfast?"
+        ],
+        [
+          "m",
+          "It gives people energy."
+        ],
+        [
+          "n",
+          "Question: What reason does the second speaker give?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_18",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q18.mp3",
+      "clips": [
+        [
+          "f",
+          "How often do you drink milk?"
+        ],
+        [
+          "m",
+          "Every day. It has a lot of protein."
+        ],
+        [
+          "n",
+          "Question: Which sentence reports the second speaker's habit?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_19",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q19.mp3",
+      "clips": [
+        [
+          "f",
+          "Judy drinks milk every day."
+        ],
+        [
+          "m",
+          "My brother drinks it twice a week."
+        ],
+        [
+          "n",
+          "Question: Who drinks milk more often?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "question_20",
+      "path": "static/audio/listening/L4A-T1-W01-D45/q20.mp3",
+      "clips": [
+        [
+          "f",
+          "What do you have for breakfast?"
+        ],
+        [
+          "m",
+          "I have an egg and bread."
+        ],
+        [
+          "f",
+          "How often do you have an egg?"
+        ],
+        [
+          "m",
+          "Every day."
+        ],
+        [
+          "n",
+          "Question: What does the second speaker have every day?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D45",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D45/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "The class does a healthy breakfast survey. Judy has shaomai twice a week because it gives people energy. She drinks milk every day because it has a lot of protein. Another child has an egg and bread every day. The child says eggs help children grow. In their reports, the students say what people have, how often they have it and why it is healthy."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D41",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D41/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "I have breakfast every day."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D41",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D41/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "I would like bread for breakfast."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D41",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D41/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "I would like some orange juice."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D41",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D41/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "There are eggs on the menu."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D41",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D41/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "I would like a banana."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D41",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D41/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "How about you?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D41",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D41/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "What would you like to eat for breakfast?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D41",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D41/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "What would you like to drink?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D41",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D41/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "What fruit would you like?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D41",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D41/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "What drinks are on the menu?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D42",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D42/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "James is making a sandwich."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D42",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D42/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "It is his favourite breakfast."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D42",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D42/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "Sandwiches are easy to make."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D42",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D42/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "He has sandwiches twice or three times a week."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D42",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D42/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "Baozi is my favourite breakfast."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D42",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D42/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "There are vegetables and meat in them."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D42",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D42/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "What is James making?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D42",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D42/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "How often does James have sandwiches?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D42",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D42/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "Why does James like sandwiches?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D42",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D42/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "What is Shenshen's favourite breakfast?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D43",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D43/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "How often do you have sandwiches?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D43",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D43/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "I have sandwiches twice a week."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D43",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D43/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "How often does James eat bread?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D43",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D43/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "He eats bread once or twice a week."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D43",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D43/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "She drinks milk every day."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D43",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D43/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "He drinks soya milk three times a week."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D43",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D43/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "How often do you eat bread?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D43",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D43/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "How often do you drink milk?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D43",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D43/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "How often does she have sandwiches?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D43",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D43/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "How often does he drink soya milk?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D43",
+      "kind": "question_11_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D43/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "What can you ask to find out how often someone drinks milk?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D43",
+      "kind": "question_12_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D43/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "How often does James eat bread for breakfast?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D44",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D44/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "The foods all think they are the best breakfast."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D44",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D44/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "Baozi gives people energy."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D44",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D44/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "An egg has protein and vitamin D."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D44",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D44/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "Eggs help children grow."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D44",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D44/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "Soya milk has vegetable protein."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D44",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D44/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "Fruits have many kinds of vitamins."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D44",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D44/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "What does baozi give people in the story?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D44",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D44/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "What does Ms Egg have?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D44",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D44/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "Who does Ms Egg help?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D44",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D44/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "What does soya milk have?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D44",
+      "kind": "question_11_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D44/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "What do the fruits have?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D44",
+      "kind": "question_12_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D44/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "What does the voice say to all the foods?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D45",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D45/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "We do a healthy breakfast survey."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D45",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D45/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "Judy has shaomai twice a week."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D45",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D45/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "She drinks milk every day."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D45",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D45/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "Shaomai gives people energy."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D45",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D45/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "Milk has a lot of protein."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D45",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D45/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "How often does she drink milk?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D45",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D45/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "What does Judy have twice a week?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D45",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D45/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "How often does Judy drink milk?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D45",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D45/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "Why does Judy have shaomai?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D45",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D45/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "Why does Judy say milk is healthy?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D45",
+      "kind": "question_11_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D45/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "What can you ask to find out someone's breakfast foods?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D45",
+      "kind": "question_12_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D45/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "What can you ask to find out how often someone drinks milk?"
+        ]
+      ]
+    }
+  ]
+}

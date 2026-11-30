@@ -1,0 +1,439 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D43",
+  "pair_id": "4A-T1-W01-D43",
+  "publication_status": "formal",
+  "week": 9,
+  "day": 3,
+  "scope": "4A Unit 7 p55-p59",
+  "difficulty": "L2",
+  "course_id": "L4A-T1-W01-D43",
+  "title": "四上·第43课｜Unit 7早餐频率问答（听力）",
+  "course_type": "training",
+  "est_minutes": 17,
+  "scoring": {
+    "per_question": 5,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D43/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "C微调·p55-p59·早餐词汇辨别",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p59，不作未掌握结论",
+          "options": [
+            "once a week",
+            "twice a week",
+            "every day"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "once a week"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p59·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "options": [
+            "three times a week",
+            "twice a week",
+            "once a week"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "twice a week"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p59·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "options": [
+            "every day",
+            "once a week",
+            "three times a week"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "three times a week"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p59·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "options": [
+            "twice a week",
+            "every day",
+            "once a week"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "every day"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p59·信息对应",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "display": "I eat bread once a week.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "I eat bread once a week."
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q05.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p59·信息对应",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "display": "She drinks milk twice a week.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "She drinks milk every day."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p59·信息对应",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "display": "He has sandwiches three times a week.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "He has sandwiches three times a week."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p59·信息对应",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "display": "I drink soya milk every day.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "I drink soya milk once or twice a week."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "C微调·p55-p59·句型与问答对应",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p59，不作未掌握结论",
+          "options": [
+            "Once or twice a week.",
+            "I like soya milk.",
+            "I drink it for breakfast."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "How often do you drink soya milk?"
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q09.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p59·句型与问答对应",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Bread is easy to eat.",
+            "Once or twice a week.",
+            "He is making a sandwich."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "How often does James eat bread for breakfast?"
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q10.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p59·句型与问答对应",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "options": [
+            "What does she drink?",
+            "Why does she drink milk?",
+            "How often does she drink milk?"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "She drinks milk every day. Which question asks about how often?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p59·句型与问答对应",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "options": [
+            "They are easy to make.",
+            "Twice or three times a week.",
+            "I have a sandwich."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "How often do you have sandwiches?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p59·早餐情境与细节",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "question_text": "How often does the second speaker have bread?",
+          "options": [
+            "Twice a week.",
+            "Once a week.",
+            "Every day."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "Do you have bread for breakfast every day?"
+            ],
+            [
+              "m",
+              "No. I have it once a week."
+            ],
+            [
+              "n",
+              "Question: How often does the second speaker have bread?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q13.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p59·早餐情境与细节",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "question_text": "How often does the first speaker's sister drink milk?",
+          "options": [
+            "Once a week.",
+            "Twice a week.",
+            "Every day."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "My sister drinks milk every day."
+            ],
+            [
+              "m",
+              "How often do you drink milk?"
+            ],
+            [
+              "f",
+              "Twice a week."
+            ],
+            [
+              "n",
+              "Question: How often does the first speaker's sister drink milk?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q14.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p59·早餐情境与细节",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "question_text": "How often does the second speaker have sandwiches?",
+          "options": [
+            "Three times a week.",
+            "Once a week.",
+            "Twice a week."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "How often do you have sandwiches?"
+            ],
+            [
+              "m",
+              "Three times a week. How about you?"
+            ],
+            [
+              "f",
+              "Once a week."
+            ],
+            [
+              "n",
+              "Question: How often does the second speaker have sandwiches?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q15.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p59·早餐情境与细节",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "question_text": "How often does the brother drink soya milk?",
+          "options": [
+            "Every day.",
+            "Twice a week.",
+            "Three times a week."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "How often does your brother drink soya milk?"
+            ],
+            [
+              "m",
+              "He drinks it twice a week. I drink it every day."
+            ],
+            [
+              "n",
+              "Question: How often does the brother drink soya milk?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D43/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p59·短文取证",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "statement": "The first child eats bread once a week.",
+          "answer": "true",
+          "id": 17
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p59·短文取证",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "statement": "The first child drinks milk twice a week.",
+          "answer": "false",
+          "id": 18
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p59·短文取证",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "statement": "The brother has sandwiches three times a week.",
+          "answer": "true",
+          "id": 19
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p59·短文取证",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "statement": "Both children have a banana every day.",
+          "answer": "false",
+          "id": 20
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D43/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "In this breakfast survey, one child eats bread once a week and drinks milk every day. The child's brother has sandwiches three times a week. He drinks soya milk twice a week. They both like bananas, but only the first child has a banana every day."
+        ]
+      ]
+    }
+  ]
+}

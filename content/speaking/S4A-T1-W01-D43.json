@@ -1,0 +1,124 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D43",
+  "pair_id": "4A-T1-W01-D43",
+  "publication_status": "formal",
+  "week": 9,
+  "day": 3,
+  "scope": "4A Unit 7 p55-p59",
+  "difficulty": "L2",
+  "course_id": "S4A-T1-W01-D43",
+  "title": "四上·第43课｜Unit 7早餐频率问答（口语）",
+  "course_type": "training",
+  "est_minutes": 12,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "How often do you have sandwiches?",
+      "tag": "A主线·p55-p59·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D43/q01.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "I have sandwiches twice a week.",
+      "tag": "A主线·p55-p59·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D43/q02.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "How often does James eat bread?",
+      "tag": "A主线·p55-p59·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D43/q03.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "He eats bread once or twice a week.",
+      "tag": "A主线·p55-p59·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D43/q04.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "She drinks milk every day.",
+      "tag": "A主线·p55-p59·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D43/q05.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "He drinks soya milk three times a week.",
+      "tag": "A主线·p55-p59·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D43/q06.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "How often do you eat bread?",
+      "expected": "I eat bread once a week.",
+      "hint": "用完整句回答：我每周吃一次面包。",
+      "tag": "C微调·p55-p59·引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D43/q07.mp3",
+      "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p59，不作未掌握结论"
+    },
+    {
+      "type": "qa",
+      "question": "How often do you drink milk?",
+      "expected": "I drink milk every day.",
+      "hint": "用完整句回答：我每天喝牛奶。",
+      "tag": "A主线·p55-p59·引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D43/q08.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "How often does she have sandwiches?",
+      "expected": "She has sandwiches twice a week.",
+      "hint": "用完整句回答：她每周吃两次三明治。",
+      "tag": "A主线·p55-p59·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D43/q09.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "How often does he drink soya milk?",
+      "expected": "He drinks soya milk three times a week.",
+      "hint": "用完整句回答：他每周喝三次豆浆。",
+      "tag": "A主线·p55-p59·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D43/q10.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What can you ask to find out how often someone drinks milk?",
+      "expected": "How often do you drink milk?",
+      "hint": "用完整句回答：你多久喝一次牛奶？",
+      "tag": "A主线·p55-p59·引导问答与信息对应",
+      "id": 11,
+      "audio": "static/audio/speaking/S4A-T1-W01-D43/q11.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "How often does James eat bread for breakfast?",
+      "expected": "He eats bread once or twice a week.",
+      "hint": "用完整句回答：他每周吃一两次面包。",
+      "tag": "A主线·p55-p59·引导问答与信息对应",
+      "id": 12,
+      "audio": "static/audio/speaking/S4A-T1-W01-D43/q12.mp3",
+      "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

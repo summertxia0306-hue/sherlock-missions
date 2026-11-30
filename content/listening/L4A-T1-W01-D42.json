@@ -1,0 +1,435 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D42",
+  "pair_id": "4A-T1-W01-D42",
+  "publication_status": "formal",
+  "week": 9,
+  "day": 2,
+  "scope": "4A Unit 7 p55-p59",
+  "difficulty": "L1",
+  "course_id": "L4A-T1-W01-D42",
+  "title": "四上·第42课｜Unit 7最爱的早餐（听力）",
+  "course_type": "training",
+  "est_minutes": 14,
+  "scoring": {
+    "per_question": 5,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D42/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "C微调·p55-p59·早餐词汇辨别",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p59，不作未掌握结论",
+          "options": [
+            "some noodles",
+            "an egg",
+            "a sandwich"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "a sandwich"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p59·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "options": [
+            "sweet",
+            "healthy",
+            "easy"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "healthy"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p59·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "options": [
+            "easy to make",
+            "good to eat",
+            "nice to drink"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "easy to make"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p59·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "options": [
+            "vegetables and meat",
+            "bread and milk",
+            "apples and oranges"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "vegetables and meat"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p59·信息对应",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "display": "James is making a sandwich.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "James is making a sandwich."
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q05.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p59·信息对应",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "display": "Sandwiches are Shenshen's favourite breakfast.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "Sandwiches are James's favourite breakfast."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p59·信息对应",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "display": "Shenshen likes baozi.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Shenshen likes baozi."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p59·信息对应",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "display": "James has sandwiches every day.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "James has sandwiches twice or three times a week."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "C微调·p55-p59·句型与问答对应",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p59，不作未掌握结论",
+          "options": [
+            "He is making a sandwich.",
+            "He is drinking milk.",
+            "He is eating noodles."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "What is James making?"
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q09.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p59·句型与问答对应",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Sandwiches.",
+            "Bread.",
+            "Baozi."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "What is Shenshen's favourite breakfast?"
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q10.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p59·句型与问答对应",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "options": [
+            "They are healthy and easy to make.",
+            "They have many fruits.",
+            "They are hard to make."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "Why does James like sandwiches?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p59·句型与问答对应",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Milk and juice.",
+            "Vegetables and meat.",
+            "Apples and oranges."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "What is in Shenshen's favourite baozi?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p59·早餐情境与细节",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "question_text": "What is James doing now?",
+          "options": [
+            "Making baozi.",
+            "Making a sandwich.",
+            "Drinking soya milk."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "Hi, James. Is that a sandwich?"
+            ],
+            [
+              "m",
+              "Yes, I am making a sandwich. It is my favourite breakfast."
+            ],
+            [
+              "n",
+              "Question: What is James doing now?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q13.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p59·早餐情境与细节",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "question_text": "How often does James have sandwiches?",
+          "options": [
+            "Twice or three times a week.",
+            "Every day.",
+            "Once a week."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "How often do you have sandwiches, James?"
+            ],
+            [
+              "m",
+              "Twice or three times a week."
+            ],
+            [
+              "n",
+              "Question: How often does James have sandwiches?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q14.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p59·早餐情境与细节",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "question_text": "Why does James like sandwiches?",
+          "options": [
+            "They are sweet fruits.",
+            "They have orange juice.",
+            "They are healthy and easy to make."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "Why do you like sandwiches, James?"
+            ],
+            [
+              "m",
+              "They are healthy and easy to make."
+            ],
+            [
+              "n",
+              "Question: Why does James like sandwiches?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q15.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p59·早餐情境与细节",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "question_text": "What is in the baozi?",
+          "options": [
+            "Vegetables and meat.",
+            "Eggs and bread.",
+            "Apples and bananas."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "Baozi is my favourite breakfast."
+            ],
+            [
+              "m",
+              "What is in it?"
+            ],
+            [
+              "f",
+              "There are vegetables and meat in it."
+            ],
+            [
+              "n",
+              "Question: What is in the baozi?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D42/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p59·短文取证",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "statement": "Shenshen is making a video call with James.",
+          "answer": "true",
+          "id": 17
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p59·短文取证",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "statement": "James is making noodles.",
+          "answer": "false",
+          "id": 18
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p59·短文取证",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "statement": "James likes sandwiches because they are healthy and easy to make.",
+          "answer": "true",
+          "id": 19
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p59·短文取证",
+          "parent_note": "确认版教材p55-p59主线或不增加新知识的同语境受控重组",
+          "statement": "Shenshen's favourite breakfast is bread.",
+          "answer": "false",
+          "id": 20
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D42/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "Shenshen is making a video call with James. James is making a sandwich. Sandwiches are his favourite breakfast. He has them twice or three times a week. He thinks they are healthy and easy to make. Shenshen likes baozi best. There are vegetables and meat in his favourite baozi. They talk about their favourite breakfasts."
+        ]
+      ]
+    }
+  ]
+}

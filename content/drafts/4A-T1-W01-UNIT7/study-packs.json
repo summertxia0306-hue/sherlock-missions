@@ -1,0 +1,53 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "publication_status": "formal",
+  "visible": true,
+  "authority_note": "父JSON为唯一活动源",
+  "study_packs": [
+    {
+      "lesson": 41,
+      "pair_id": "4A-T1-W01-D41",
+      "study_pack": "4A-T1-W01-D41",
+      "textbook_scope": "4A Unit 7 p55-p57",
+      "planned_difficulty": "L1",
+      "listening_course_id": "L4A-T1-W01-D41",
+      "speaking_course_id": "S4A-T1-W01-D41"
+    },
+    {
+      "lesson": 42,
+      "pair_id": "4A-T1-W01-D42",
+      "study_pack": "4A-T1-W01-D42",
+      "textbook_scope": "4A Unit 7 p55-p59",
+      "planned_difficulty": "L1",
+      "listening_course_id": "L4A-T1-W01-D42",
+      "speaking_course_id": "S4A-T1-W01-D42"
+    },
+    {
+      "lesson": 43,
+      "pair_id": "4A-T1-W01-D43",
+      "study_pack": "4A-T1-W01-D43",
+      "textbook_scope": "4A Unit 7 p55-p59",
+      "planned_difficulty": "L2",
+      "listening_course_id": "L4A-T1-W01-D43",
+      "speaking_course_id": "S4A-T1-W01-D43"
+    },
+    {
+      "lesson": 44,
+      "pair_id": "4A-T1-W01-D44",
+      "study_pack": "4A-T1-W01-D44",
+      "textbook_scope": "4A Unit 7 p55-p61",
+      "planned_difficulty": "L2",
+      "listening_course_id": "L4A-T1-W01-D44",
+      "speaking_course_id": "S4A-T1-W01-D44"
+    },
+    {
+      "lesson": 45,
+      "pair_id": "4A-T1-W01-D45",
+      "study_pack": "4A-T1-W01-D45",
+      "textbook_scope": "4A Unit 7 p55-p62",
+      "planned_difficulty": "L3",
+      "listening_course_id": "L4A-T1-W01-D45",
+      "speaking_course_id": "S4A-T1-W01-D45"
+    }
+  ]
+}

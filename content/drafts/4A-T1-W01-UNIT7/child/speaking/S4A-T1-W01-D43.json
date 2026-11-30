@@ -1,0 +1,85 @@
+{
+  "course_id": "S4A-T1-W01-D43",
+  "pair_id": "4A-T1-W01-D43",
+  "study_pack": "4A-T1-W01-D43",
+  "course_version": "9eb483559dd4c0d6",
+  "title": "四上·第43课｜Unit 7早餐频率问答（口语）",
+  "week": 9,
+  "day": 3,
+  "course_type": "training",
+  "est_minutes": 12,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "How often do you have sandwiches?",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D43/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "I have sandwiches twice a week.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D43/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "How often does James eat bread?",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D43/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "He eats bread once or twice a week.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D43/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "She drinks milk every day.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D43/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "He drinks soya milk three times a week.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D43/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：我每周吃一次面包。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D43/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：我每天喝牛奶。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D43/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：她每周吃两次三明治。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D43/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：他每周喝三次豆浆。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D43/q10.mp3"
+    },
+    {
+      "id": 11,
+      "type": "qa",
+      "hint": "用完整句回答：你多久喝一次牛奶？",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D43/q11.mp3"
+    },
+    {
+      "id": 12,
+      "type": "qa",
+      "hint": "用完整句回答：他每周吃一两次面包。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D43/q12.mp3"
+    }
+  ]
+}

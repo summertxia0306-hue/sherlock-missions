@@ -9,9 +9,10 @@ import make_audio_v2 as listening
 import make_audio_speaking as speaking
 
 
-def reuse_narrator_fragments():
+def reuse_narrator_fragments(plan_path=None):
     """Reuse the same voice, rate and exact text already synthesized for listening."""
-    plan_path = Path(listening.ROOT) / "content/drafts/4A-T1-W01-UNIT6/audio-generation-plan.json"
+    if plan_path is None:
+        plan_path = Path(listening.ROOT) / "content/drafts/4A-T1-W01-UNIT6/audio-generation-plan.json"
     plan = json.loads(plan_path.read_text(encoding="utf-8"))
     source_entries = listening.load_manifest()["fragments"]
     destination = Path(speaking.FRAG_DIR)

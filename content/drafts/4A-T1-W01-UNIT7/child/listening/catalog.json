@@ -1,0 +1,57 @@
+[
+  {
+    "course_id": "L4A-T1-W01-D41",
+    "course_version": "2120184fd2bbb9af",
+    "title": "四上·第41课｜Unit 7早餐菜单（听力）",
+    "course_type": "training",
+    "week": 9,
+    "day": 1,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D41",
+    "study_pack": "4A-T1-W01-D41"
+  },
+  {
+    "course_id": "L4A-T1-W01-D42",
+    "course_version": "2a58ce67c416adcc",
+    "title": "四上·第42课｜Unit 7最爱的早餐（听力）",
+    "course_type": "training",
+    "week": 9,
+    "day": 2,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D42",
+    "study_pack": "4A-T1-W01-D42"
+  },
+  {
+    "course_id": "L4A-T1-W01-D43",
+    "course_version": "181f04f8b0307d5e",
+    "title": "四上·第43课｜Unit 7早餐频率问答（听力）",
+    "course_type": "training",
+    "week": 9,
+    "day": 3,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D43",
+    "study_pack": "4A-T1-W01-D43"
+  },
+  {
+    "course_id": "L4A-T1-W01-D44",
+    "course_version": "4f2e0a098f0b5b47",
+    "title": "四上·第44课｜Unit 7最棒的早餐故事（听力）",
+    "course_type": "training",
+    "week": 9,
+    "day": 4,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D44",
+    "study_pack": "4A-T1-W01-D44"
+  },
+  {
+    "course_id": "L4A-T1-W01-D45",
+    "course_version": "1c0567e6ef956e6e",
+    "title": "四上·第45课｜Unit 7健康早餐调查与综合（听力）",
+    "course_type": "weekly_test",
+    "week": 9,
+    "day": 5,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D45",
+    "study_pack": "4A-T1-W01-D45"
+  }
+]

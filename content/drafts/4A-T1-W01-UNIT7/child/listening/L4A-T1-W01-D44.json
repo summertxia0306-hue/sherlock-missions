@@ -1,0 +1,266 @@
+{
+  "course_id": "L4A-T1-W01-D44",
+  "pair_id": "4A-T1-W01-D44",
+  "study_pack": "4A-T1-W01-D44",
+  "course_version": "4f2e0a098f0b5b47",
+  "title": "四上·第44课｜Unit 7最棒的早餐故事（听力）",
+  "week": 9,
+  "day": 4,
+  "course_type": "training",
+  "est_minutes": 21,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D44/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "breakfast",
+            "energy",
+            "vitamins"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "protein",
+            "fruit",
+            "juice"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "vegetable protein",
+            "orange juice",
+            "vitamin D"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "sandwiches",
+            "vegetables",
+            "vitamins"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q04.mp3"
+        },
+        {
+          "id": 5,
+          "type": "word_choice",
+          "options": [
+            "a sweet banana",
+            "a healthy drink",
+            "the best breakfast"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "Mr Baozi and Ms Shaomai give people energy.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "Ms Egg has a lot of protein and vitamin D.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "Miss Soya Milk has a lot of vitamin D.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q08.mp3"
+        },
+        {
+          "id": 9,
+          "type": "sentence_judge",
+          "display": "The fruits have many kinds of vitamins.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "sentence_judge",
+          "display": "Only Ms Egg is the best breakfast.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "Energy.",
+            "Orange juice.",
+            "A menu."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "Only vegetable protein.",
+            "Orange juice and milk.",
+            "Protein and vitamin D."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q12.mp3"
+        },
+        {
+          "id": 13,
+          "type": "question_response",
+          "options": [
+            "Vitamin D.",
+            "Meat.",
+            "Vegetable protein."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "question_response",
+          "options": [
+            "They make sandwiches.",
+            "They have many kinds of vitamins.",
+            "They drink milk every day."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "question_response",
+          "options": [
+            "All of you are the best.",
+            "Only Ms Egg is the best.",
+            "No food is good for breakfast."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "Mr Baozi and Ms Shaomai.",
+            "Ms Egg and the fruits.",
+            "Miss Soya Milk and Ms Egg."
+          ],
+          "question_text": "Who gives people energy in this part of the story?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q16.mp3"
+        },
+        {
+          "id": 17,
+          "type": "dialogue_choice",
+          "options": [
+            "Mr Baozi.",
+            "Ms Egg.",
+            "Miss Soya Milk."
+          ],
+          "question_text": "Who helps children grow in this dialogue?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q17.mp3"
+        },
+        {
+          "id": 18,
+          "type": "dialogue_choice",
+          "options": [
+            "Many kinds of fruit.",
+            "Meat and vegetables.",
+            "Vegetable protein."
+          ],
+          "question_text": "What does Miss Soya Milk have?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q18.mp3"
+        },
+        {
+          "id": 19,
+          "type": "dialogue_choice",
+          "options": [
+            "Many kinds of vitamins.",
+            "Bread and milk.",
+            "Sandwiches and eggs."
+          ],
+          "question_text": "What do the fruits have?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q19.mp3"
+        },
+        {
+          "id": 20,
+          "type": "dialogue_choice",
+          "options": [
+            "Only the fruits are the best.",
+            "Only the drinks are the best.",
+            "All the foods are the best."
+          ],
+          "question_text": "What does the last voice think?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D44/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D44/p01.mp3",
+      "questions": [
+        {
+          "id": 21,
+          "type": "passage_judge",
+          "statement": "The foods all think they are the best breakfast."
+        },
+        {
+          "id": 22,
+          "type": "passage_judge",
+          "statement": "Mr Baozi and Ms Shaomai give people energy."
+        },
+        {
+          "id": 23,
+          "type": "passage_judge",
+          "statement": "Ms Egg says she has vegetable protein."
+        },
+        {
+          "id": 24,
+          "type": "passage_judge",
+          "statement": "The fruits say they are sweet."
+        },
+        {
+          "id": 25,
+          "type": "passage_judge",
+          "statement": "The voice says only one food is the best."
+        }
+      ]
+    }
+  ]
+}

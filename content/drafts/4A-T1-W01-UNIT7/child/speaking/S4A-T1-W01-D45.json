@@ -1,0 +1,85 @@
+{
+  "course_id": "S4A-T1-W01-D45",
+  "pair_id": "4A-T1-W01-D45",
+  "study_pack": "4A-T1-W01-D45",
+  "course_version": "125e27085928801b",
+  "title": "四上·第45课｜Unit 7健康早餐调查与综合（口语）",
+  "week": 9,
+  "day": 5,
+  "course_type": "weekly_review",
+  "est_minutes": 12,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "We do a healthy breakfast survey.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D45/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "Judy has shaomai twice a week.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D45/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "She drinks milk every day.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D45/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "Shaomai gives people energy.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D45/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "Milk has a lot of protein.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D45/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "How often does she drink milk?",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D45/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：她每周吃两次烧卖。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D45/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：她每天喝牛奶。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D45/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：它给人们提供能量。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D45/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：它有很多蛋白质。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D45/q10.mp3"
+    },
+    {
+      "id": 11,
+      "type": "qa",
+      "hint": "用完整句回答：你早餐吃什么？",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D45/q11.mp3"
+    },
+    {
+      "id": 12,
+      "type": "qa",
+      "hint": "用完整句回答：你多久喝一次牛奶？",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D45/q12.mp3"
+    }
+  ]
+}

@@ -1,0 +1,528 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D45",
+  "pair_id": "4A-T1-W01-D45",
+  "publication_status": "formal",
+  "week": 9,
+  "day": 5,
+  "scope": "4A Unit 7 p55-p62",
+  "difficulty": "L3",
+  "course_id": "L4A-T1-W01-D45",
+  "title": "四上·第45课｜Unit 7健康早餐调查与综合（听力）",
+  "course_type": "weekly_test",
+  "est_minutes": 25,
+  "scoring": {
+    "per_question": 4,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D45/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "C微调·p55-p62·早餐词汇辨别",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p62，不作未掌握结论",
+          "options": [
+            "a breakfast survey",
+            "an autumn outing",
+            "a birthday party"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "a breakfast survey"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p62·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "options": [
+            "once a week",
+            "twice a week",
+            "three times a week"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "twice a week"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p62·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "options": [
+            "twice a week",
+            "every day",
+            "once a week"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "every day"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p62·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "options": [
+            "gives people energy",
+            "makes a sandwich",
+            "drinks soya milk"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "gives people energy"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q04.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p62·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "options": [
+            "colourful leaves",
+            "high kites",
+            "healthy breakfast"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "healthy breakfast"
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 1,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p62·信息对应",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "display": "Judy has shaomai twice a week.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Judy has shaomai twice a week."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p62·信息对应",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "display": "Judy drinks milk once a week.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "Judy drinks milk every day."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p62·信息对应",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "display": "Shaomai gives people energy.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Shaomai gives people energy."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q08.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p62·信息对应",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "display": "Milk has a lot of protein.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Milk has a lot of protein."
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q09.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p62·信息对应",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "display": "The survey asks only about breakfast foods.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "The survey asks what people have, how often and why."
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "C微调·p55-p62·句型与问答对应",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p62，不作未掌握结论",
+          "options": [
+            "Shaomai.",
+            "Sandwiches.",
+            "Bread."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "What does Judy have twice a week in the survey?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p62·句型与问答对应",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Once a week.",
+            "Every day.",
+            "Twice a week."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "How often does Judy drink milk?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q12.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p62·句型与问答对应",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "options": [
+            "It is easy to make.",
+            "It has a lot of protein.",
+            "It gives the menu colour."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "Why does Judy say milk is healthy?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q13.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p62·句型与问答对应",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "options": [
+            "How often do you have breakfast?",
+            "Why is it healthy?",
+            "What do you have for breakfast?"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "You want to know the food in someone's breakfast. What can you ask?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q14.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p62·句型与问答对应",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Why is it healthy?",
+            "What do you drink?",
+            "How often do you eat it?"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "You want to know the reason a food is healthy. What can you ask?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p62·早餐情境与细节",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "question_text": "Which food does Judy have twice a week?",
+          "options": [
+            "Bread.",
+            "Shaomai.",
+            "Sandwiches."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "What do you have for breakfast, Judy?"
+            ],
+            [
+              "m",
+              "I have shaomai twice a week and milk every day."
+            ],
+            [
+              "n",
+              "Question: Which food does Judy have twice a week?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q16.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p62·早餐情境与细节",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "question_text": "What reason does the second speaker give?",
+          "options": [
+            "It is easy to make.",
+            "It has orange juice.",
+            "It gives people energy."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "Why do you have shaomai for breakfast?"
+            ],
+            [
+              "m",
+              "It gives people energy."
+            ],
+            [
+              "n",
+              "Question: What reason does the second speaker give?"
+            ]
+          ],
+          "id": 17,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q17.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p62·早餐情境与细节",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "question_text": "Which sentence reports the second speaker's habit?",
+          "options": [
+            "The speaker drinks milk once a week.",
+            "The speaker drinks milk every day.",
+            "The speaker drinks milk twice a week."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "How often do you drink milk?"
+            ],
+            [
+              "m",
+              "Every day. It has a lot of protein."
+            ],
+            [
+              "n",
+              "Question: Which sentence reports the second speaker's habit?"
+            ]
+          ],
+          "id": 18,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q18.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p62·早餐情境与细节",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "question_text": "Who drinks milk more often?",
+          "options": [
+            "Judy.",
+            "The brother.",
+            "They both drink it every day."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "Judy drinks milk every day."
+            ],
+            [
+              "m",
+              "My brother drinks it twice a week."
+            ],
+            [
+              "n",
+              "Question: Who drinks milk more often?"
+            ]
+          ],
+          "id": 19,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q19.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p62·早餐情境与细节",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "question_text": "What does the second speaker have every day?",
+          "options": [
+            "An egg.",
+            "A banana.",
+            "A sandwich."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "What do you have for breakfast?"
+            ],
+            [
+              "m",
+              "I have an egg and bread."
+            ],
+            [
+              "f",
+              "How often do you have an egg?"
+            ],
+            [
+              "m",
+              "Every day."
+            ],
+            [
+              "n",
+              "Question: What does the second speaker have every day?"
+            ]
+          ],
+          "id": 20,
+          "audio": "static/audio/listening/L4A-T1-W01-D45/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p62·短文取证",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "statement": "The class does a healthy breakfast survey.",
+          "answer": "true",
+          "id": 21
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p62·短文取证",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "statement": "Judy has shaomai every day.",
+          "answer": "false",
+          "id": 22
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p62·短文取证",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "statement": "Judy drinks milk every day.",
+          "answer": "true",
+          "id": 23
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p62·短文取证",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "statement": "The other child has an egg and bread every day.",
+          "answer": "true",
+          "id": 24
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p62·短文取证",
+          "parent_note": "确认版教材p55-p62主线或不增加新知识的同语境受控重组",
+          "statement": "The reports say nothing about how often people have the foods.",
+          "answer": "false",
+          "id": 25
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D45/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "The class does a healthy breakfast survey. Judy has shaomai twice a week because it gives people energy. She drinks milk every day because it has a lot of protein. Another child has an egg and bread every day. The child says eggs help children grow. In their reports, the students say what people have, how often they have it and why it is healthy."
+        ]
+      ]
+    }
+  ]
+}

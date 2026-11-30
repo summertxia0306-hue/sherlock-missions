@@ -1,0 +1,73 @@
+{
+  "course_id": "S4A-T1-W01-D41",
+  "pair_id": "4A-T1-W01-D41",
+  "study_pack": "4A-T1-W01-D41",
+  "course_version": "f51152209c07d696",
+  "title": "四上·第41课｜Unit 7早餐菜单（口语）",
+  "week": 9,
+  "day": 1,
+  "course_type": "training",
+  "est_minutes": 10,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "I have breakfast every day.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D41/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "I would like bread for breakfast.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D41/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "I would like some orange juice.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D41/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "There are eggs on the menu.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D41/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "I would like a banana.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D41/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "How about you?",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D41/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：我早餐想吃面包。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D41/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：我想喝一些牛奶。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D41/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：我想要一根香蕉。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D41/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：饮品是牛奶、橙汁和豆浆。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D41/q10.mp3"
+    }
+  ]
+}

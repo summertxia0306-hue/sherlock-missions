@@ -1,0 +1,435 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D41",
+  "pair_id": "4A-T1-W01-D41",
+  "publication_status": "formal",
+  "week": 9,
+  "day": 1,
+  "scope": "4A Unit 7 p55-p57",
+  "difficulty": "L1",
+  "course_id": "L4A-T1-W01-D41",
+  "title": "四上·第41课｜Unit 7早餐菜单（听力）",
+  "course_type": "training",
+  "est_minutes": 12,
+  "scoring": {
+    "per_question": 5,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D41/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "C微调·p55-p57·早餐词汇辨别",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p57，不作未掌握结论",
+          "options": [
+            "bread",
+            "breakfast",
+            "banana"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "breakfast"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p57·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "options": [
+            "milk",
+            "bread",
+            "juice"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "juice"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p57·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "options": [
+            "banana",
+            "orange",
+            "apple"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "banana"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p55-p57·早餐词汇辨别",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "options": [
+            "orange juice",
+            "milk",
+            "soya milk"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "soya milk"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p57·信息对应",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "display": "I have bread for breakfast.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "I have bread for breakfast."
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q05.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p57·信息对应",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "display": "I would like some milk.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "I would like some juice."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p57·信息对应",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "display": "There are bananas on the menu.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "There are bananas on the menu."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p55-p57·信息对应",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "display": "I would like noodles for breakfast.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "I would like sandwiches for breakfast."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "C微调·p55-p57·句型与问答对应",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p57，不作未掌握结论",
+          "options": [
+            "Some bread, please.",
+            "Some eggs, please.",
+            "Some milk, please."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "What would you like to drink for breakfast?"
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q09.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p57·句型与问答对应",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Some noodles, please.",
+            "A banana, please.",
+            "Some soya milk, please."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "What fruit would you like?"
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q10.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p57·句型与问答对应",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "options": [
+            "I have a sandwich.",
+            "It is a menu.",
+            "Yes, please."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "Would you like some orange juice?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p55-p57·句型与问答对应",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Some bread, please.",
+            "Some milk, please.",
+            "Some juice, please."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "What would you like to eat for breakfast?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p57·早餐情境与细节",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "question_text": "What would the second speaker like to drink?",
+          "options": [
+            "Orange juice.",
+            "Soya milk.",
+            "Milk."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "What would you like for breakfast?"
+            ],
+            [
+              "m",
+              "I would like bread and milk."
+            ],
+            [
+              "n",
+              "Question: What would the second speaker like to drink?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q13.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p57·早餐情境与细节",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "question_text": "What fruit would the second speaker like?",
+          "options": [
+            "An apple.",
+            "An orange.",
+            "A banana."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "Would you like an apple?"
+            ],
+            [
+              "m",
+              "No, thank you. I would like a banana."
+            ],
+            [
+              "n",
+              "Question: What fruit would the second speaker like?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q14.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p57·早餐情境与细节",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "question_text": "What would the second speaker like to eat?",
+          "options": [
+            "Eggs and bread.",
+            "Noodles and eggs.",
+            "Bread and bananas."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "I would like noodles for breakfast. How about you?"
+            ],
+            [
+              "m",
+              "I would like eggs and bread."
+            ],
+            [
+              "n",
+              "Question: What would the second speaker like to eat?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q15.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p55-p57·早餐情境与细节",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "question_text": "Which drink does the first speaker choose?",
+          "options": [
+            "Milk.",
+            "Soya milk.",
+            "Orange juice."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "What drinks are on the menu?"
+            ],
+            [
+              "m",
+              "Orange juice, milk and soya milk."
+            ],
+            [
+              "f",
+              "I would like soya milk, please."
+            ],
+            [
+              "n",
+              "Question: Which drink does the first speaker choose?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D41/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p57·短文取证",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "statement": "The friends look at a breakfast menu.",
+          "answer": "true",
+          "id": 17
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p57·短文取证",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "statement": "The menu has only one drink.",
+          "answer": "false",
+          "id": 18
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p57·短文取证",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "statement": "One friend would like bread and milk.",
+          "answer": "true",
+          "id": 19
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p55-p57·短文取证",
+          "parent_note": "确认版教材p55-p57主线或不增加新知识的同语境受控重组",
+          "statement": "Both friends would like an apple.",
+          "answer": "false",
+          "id": 20
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D41/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "Two friends look at a breakfast menu. There are noodles, eggs, bread and sandwiches. There are three drinks: orange juice, milk and soya milk. One friend would like bread and milk. The other would like noodles and orange juice. Both friends would like a banana."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "course_id": "L4A-T1-W01-D41",
+  "pair_id": "4A-T1-W01-D41",
+  "study_pack": "4A-T1-W01-D41",
+  "course_version": "2120184fd2bbb9af",
+  "title": "四上·第41课｜Unit 7早餐菜单（听力）",
+  "week": 9,
+  "day": 1,
+  "course_type": "training",
+  "est_minutes": 12,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D41/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "bread",
+            "breakfast",
+            "banana"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "milk",
+            "bread",
+            "juice"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "banana",
+            "orange",
+            "apple"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "orange juice",
+            "milk",
+            "soya milk"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 5,
+          "type": "sentence_judge",
+          "display": "I have bread for breakfast.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q05.mp3"
+        },
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "I would like some milk.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "There are bananas on the menu.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "I would like noodles for breakfast.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 9,
+          "type": "question_response",
+          "options": [
+            "Some bread, please.",
+            "Some eggs, please.",
+            "Some milk, please."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "question_response",
+          "options": [
+            "Some noodles, please.",
+            "A banana, please.",
+            "Some soya milk, please."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q10.mp3"
+        },
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "I have a sandwich.",
+            "It is a menu.",
+            "Yes, please."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "Some bread, please.",
+            "Some milk, please.",
+            "Some juice, please."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 13,
+          "type": "dialogue_choice",
+          "options": [
+            "Orange juice.",
+            "Soya milk.",
+            "Milk."
+          ],
+          "question_text": "What would the second speaker like to drink?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "dialogue_choice",
+          "options": [
+            "An apple.",
+            "An orange.",
+            "A banana."
+          ],
+          "question_text": "What fruit would the second speaker like?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "dialogue_choice",
+          "options": [
+            "Eggs and bread.",
+            "Noodles and eggs.",
+            "Bread and bananas."
+          ],
+          "question_text": "What would the second speaker like to eat?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q15.mp3"
+        },
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "Milk.",
+            "Soya milk.",
+            "Orange juice."
+          ],
+          "question_text": "Which drink does the first speaker choose?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D41/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D41/p01.mp3",
+      "questions": [
+        {
+          "id": 17,
+          "type": "passage_judge",
+          "statement": "The friends look at a breakfast menu."
+        },
+        {
+          "id": 18,
+          "type": "passage_judge",
+          "statement": "The menu has only one drink."
+        },
+        {
+          "id": 19,
+          "type": "passage_judge",
+          "statement": "One friend would like bread and milk."
+        },
+        {
+          "id": 20,
+          "type": "passage_judge",
+          "statement": "Both friends would like an apple."
+        }
+      ]
+    }
+  ]
+}

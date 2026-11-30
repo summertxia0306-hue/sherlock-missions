@@ -1,0 +1,124 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D44",
+  "pair_id": "4A-T1-W01-D44",
+  "publication_status": "formal",
+  "week": 9,
+  "day": 4,
+  "scope": "4A Unit 7 p55-p61",
+  "difficulty": "L2",
+  "course_id": "S4A-T1-W01-D44",
+  "title": "四上·第44课｜Unit 7最棒的早餐故事（口语）",
+  "course_type": "training",
+  "est_minutes": 12,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "The foods all think they are the best breakfast.",
+      "tag": "A主线·p55-p61·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D44/q01.mp3",
+      "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Baozi gives people energy.",
+      "tag": "A主线·p55-p61·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D44/q02.mp3",
+      "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "An egg has protein and vitamin D.",
+      "tag": "A主线·p55-p61·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D44/q03.mp3",
+      "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Eggs help children grow.",
+      "tag": "A主线·p55-p61·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D44/q04.mp3",
+      "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Soya milk has vegetable protein.",
+      "tag": "A主线·p55-p61·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D44/q05.mp3",
+      "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Fruits have many kinds of vitamins.",
+      "tag": "A主线·p55-p61·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D44/q06.mp3",
+      "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What does baozi give people in the story?",
+      "expected": "Baozi gives people energy.",
+      "hint": "用完整句回答：包子给人们提供能量。",
+      "tag": "C微调·p55-p61·引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D44/q07.mp3",
+      "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p55-p61，不作未掌握结论"
+    },
+    {
+      "type": "qa",
+      "question": "What does Ms Egg have?",
+      "expected": "She has protein and vitamin D.",
+      "hint": "用完整句回答：她有蛋白质和维生素D。",
+      "tag": "A主线·p55-p61·引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D44/q08.mp3",
+      "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Who does Ms Egg help?",
+      "expected": "She helps children grow.",
+      "hint": "用完整句回答：她帮助孩子们成长。",
+      "tag": "A主线·p55-p61·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D44/q09.mp3",
+      "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What does soya milk have?",
+      "expected": "It has vegetable protein.",
+      "hint": "用完整句回答：它有植物蛋白。",
+      "tag": "A主线·p55-p61·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D44/q10.mp3",
+      "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What do the fruits have?",
+      "expected": "They have many kinds of vitamins.",
+      "hint": "用完整句回答：它们有多种维生素。",
+      "tag": "A主线·p55-p61·引导问答与信息对应",
+      "id": 11,
+      "audio": "static/audio/speaking/S4A-T1-W01-D44/q11.mp3",
+      "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What does the voice say to all the foods?",
+      "expected": "All of you are the best.",
+      "hint": "用完整句回答：你们全都是最棒的。",
+      "tag": "A主线·p55-p61·引导问答与信息对应",
+      "id": 12,
+      "audio": "static/audio/speaking/S4A-T1-W01-D44/q12.mp3",
+      "parent_note": "确认版教材p55-p61主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

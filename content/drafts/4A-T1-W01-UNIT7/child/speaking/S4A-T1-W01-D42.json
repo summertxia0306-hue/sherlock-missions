@@ -1,0 +1,73 @@
+{
+  "course_id": "S4A-T1-W01-D42",
+  "pair_id": "4A-T1-W01-D42",
+  "study_pack": "4A-T1-W01-D42",
+  "course_version": "918d2ff8786e9336",
+  "title": "四上·第42课｜Unit 7最爱的早餐（口语）",
+  "week": 9,
+  "day": 2,
+  "course_type": "training",
+  "est_minutes": 10,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "James is making a sandwich.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D42/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "It is his favourite breakfast.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D42/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "Sandwiches are easy to make.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D42/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "He has sandwiches twice or three times a week.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D42/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "Baozi is my favourite breakfast.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D42/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "There are vegetables and meat in them.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D42/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：他正在做一个三明治。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D42/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：他每周吃两三次三明治。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D42/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：它们健康又容易做。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D42/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：他最喜欢的早餐是包子。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D42/q10.mp3"
+    }
+  ]
+}

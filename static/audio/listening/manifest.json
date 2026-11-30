@@ -9335,6 +9335,858 @@
    "voice": "en-US-AnaNeural",
    "rate": "-10%",
    "text": "It is autumn. I see birds flying south and feel the cool wind. On the farm, I smell nice fruits. My friend picks up colourful leaves. We look up and see high kites in the blue sky. We take a photo of the kites. Back at school, we share a poem about what we see, smell, feel and do in autumn."
+  },
+  "8fdfb208b7283e0d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "breakfast"
+  },
+  "f14ebfd60da0b0f6": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "juice"
+  },
+  "853cf82be4c361e9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "banana"
+  },
+  "dce47956d9a7850a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "soya milk"
+  },
+  "69cc5156e64b55de": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I have bread for breakfast."
+  },
+  "10726e9a49efdba7": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I would like some juice."
+  },
+  "6f663645f15e755f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "There are bananas on the menu."
+  },
+  "7bb68ab6829a5493": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I would like sandwiches for breakfast."
+  },
+  "b8223f3089649675": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What would you like to drink for breakfast?"
+  },
+  "55ba1eecb79f6afe": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What fruit would you like?"
+  },
+  "5033413657a30e8f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Would you like some orange juice?"
+  },
+  "0cd6e3d1001e620c": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What would you like to eat for breakfast?"
+  },
+  "45885a7a33530de4": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "What would you like for breakfast?"
+  },
+  "170fc4f51e5ea531": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "I would like bread and milk."
+  },
+  "38b95120871ff66b": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What would the second speaker like to drink?"
+  },
+  "b78a77de274f3376": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Would you like an apple?"
+  },
+  "ba79c737f7b713ac": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "No, thank you. I would like a banana."
+  },
+  "1fc126e93d988584": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What fruit would the second speaker like?"
+  },
+  "59e0c8d4e38f8053": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "I would like noodles for breakfast. How about you?"
+  },
+  "ab0d708daff30027": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "I would like eggs and bread."
+  },
+  "0d564a80a13a452f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What would the second speaker like to eat?"
+  },
+  "73db8a050434b355": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "What drinks are on the menu?"
+  },
+  "8d3e4a4b7bc2eb20": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Orange juice, milk and soya milk."
+  },
+  "e740932741edfc8d": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "I would like soya milk, please."
+  },
+  "3add046c8245da06": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which drink does the first speaker choose?"
+  },
+  "5e2ad5e28b484e36": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Two friends look at a breakfast menu. There are noodles, eggs, bread and sandwiches. There are three drinks: orange juice, milk and soya milk. One friend would like bread and milk. The other would like noodles and orange juice. Both friends would like a banana."
+  },
+  "7022b3b4167a33b2": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "a sandwich"
+  },
+  "320e053b25820fec": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "healthy"
+  },
+  "591522d9b15e4402": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "easy to make"
+  },
+  "b37c65b56746b1f9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "vegetables and meat"
+  },
+  "039d10df0ca0fde4": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "James is making a sandwich."
+  },
+  "51a29d1eb41af3a7": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Sandwiches are James's favourite breakfast."
+  },
+  "c4c311d9ec9931e1": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Shenshen likes baozi."
+  },
+  "813f7108bbc22907": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "James has sandwiches twice or three times a week."
+  },
+  "72b60ace36204d4c": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What is James making?"
+  },
+  "e5603e7484b2855e": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What is Shenshen's favourite breakfast?"
+  },
+  "5f8008f7f1b1a1ef": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Why does James like sandwiches?"
+  },
+  "3a9ede3ac860693f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What is in Shenshen's favourite baozi?"
+  },
+  "d0af4fadff5cac10": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Hi, James. Is that a sandwich?"
+  },
+  "73fccb0e63f80e67": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Yes, I am making a sandwich. It is my favourite breakfast."
+  },
+  "8cb1934f6eef3d3a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What is James doing now?"
+  },
+  "ee83489808df1a0b": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "How often do you have sandwiches, James?"
+  },
+  "78f8215d984a6f1f": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Twice or three times a week."
+  },
+  "99e975938200aa1d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: How often does James have sandwiches?"
+  },
+  "96b2728bd75c5323": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Why do you like sandwiches, James?"
+  },
+  "11428af4dfc98e31": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "They are healthy and easy to make."
+  },
+  "6333d7850abdea6a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Why does James like sandwiches?"
+  },
+  "ee687554d4d6f6c2": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Baozi is my favourite breakfast."
+  },
+  "da3c9223ba8539c5": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "What is in it?"
+  },
+  "f309e22ede110e86": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "There are vegetables and meat in it."
+  },
+  "6f290dfc07bece8c": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What is in the baozi?"
+  },
+  "1e2ef3bf5234791d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Shenshen is making a video call with James. James is making a sandwich. Sandwiches are his favourite breakfast. He has them twice or three times a week. He thinks they are healthy and easy to make. Shenshen likes baozi best. There are vegetables and meat in his favourite baozi. James wants to try baozi for breakfast."
+  },
+  "db1013e0d1817aae": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "once a week"
+  },
+  "b115948c532b9bbc": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "twice a week"
+  },
+  "f7e70a794226edc4": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "three times a week"
+  },
+  "75779ceb6e84c1a9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "every day"
+  },
+  "52f17bc973a01d41": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I eat bread once a week."
+  },
+  "001e3f084211adb9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "She drinks milk every day."
+  },
+  "4557a1a9b3d8eb6a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "He has sandwiches three times a week."
+  },
+  "f39ef7ce55eaf743": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I drink soya milk once or twice a week."
+  },
+  "b8a419e2565a0d51": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "How often do you drink soya milk?"
+  },
+  "7f8b68eeffed3fbe": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "How often does James eat bread for breakfast?"
+  },
+  "00102ec16f932555": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "She drinks milk every day. Which question asks about how often?"
+  },
+  "426b2416839d6314": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "How often do you have sandwiches?"
+  },
+  "50231fdb0e3d6066": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Do you have bread for breakfast every day?"
+  },
+  "91210bc7ec0c4583": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "No. I have it once a week."
+  },
+  "6c232844168267d3": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: How often does the second speaker have bread?"
+  },
+  "1a5e986998d668d3": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "My sister drinks milk every day."
+  },
+  "1d9becf8398bb298": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "How often do you drink milk?"
+  },
+  "75ecca259e485701": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Twice a week."
+  },
+  "629699135670ad41": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: How often does the first speaker's sister drink milk?"
+  },
+  "2ed49c2eca8e7567": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "How often do you have sandwiches?"
+  },
+  "ba9d6c43ed43f6f9": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Three times a week. How about you?"
+  },
+  "ebc920432d2172b8": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Once a week."
+  },
+  "da2c80b9485123b8": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: How often does the second speaker have sandwiches?"
+  },
+  "663f74826e96553f": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "How often does your brother drink soya milk?"
+  },
+  "d50ec88b418f3c7e": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "He drinks it twice a week. I drink it every day."
+  },
+  "9d9c7d617012bdfd": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: How often does the brother drink soya milk?"
+  },
+  "ad1b79130ab9d1e0": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In this breakfast survey, one child eats bread once a week and drinks milk every day. The child's brother has sandwiches three times a week. He drinks soya milk twice a week. They both like bananas, but only the first child has a banana every day."
+  },
+  "ac19037b8b73b66a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "energy"
+  },
+  "57bc6c9bc65ce65d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "protein"
+  },
+  "ceb655cc4ec51f95": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "vegetable protein"
+  },
+  "05a07531aaed57e3": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "vitamins"
+  },
+  "052e7c192ebdadfe": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "the best breakfast"
+  },
+  "ab481e7bd72daf37": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Mr Baozi and Ms Shaomai give people energy."
+  },
+  "efe2c7a8275a5519": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Ms Egg has a lot of protein and vitamin D."
+  },
+  "84e7aca21571ff6a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Miss Soya Milk has a lot of vegetable protein."
+  },
+  "62de2002320f1f47": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The fruits have many kinds of vitamins."
+  },
+  "f1c52daae58a7c17": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "All of the foods are the best breakfasts."
+  },
+  "ce531de18b162d03": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What do Mr Baozi and Ms Shaomai give people in the story?"
+  },
+  "8b307853b39d844d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What does Ms Egg have?"
+  },
+  "445cfaaad3616e12": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What does Miss Soya Milk have a lot of?"
+  },
+  "ea247a46ae1d272a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Why do the fruits think they are good breakfasts?"
+  },
+  "0663e605c8f49ce8": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What does the voice say at the end of the story?"
+  },
+  "e502e336df0a562c": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "We give people energy. They like us."
+  },
+  "53bd434f16dfe1b1": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "You are Mr Baozi and Ms Shaomai!"
+  },
+  "c7dd25699d495a96": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Who gives people energy in this part of the story?"
+  },
+  "7fd0becb82c74f7b": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "I have a lot of protein and vitamin D."
+  },
+  "d67af603771628a6": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "You must be Ms Egg. You help children grow."
+  },
+  "fe70b0c8b2beeef1": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Who helps children grow in this dialogue?"
+  },
+  "2317bc6b037cf96a": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "I have a lot of vegetable protein."
+  },
+  "d93418694bd6efba": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "You are Miss Soya Milk. People need it."
+  },
+  "518971102f7a91b2": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does Miss Soya Milk have?"
+  },
+  "b1485769a5cbed12": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "We are sweet and have many kinds of vitamins."
+  },
+  "8009e658131c52ea": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "You are the fruits in the story."
+  },
+  "65cea256f2a08771": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What do the fruits have?"
+  },
+  "b2ba8e743d0652c4": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "We all think we are the best breakfast."
+  },
+  "31b25a56f4769475": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "All of you are the best!"
+  },
+  "5eefb8d0668a5895": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does the last voice think?"
+  },
+  "6eb34fe4d1f945a1": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In the story, the foods all think they are the best breakfast. Mr Baozi and Ms Shaomai say they give people energy. Ms Egg says she has protein and vitamin D and helps children grow. Miss Soya Milk says she has vegetable protein. The fruits say they are sweet and have many kinds of vitamins. A voice tells them that all of them are the best."
+  },
+  "e0f872a99c1e3f19": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "a breakfast survey"
+  },
+  "6da19c4c7d283962": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "gives people energy"
+  },
+  "01d4435c4e03efd9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "healthy breakfast"
+  },
+  "97682f8202927027": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Judy has shaomai twice a week."
+  },
+  "2d70209bfa1155bf": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Judy drinks milk every day."
+  },
+  "23aec49c47d02666": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Shaomai gives people energy."
+  },
+  "7b113d0330ec2df2": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Milk has a lot of protein."
+  },
+  "54253969dff3dcee": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The survey asks what people have, how often and why."
+  },
+  "7f2fa2c694bec9b3": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What does Judy have twice a week in the survey?"
+  },
+  "73b97380f007be84": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "How often does Judy drink milk?"
+  },
+  "0c70fb3cc4819efd": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Why does Judy say milk is healthy?"
+  },
+  "40861537a0444355": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "You want to know the food in someone's breakfast. What can you ask?"
+  },
+  "44b4b57eda249deb": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "You want to know the reason a food is healthy. What can you ask?"
+  },
+  "9d29c2c777da5169": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "What do you have for breakfast, Judy?"
+  },
+  "f2246f5cbb5b3181": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "I have shaomai twice a week and milk every day."
+  },
+  "01e9c00bf1f9a2ef": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which food does Judy have twice a week?"
+  },
+  "7074fc221ae13043": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Why do you have shaomai for breakfast?"
+  },
+  "149200c22998c490": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "It gives people energy."
+  },
+  "d72edf3be9e39f37": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What reason does the second speaker give?"
+  },
+  "5f292c9fff5ff85c": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "How often do you drink milk?"
+  },
+  "639069693af98d3c": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Every day. It has a lot of protein."
+  },
+  "d696135b4d0ab9a0": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which sentence reports the second speaker's habit?"
+  },
+  "ae2936d490e169ac": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Judy drinks milk every day."
+  },
+  "4b800ed0adb43072": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "My brother drinks it twice a week."
+  },
+  "1ecb2d6e9efe111b": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Who drinks milk more often?"
+  },
+  "0580bb1453b8bd5f": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "What do you have for breakfast?"
+  },
+  "120792ebcc6d061f": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "I have an egg and bread."
+  },
+  "33c3d6a52580b85b": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "How often do you have an egg?"
+  },
+  "e907d00c3ffe6a66": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Every day."
+  },
+  "f301694dafd2104d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does the second speaker have every day?"
+  },
+  "caf839d03377aec9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The class does a healthy breakfast survey. Judy has shaomai twice a week because it gives people energy. She drinks milk every day because it has a lot of protein. Another child has an egg and bread every day. The child says eggs help children grow. In their reports, the students say what people have, how often they have it and why it is healthy."
+  },
+  "07394ed5899d3b46": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Shenshen is making a video call with James. James is making a sandwich. Sandwiches are his favourite breakfast. He has them twice or three times a week. He thinks they are healthy and easy to make. Shenshen likes baozi best. There are vegetables and meat in his favourite baozi. They talk about their favourite breakfasts."
   }
  },
  "courses": {
@@ -10437,6 +11289,114 @@
    "static/audio/listening/L4A-T1-W01-D40/q19.mp3": "6ee4443844754988",
    "static/audio/listening/L4A-T1-W01-D40/q20.mp3": "8f1c804bbe831797",
    "static/audio/listening/L4A-T1-W01-D40/p01.mp3": "c457550d8e630a1d"
+  },
+  "L4A-T1-W01-D41": {
+   "static/audio/listening/L4A-T1-W01-D41/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D41/q01.mp3": "9ff8990cab70720e",
+   "static/audio/listening/L4A-T1-W01-D41/q02.mp3": "42ff54fa5c2fdb03",
+   "static/audio/listening/L4A-T1-W01-D41/q03.mp3": "a92b0f300203129f",
+   "static/audio/listening/L4A-T1-W01-D41/q04.mp3": "a05bc23a3179af1b",
+   "static/audio/listening/L4A-T1-W01-D41/q05.mp3": "46ce2cab84bbd958",
+   "static/audio/listening/L4A-T1-W01-D41/q06.mp3": "99f02e88782238fd",
+   "static/audio/listening/L4A-T1-W01-D41/q07.mp3": "6018729fc45f3dda",
+   "static/audio/listening/L4A-T1-W01-D41/q08.mp3": "55e01e461d48276d",
+   "static/audio/listening/L4A-T1-W01-D41/q09.mp3": "3211f0ec5803ae22",
+   "static/audio/listening/L4A-T1-W01-D41/q10.mp3": "35fe0417ad0367cc",
+   "static/audio/listening/L4A-T1-W01-D41/q11.mp3": "9416658f3d5ff73d",
+   "static/audio/listening/L4A-T1-W01-D41/q12.mp3": "d0a00a2db4cd77fa",
+   "static/audio/listening/L4A-T1-W01-D41/q13.mp3": "f7a9ff57f68de512",
+   "static/audio/listening/L4A-T1-W01-D41/q14.mp3": "73d86b9c31b315a4",
+   "static/audio/listening/L4A-T1-W01-D41/q15.mp3": "35fadae931c4c025",
+   "static/audio/listening/L4A-T1-W01-D41/q16.mp3": "5de71a1904254451",
+   "static/audio/listening/L4A-T1-W01-D41/p01.mp3": "68d872b0420f1e76"
+  },
+  "L4A-T1-W01-D42": {
+   "static/audio/listening/L4A-T1-W01-D42/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D42/q01.mp3": "f22a7aa6a233fda9",
+   "static/audio/listening/L4A-T1-W01-D42/q02.mp3": "c8470788a151d319",
+   "static/audio/listening/L4A-T1-W01-D42/q03.mp3": "41c93202286b2481",
+   "static/audio/listening/L4A-T1-W01-D42/q04.mp3": "b6af48409488dbe3",
+   "static/audio/listening/L4A-T1-W01-D42/q06.mp3": "b93f4be121340e8a",
+   "static/audio/listening/L4A-T1-W01-D42/q07.mp3": "67119c7370c2811b",
+   "static/audio/listening/L4A-T1-W01-D42/q08.mp3": "66dec342ca8f8051",
+   "static/audio/listening/L4A-T1-W01-D42/q09.mp3": "f065159df77b9469",
+   "static/audio/listening/L4A-T1-W01-D42/q10.mp3": "14a55aad599b849d",
+   "static/audio/listening/L4A-T1-W01-D42/q11.mp3": "6414b5761abc4e29",
+   "static/audio/listening/L4A-T1-W01-D42/q12.mp3": "42e47fe1cead9224",
+   "static/audio/listening/L4A-T1-W01-D42/q13.mp3": "cb488a9d1a075871",
+   "static/audio/listening/L4A-T1-W01-D42/q14.mp3": "1e24df02f5a97cac",
+   "static/audio/listening/L4A-T1-W01-D42/q15.mp3": "8014ad4da16960fe",
+   "static/audio/listening/L4A-T1-W01-D42/q16.mp3": "cde6281489047432",
+   "static/audio/listening/L4A-T1-W01-D42/p01.mp3": "1ae51d9b1abec928",
+   "static/audio/listening/L4A-T1-W01-D42/q05.mp3": "25c0b684b3184c8e"
+  },
+  "L4A-T1-W01-D43": {
+   "static/audio/listening/L4A-T1-W01-D43/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D43/q01.mp3": "6c0f7845e8fb16b2",
+   "static/audio/listening/L4A-T1-W01-D43/q02.mp3": "77b1e679378dc483",
+   "static/audio/listening/L4A-T1-W01-D43/q03.mp3": "657633bb4546a7cf",
+   "static/audio/listening/L4A-T1-W01-D43/q04.mp3": "371eac7d376ddcaf",
+   "static/audio/listening/L4A-T1-W01-D43/q05.mp3": "8d6e906add03ff2e",
+   "static/audio/listening/L4A-T1-W01-D43/q06.mp3": "ad23be53a45fb008",
+   "static/audio/listening/L4A-T1-W01-D43/q07.mp3": "9141011fcf8cd330",
+   "static/audio/listening/L4A-T1-W01-D43/q08.mp3": "6af539538adde346",
+   "static/audio/listening/L4A-T1-W01-D43/q09.mp3": "e40e4f0c132dd015",
+   "static/audio/listening/L4A-T1-W01-D43/q10.mp3": "1b4bd596093abea8",
+   "static/audio/listening/L4A-T1-W01-D43/q11.mp3": "ceb44d45b7d0f3c6",
+   "static/audio/listening/L4A-T1-W01-D43/q12.mp3": "b68ff83b607ffda4",
+   "static/audio/listening/L4A-T1-W01-D43/q13.mp3": "c2549de986568133",
+   "static/audio/listening/L4A-T1-W01-D43/q14.mp3": "e215ef33ad5a7134",
+   "static/audio/listening/L4A-T1-W01-D43/q15.mp3": "16c8acfd9324b0e0",
+   "static/audio/listening/L4A-T1-W01-D43/q16.mp3": "18cb98d83bf494bd",
+   "static/audio/listening/L4A-T1-W01-D43/p01.mp3": "184b283f6fbb6c99"
+  },
+  "L4A-T1-W01-D44": {
+   "static/audio/listening/L4A-T1-W01-D44/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D44/q01.mp3": "b8b85ac74f625194",
+   "static/audio/listening/L4A-T1-W01-D44/q02.mp3": "f9ba6761611ad210",
+   "static/audio/listening/L4A-T1-W01-D44/q03.mp3": "65ec412c5056a91e",
+   "static/audio/listening/L4A-T1-W01-D44/q04.mp3": "3f6bed908a41fc0c",
+   "static/audio/listening/L4A-T1-W01-D44/q05.mp3": "8b6468359d97d3b0",
+   "static/audio/listening/L4A-T1-W01-D44/q06.mp3": "d60ba64077de2c8e",
+   "static/audio/listening/L4A-T1-W01-D44/q07.mp3": "0ed71e708309e8f3",
+   "static/audio/listening/L4A-T1-W01-D44/q08.mp3": "e7a5c3eb6577610d",
+   "static/audio/listening/L4A-T1-W01-D44/q09.mp3": "4016a717b99b9d5f",
+   "static/audio/listening/L4A-T1-W01-D44/q10.mp3": "661ecb3786f8c309",
+   "static/audio/listening/L4A-T1-W01-D44/q11.mp3": "15d627b52e96ae3a",
+   "static/audio/listening/L4A-T1-W01-D44/q12.mp3": "c5fd45cf7adc6a47",
+   "static/audio/listening/L4A-T1-W01-D44/q13.mp3": "a18bcc7aed218c48",
+   "static/audio/listening/L4A-T1-W01-D44/q14.mp3": "6bfe461f6ad732bd",
+   "static/audio/listening/L4A-T1-W01-D44/q15.mp3": "9fa3c7b6f727d031",
+   "static/audio/listening/L4A-T1-W01-D44/q16.mp3": "50fb633a1ff4eb6f",
+   "static/audio/listening/L4A-T1-W01-D44/q17.mp3": "3657aeffc34b1638",
+   "static/audio/listening/L4A-T1-W01-D44/q18.mp3": "dc025db9d8349a2e",
+   "static/audio/listening/L4A-T1-W01-D44/q19.mp3": "b3a98fddca73c4e7",
+   "static/audio/listening/L4A-T1-W01-D44/q20.mp3": "7154ed3de3a8472a",
+   "static/audio/listening/L4A-T1-W01-D44/p01.mp3": "7ad41d5017ebf0d2"
+  },
+  "L4A-T1-W01-D45": {
+   "static/audio/listening/L4A-T1-W01-D45/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D45/q01.mp3": "b94a92599474be27",
+   "static/audio/listening/L4A-T1-W01-D45/q02.mp3": "77b1e679378dc483",
+   "static/audio/listening/L4A-T1-W01-D45/q03.mp3": "371eac7d376ddcaf",
+   "static/audio/listening/L4A-T1-W01-D45/q04.mp3": "813fedd27d087904",
+   "static/audio/listening/L4A-T1-W01-D45/q05.mp3": "4882c3df6c930859",
+   "static/audio/listening/L4A-T1-W01-D45/q06.mp3": "e729ba4927c80874",
+   "static/audio/listening/L4A-T1-W01-D45/q07.mp3": "9b863bee4233cfa7",
+   "static/audio/listening/L4A-T1-W01-D45/q08.mp3": "4a32797fe930fe54",
+   "static/audio/listening/L4A-T1-W01-D45/q09.mp3": "dd600947cd851a1f",
+   "static/audio/listening/L4A-T1-W01-D45/q10.mp3": "707676f017ad98e8",
+   "static/audio/listening/L4A-T1-W01-D45/q11.mp3": "3b1840ff53435d49",
+   "static/audio/listening/L4A-T1-W01-D45/q12.mp3": "dd911472e459e527",
+   "static/audio/listening/L4A-T1-W01-D45/q13.mp3": "7c181e90eb12257e",
+   "static/audio/listening/L4A-T1-W01-D45/q14.mp3": "e4c5d7ae6d7d10de",
+   "static/audio/listening/L4A-T1-W01-D45/q15.mp3": "008e6a865d846493",
+   "static/audio/listening/L4A-T1-W01-D45/q17.mp3": "2010e84946bb3ac5",
+   "static/audio/listening/L4A-T1-W01-D45/q18.mp3": "8e428e3451cc77c5",
+   "static/audio/listening/L4A-T1-W01-D45/q20.mp3": "872705dff7e017f6",
+   "static/audio/listening/L4A-T1-W01-D45/p01.mp3": "5a9bcae150a32714",
+   "static/audio/listening/L4A-T1-W01-D45/q16.mp3": "8e9e76fd07de24a7",
+   "static/audio/listening/L4A-T1-W01-D45/q19.mp3": "0aa92fee4093d8bf"
   }
  }
 }
