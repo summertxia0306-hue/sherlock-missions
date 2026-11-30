@@ -34,8 +34,8 @@ from storage import progress
 # Streamlit rerun re-registers the iframe component and can leave iPad Safari
 # showing permanent grey component placeholders instead of the microphone.
 progress = importlib.reload(progress)
-# Refresh the audio routes if a hot deployment retained the pre-U6 module.
-if not hasattr(laudio, "_UNIT6_AUDIO_BASES"):
+# Refresh audio routes if a hot deployment retained an older course batch.
+if not hasattr(laudio, "_UNIT6_AUDIO_BASES") or not hasattr(laudio, "_UNIT7_AUDIO_BASES"):
     laudio = importlib.reload(laudio)
 lpage = importlib.reload(lpage)
 if not hasattr(srecorder, "validate_wav_integrity"):

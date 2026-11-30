@@ -28,6 +28,18 @@ async function checkedFetch(url, expected) {
 async function main() {
   assert.equal(plan.items.length, 154);
   assert.match(revision || '', /^[a-f0-9]{40}$/, 'Pass the fixed Unit 7 content commit');
+  const sentinel = plan.items.at(-1).path;
+  const sentinelBytes = fs.readFileSync(path.join(root, sentinel));
+  const readyDeadline = Date.now() + 120000;
+  for (;;) {
+    try {
+      await checkedFetch(base + 'app/' + sentinel + '?v=' + sha(sentinelBytes), sentinelBytes);
+      break;
+    } catch (error) {
+      if (Date.now() >= readyDeadline) throw error;
+      await new Promise(resolve => setTimeout(resolve, 2000));
+    }
+  }
   let next = 0, checked = 0;
   await Promise.all(Array.from({ length: 4 }, async () => {
     while (next < plan.items.length) {
