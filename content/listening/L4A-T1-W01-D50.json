@@ -1,0 +1,520 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D50",
+  "pair_id": "4A-T1-W01-D50",
+  "publication_status": "formal",
+  "week": 10,
+  "day": 5,
+  "scope": "4A Unit 8 p63-p70",
+  "difficulty": "L3",
+  "course_id": "L4A-T1-W01-D50",
+  "title": "四上·第50课｜Unit 8诚信提示与综合（听力）",
+  "course_type": "weekly_test",
+  "est_minutes": 25,
+  "scoring": {
+    "per_question": 4,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D50/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "C微调·p63-p70·诚信词汇辨别",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p63-p70，不作未掌握结论",
+          "options": [
+            "on time",
+            "right arm",
+            "three seeds"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "on time"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p70·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "options": [
+            "tell a lie",
+            "grow flowers",
+            "say sorry"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "say sorry"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p70·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "options": [
+            "keep your word",
+            "keep a pot",
+            "give a seed"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "keep your word"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p70·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "options": [
+            "be healthy",
+            "be honest",
+            "be hungry"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "be honest"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q04.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p70·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "options": [
+            "take a photo",
+            "have breakfast",
+            "tell the truth"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "tell the truth"
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 1,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p70·信息对应",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "display": "I should give things back on time.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "I should give things back on time."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p70·信息对应",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "display": "I should hide a broken doll.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "I should say sorry about a broken doll."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p70·信息对应",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "display": "We should keep our word.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "We should keep our word."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q08.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p70·信息对应",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "display": "The honest boy wins with an empty pot.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "The honest boy wins with an empty pot."
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q09.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p70·信息对应",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "display": "Xiaopu should tell Xiaojiang tomorrow.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "Xiaopu should tell Xiaojiang right now."
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "C微调·p63-p70·句型与问答对应",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p63-p70，不作未掌握结论",
+          "options": [
+            "I am sorry.",
+            "I never saw the doll.",
+            "It is breakfast time."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "You break your friend's doll. What should you say?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p70·句型与问答对应",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Give it back on time.",
+            "Keep it forever.",
+            "Hide it in a pot."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "You borrow a book. What should you do?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q12.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p70·句型与问答对应",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "options": [
+            "He should tells the truth.",
+            "He should telling the truth.",
+            "He should tell the truth."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "Which sentence uses should correctly?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q13.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p70·句型与问答对应",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "options": [
+            "We should always have flowers.",
+            "We should be honest.",
+            "We should hide empty pots."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "What lesson does the empty pot story teach?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q14.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p70·句型与问答对应",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Always tell lies.",
+            "Keep every book you borrow.",
+            "Do what you promise to do."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "What does it mean to keep your word?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p70·诚信情境与细节",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "question_text": "What does the first speaker do?",
+          "options": [
+            "Hides the book.",
+            "Gives the book back on time.",
+            "Breaks the book."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "I said I would give your book back today. Here it is."
+            ],
+            [
+              "m",
+              "Thank you for keeping your word."
+            ],
+            [
+              "n",
+              "Question: What does the first speaker do?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q16.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p70·诚信情境与细节",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "question_text": "Why does the second speaker say thank you?",
+          "options": [
+            "For telling the truth.",
+            "For making breakfast.",
+            "For growing a flower."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "I broke the doll. I am sorry."
+            ],
+            [
+              "m",
+              "Thank you for telling me the truth."
+            ],
+            [
+              "n",
+              "Question: Why does the second speaker say thank you?"
+            ]
+          ],
+          "id": 17,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q17.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p70·诚信情境与细节",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "question_text": "What makes the boy the winner?",
+          "options": [
+            "A beautiful flower.",
+            "A large pot.",
+            "Being honest."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "The boy has an empty pot."
+            ],
+            [
+              "m",
+              "The king says he is the winner because he is honest."
+            ],
+            [
+              "n",
+              "Question: What makes the boy the winner?"
+            ]
+          ],
+          "id": 18,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q18.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p70·诚信情境与细节",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "question_text": "What should the first speaker do?",
+          "options": [
+            "Hide the doll.",
+            "Wait for three months.",
+            "Tell the friend and say sorry."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "Should I tell my friend about the broken doll?"
+            ],
+            [
+              "m",
+              "Yes, and you should say sorry."
+            ],
+            [
+              "n",
+              "Question: What should the first speaker do?"
+            ]
+          ],
+          "id": 19,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q19.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p70·诚信情境与细节",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "question_text": "Which two tips does the second speaker give?",
+          "options": [
+            "Keep your word and return things on time.",
+            "Grow flowers and water seeds.",
+            "Eat bread and drink milk."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "What are your tips for being honest?"
+            ],
+            [
+              "m",
+              "Keep your word and give things back on time."
+            ],
+            [
+              "n",
+              "Question: Which two tips does the second speaker give?"
+            ]
+          ],
+          "id": 20,
+          "audio": "static/audio/listening/L4A-T1-W01-D50/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p70·短文取证",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "statement": "The class makes tips for being honest.",
+          "answer": "true",
+          "id": 21
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p70·短文取证",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "statement": "The tips say we should keep things we borrow forever.",
+          "answer": "false",
+          "id": 22
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p70·短文取证",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "statement": "We should say sorry if we break something.",
+          "answer": "true",
+          "id": 23
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p70·短文取证",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "statement": "Xiaopu should tell Xiaojiang right now.",
+          "answer": "true",
+          "id": 24
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p70·短文取证",
+          "parent_note": "确认版教材p63-p70主线或不增加新知识的同语境受控重组",
+          "statement": "The boy wins because he has the biggest flower.",
+          "answer": "false",
+          "id": 25
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D50/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "Our class makes tips for being honest. We should tell the truth and keep our word. We should give things back on time. If we break something, we should say sorry. In the doll dialogue, Xiaopu should tell Xiaojiang right now. In the empty pot story, the boy takes an empty pot to the king. The boy wins because he is honest. We can learn about honesty from both stories."
+        ]
+      ]
+    }
+  ]
+}

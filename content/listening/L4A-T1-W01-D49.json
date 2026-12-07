@@ -1,0 +1,528 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D49",
+  "pair_id": "4A-T1-W01-D49",
+  "publication_status": "formal",
+  "week": 10,
+  "day": 4,
+  "scope": "4A Unit 8 p63-p69",
+  "difficulty": "L2",
+  "course_id": "L4A-T1-W01-D49",
+  "title": "四上·第49课｜Unit 8空花盆的故事（听力）",
+  "course_type": "training",
+  "est_minutes": 21,
+  "scoring": {
+    "per_question": 4,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D49/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "C微调·p63-p69·诚信词汇辨别",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p63-p69，不作未掌握结论",
+          "options": [
+            "a lovely doll",
+            "an empty pot",
+            "a healthy breakfast"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "an empty pot"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p69·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "options": [
+            "a tall tree",
+            "a broken arm",
+            "a flower seed"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "a flower seed"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p69·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "options": [
+            "three days",
+            "three weeks",
+            "three months"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "three months"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p69·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "options": [
+            "boiled seeds",
+            "beautiful flowers",
+            "colourful leaves"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "boiled seeds"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q04.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p69·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "options": [
+            "the farmer",
+            "the winner",
+            "the worker"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "the winner"
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p69·信息对应",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "display": "An old king gives every child a flower seed.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "An old king gives every child a flower seed."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p69·信息对应",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "display": "The little boy waters the seed every day.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "The little boy waters the seed every day."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p69·信息对应",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "display": "The little boy's seed grows into a beautiful flower.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "The little boy's seed does not grow."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q08.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p69·信息对应",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "display": "The honest boy wins.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "The honest boy wins."
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q09.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p69·信息对应",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "display": "The king says the seeds can grow flowers.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "The king says the seeds are boiled."
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "C微调·p63-p69·句型与问答对应",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p63-p69，不作未掌握结论",
+          "options": [
+            "An empty doll.",
+            "A breakfast menu.",
+            "A flower seed."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "What does the old king give every child?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p69·句型与问答对应",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Once a month.",
+            "Every day.",
+            "Never."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "How often does the little boy water the seed?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q12.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p69·句型与问答对应",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "options": [
+            "A beautiful flower.",
+            "A new seed.",
+            "An empty pot."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "What does the boy take to the king?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q13.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p69·句型与问答对应",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "options": [
+            "The flowers are blue.",
+            "The seeds are boiled.",
+            "The pots are too big."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "Why can no flowers grow from the king's seeds?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q14.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p69·句型与问答对应",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "options": [
+            "The honest boy with the empty pot.",
+            "The child with the biggest flower.",
+            "The child with the most pots."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "Who wins in the end?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p69·诚信情境与细节",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "question_text": "What does each child get?",
+          "options": [
+            "A doll.",
+            "A book.",
+            "A flower seed."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "The old king gives every child a flower seed."
+            ],
+            [
+              "m",
+              "He wants to see their flowers in three months."
+            ],
+            [
+              "n",
+              "Question: What does each child get?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q16.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p69·诚信情境与细节",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "question_text": "What happens to the boy's seed?",
+          "options": [
+            "It becomes a tree.",
+            "It does not grow.",
+            "It becomes a big flower."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "I plant the seed and water it every day."
+            ],
+            [
+              "m",
+              "Does it grow?"
+            ],
+            [
+              "f",
+              "No, it does not."
+            ],
+            [
+              "n",
+              "Question: What happens to the boy's seed?"
+            ]
+          ],
+          "id": 17,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q17.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p69·诚信情境与细节",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "question_text": "Whose pot is empty?",
+          "options": [
+            "The old king's pot.",
+            "The little boy's pot.",
+            "All the children's pots."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "All the other children have beautiful flowers."
+            ],
+            [
+              "m",
+              "But the little boy's pot is empty."
+            ],
+            [
+              "n",
+              "Question: Whose pot is empty?"
+            ]
+          ],
+          "id": 18,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q18.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p69·诚信情境与细节",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "question_text": "Why is the boy the winner?",
+          "options": [
+            "He has the biggest flower.",
+            "He gives the king breakfast.",
+            "He is honest."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "The king says the boy is the winner."
+            ],
+            [
+              "m",
+              "Why?"
+            ],
+            [
+              "f",
+              "The seeds are boiled. The boy is honest."
+            ],
+            [
+              "n",
+              "Question: Why is the boy the winner?"
+            ]
+          ],
+          "id": 19,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q19.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p69·诚信情境与细节",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "question_text": "How do people feel about the king's choice?",
+          "options": [
+            "They are surprised.",
+            "They are hungry.",
+            "They are tired."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "The king smiles at the empty pot."
+            ],
+            [
+              "m",
+              "People are surprised."
+            ],
+            [
+              "n",
+              "Question: How do people feel about the king's choice?"
+            ]
+          ],
+          "id": 20,
+          "audio": "static/audio/listening/L4A-T1-W01-D49/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p69·短文取证",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "statement": "The king gives the children flower seeds.",
+          "answer": "true",
+          "id": 21
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p69·短文取证",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "statement": "The boy waters his seed every day.",
+          "answer": "true",
+          "id": 22
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p69·短文取证",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "statement": "The boy takes a beautiful flower to the king.",
+          "answer": "false",
+          "id": 23
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p69·短文取证",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "statement": "The seeds are boiled.",
+          "answer": "true",
+          "id": 24
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p69·短文取证",
+          "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组",
+          "statement": "The boy loses because his pot is empty.",
+          "answer": "false",
+          "id": 25
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D49/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "An old king gives every child a flower seed. A little boy plants the seed in his pot and waters it every day. But the seed does not grow. Three months later, the other children take beautiful flowers to the king. The boy takes an empty pot. The king says the boy is the winner. People are surprised. The king explains that the seeds are boiled, so no flowers can grow from them. The honest boy wins."
+        ]
+      ]
+    }
+  ]
+}

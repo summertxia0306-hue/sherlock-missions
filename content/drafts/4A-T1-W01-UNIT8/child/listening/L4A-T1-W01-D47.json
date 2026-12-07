@@ -1,0 +1,224 @@
+{
+  "course_id": "L4A-T1-W01-D47",
+  "pair_id": "4A-T1-W01-D47",
+  "study_pack": "4A-T1-W01-D47",
+  "course_version": "49f185f767a76fec",
+  "title": "四上·第47课｜Unit 8现在就说实话（听力）",
+  "week": 10,
+  "day": 2,
+  "course_type": "training",
+  "est_minutes": 14,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D47/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "a blue kite",
+            "a small book",
+            "a favourite doll"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "left arm",
+            "right arm",
+            "left leg"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "think about it",
+            "give it back",
+            "tell her about it"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "on time",
+            "right now",
+            "three months later"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 5,
+          "type": "sentence_judge",
+          "display": "Xiaopu is thinking about Xiaojiang's doll.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q05.mp3"
+        },
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "Xiaopu broke the doll's right arm.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "Mum says Xiaopu should tell the truth now.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "Mum says the right time is tomorrow.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 9,
+          "type": "question_response",
+          "options": [
+            "Xiaopu lost a book.",
+            "Mum gave it back.",
+            "Xiaopu broke its left arm."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "question_response",
+          "options": [
+            "Xiaopu worries that Xiaojiang may get angry.",
+            "Xiaopu is making breakfast.",
+            "Xiaopu is watering flowers."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q10.mp3"
+        },
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "Tomorrow.",
+            "Now.",
+            "Three months later."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "Hide the doll.",
+            "Wait for a long time.",
+            "Tell Xiaojiang about the doll."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 13,
+          "type": "dialogue_choice",
+          "options": [
+            "A flower.",
+            "A book.",
+            "A doll."
+          ],
+          "question_text": "What is Xiaopu thinking about?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "dialogue_choice",
+          "options": [
+            "Its left arm.",
+            "Its right arm.",
+            "Its left leg."
+          ],
+          "question_text": "Which part of the doll did Xiaopu break?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "dialogue_choice",
+          "options": [
+            "The breakfast menu.",
+            "The birthday party.",
+            "Xiaojiang getting angry."
+          ],
+          "question_text": "What is Xiaopu worried about?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q15.mp3"
+        },
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "Tell her tomorrow.",
+            "Tell her now.",
+            "Never tell her."
+          ],
+          "question_text": "What advice does Mum give?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D47/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D47/p01.mp3",
+      "questions": [
+        {
+          "id": 17,
+          "type": "passage_judge",
+          "statement": "Xiaopu talks to Mum at breakfast."
+        },
+        {
+          "id": 18,
+          "type": "passage_judge",
+          "statement": "Xiaopu broke the doll's right arm."
+        },
+        {
+          "id": 19,
+          "type": "passage_judge",
+          "statement": "Xiaopu is worried that Xiaojiang may get angry."
+        },
+        {
+          "id": 20,
+          "type": "passage_judge",
+          "statement": "Mum tells Xiaopu to wait until tomorrow."
+        }
+      ]
+    }
+  ]
+}

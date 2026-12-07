@@ -1,0 +1,85 @@
+{
+  "course_id": "S4A-T1-W01-D49",
+  "pair_id": "4A-T1-W01-D49",
+  "study_pack": "4A-T1-W01-D49",
+  "course_version": "67ce0673a71c3421",
+  "title": "四上·第49课｜Unit 8空花盆的故事（口语）",
+  "week": 10,
+  "day": 4,
+  "course_type": "training",
+  "est_minutes": 12,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "The king gives every child a flower seed.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D49/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "The boy waters it every day.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D49/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "The seed does not grow.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D49/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "The boy's pot is empty.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D49/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "The seeds are boiled.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D49/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "The honest boy wins.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D49/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：他给每个孩子一粒花种。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D49/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：他每天给它浇水。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D49/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：不，它没有发芽。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D49/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：他带去一个空花盆。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D49/q10.mp3"
+    },
+    {
+      "id": 11,
+      "type": "qa",
+      "hint": "用完整句回答：这些种子是煮过的。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D49/q11.mp3"
+    },
+    {
+      "id": 12,
+      "type": "qa",
+      "hint": "用完整句回答：诚实的男孩获胜了。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D49/q12.mp3"
+    }
+  ]
+}

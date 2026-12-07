@@ -1,0 +1,104 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D47",
+  "pair_id": "4A-T1-W01-D47",
+  "publication_status": "formal",
+  "week": 10,
+  "day": 2,
+  "scope": "4A Unit 8 p63-p67",
+  "difficulty": "L1",
+  "course_id": "S4A-T1-W01-D47",
+  "title": "四上·第47课｜Unit 8现在就说实话（口语）",
+  "course_type": "training",
+  "est_minutes": 10,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "I cannot stop thinking about the doll.",
+      "tag": "A主线·p63-p67·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D47/q01.mp3",
+      "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "I broke its left arm.",
+      "tag": "A主线·p63-p67·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D47/q02.mp3",
+      "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "You should tell her about it.",
+      "tag": "A主线·p63-p67·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D47/q03.mp3",
+      "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "I am thinking about the right time.",
+      "tag": "A主线·p63-p67·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D47/q04.mp3",
+      "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "The right time is now.",
+      "tag": "A主线·p63-p67·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D47/q05.mp3",
+      "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "I should tell her right now.",
+      "tag": "A主线·p63-p67·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D47/q06.mp3",
+      "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Act as Xiaopu. What happened to the doll?",
+      "expected": "I broke its left arm.",
+      "hint": "用完整句回答：我弄坏了它的左臂。",
+      "tag": "C微调·p63-p67·引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D47/q07.mp3",
+      "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p63-p67，不作未掌握结论"
+    },
+    {
+      "type": "qa",
+      "question": "What does Mum say Xiaopu should do?",
+      "expected": "Xiaopu should tell her about it.",
+      "hint": "用完整句回答：小浦应该把这件事告诉她。",
+      "tag": "A主线·p63-p67·引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D47/q08.mp3",
+      "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What is the right time to tell the truth in this dialogue?",
+      "expected": "The right time is now.",
+      "hint": "用完整句回答：合适的时间就是现在。",
+      "tag": "A主线·p63-p67·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D47/q09.mp3",
+      "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Act as Xiaopu. What should you do now?",
+      "expected": "I should tell her right now.",
+      "hint": "用完整句回答：我应该现在就告诉她。",
+      "tag": "A主线·p63-p67·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D47/q10.mp3",
+      "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

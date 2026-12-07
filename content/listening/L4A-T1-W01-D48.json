@@ -1,0 +1,431 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D48",
+  "pair_id": "4A-T1-W01-D48",
+  "publication_status": "formal",
+  "week": 10,
+  "day": 3,
+  "scope": "4A Unit 8 p63-p67",
+  "difficulty": "L2",
+  "course_id": "L4A-T1-W01-D48",
+  "title": "四上·第48课｜Unit 8我应该怎样做（听力）",
+  "course_type": "training",
+  "est_minutes": 17,
+  "scoring": {
+    "per_question": 5,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D48/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "C微调·p63-p67·诚信词汇辨别",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p63-p67，不作未掌握结论",
+          "options": [
+            "should tell",
+            "should tells",
+            "should telling"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "should tell"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p67·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "options": [
+            "should is",
+            "should be",
+            "should are"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "should be"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p67·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "options": [
+            "tell the truth",
+            "keep a book",
+            "give a gift"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "tell the truth"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p67·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "options": [
+            "be hungry",
+            "be angry",
+            "be honest"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "be honest"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p67·信息对应",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "display": "We should tell the truth.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "We should tell the truth."
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q05.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p67·信息对应",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "display": "She should tells the truth.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "She should tell the truth."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p67·信息对应",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "display": "Xiaopu should be honest.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Xiaopu should be honest."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p67·信息对应",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "display": "I should tell her tomorrow.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "I should tell her right now."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "C微调·p63-p67·句型与问答对应",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p63-p67，不作未掌握结论",
+          "options": [
+            "We should tell the truth.",
+            "We should tell lies.",
+            "We should tell a menu."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "What should we tell?"
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q09.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p67·句型与问答对应",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "options": [
+            "She should tell the truth.",
+            "She should tells the truth.",
+            "She should telling the truth."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "Which sentence gives good advice about being honest?"
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q10.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p67·句型与问答对应",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "options": [
+            "You should hides it.",
+            "You should wait forever.",
+            "You should be honest."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "Your friend is thinking about hiding the truth. What advice can you give?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p67·句型与问答对应",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Say nothing about it.",
+            "Tell Xiaojiang about it.",
+            "Hide the doll."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "Xiaopu has broken the doll. What should Xiaopu do?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p67·诚信情境与细节",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "question_text": "What should the first speaker do?",
+          "options": [
+            "Tell the friend about it.",
+            "Hide the doll.",
+            "Give a friend a gift."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "I broke the doll's left arm."
+            ],
+            [
+              "m",
+              "You should tell your friend about it."
+            ],
+            [
+              "n",
+              "Question: What should the first speaker do?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q13.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p67·诚信情境与细节",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "question_text": "Which advice does the second speaker give?",
+          "options": [
+            "Wait until tomorrow.",
+            "Never tell her.",
+            "Tell her now."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "Should I tell her tomorrow?"
+            ],
+            [
+              "m",
+              "The right time is now."
+            ],
+            [
+              "n",
+              "Question: Which advice does the second speaker give?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q14.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p67·诚信情境与细节",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "question_text": "What should both speakers do?",
+          "options": [
+            "Keep their word.",
+            "Tell a lie.",
+            "Keep the doll."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "My friend always keeps her word."
+            ],
+            [
+              "m",
+              "We should keep our word too."
+            ],
+            [
+              "n",
+              "Question: What should both speakers do?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q15.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p67·诚信情境与细节",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "question_text": "What does the second speaker advise?",
+          "options": [
+            "Be angry.",
+            "Be honest.",
+            "Be quiet forever."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "Should I be honest with my friend?"
+            ],
+            [
+              "m",
+              "Yes. You should tell the truth."
+            ],
+            [
+              "n",
+              "Question: What does the second speaker advise?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D48/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p67·短文取证",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "statement": "The class talks about honest friends.",
+          "answer": "true",
+          "id": 17
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p67·短文取证",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "statement": "An honest friend should tell lies.",
+          "answer": "false",
+          "id": 18
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p67·短文取证",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "statement": "Mum tells Xiaopu to be honest.",
+          "answer": "true",
+          "id": 19
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p67·短文取证",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "statement": "Mum says the right time is tomorrow.",
+          "answer": "false",
+          "id": 20
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D48/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "In our class, we talk about honest friends. A friend should tell the truth and keep promises. In the textbook dialogue, Xiaopu breaks a doll's arm and worries about telling Xiaojiang. Mum gives clear advice. Xiaopu should be honest and tell her right now. We should tell the truth too."
+        ]
+      ]
+    }
+  ]
+}

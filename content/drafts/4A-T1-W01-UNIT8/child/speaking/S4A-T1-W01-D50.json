@@ -1,0 +1,85 @@
+{
+  "course_id": "S4A-T1-W01-D50",
+  "pair_id": "4A-T1-W01-D50",
+  "study_pack": "4A-T1-W01-D50",
+  "course_version": "c98d42eed2207929",
+  "title": "四上·第50课｜Unit 8诚信提示与综合（口语）",
+  "week": 10,
+  "day": 5,
+  "course_type": "weekly_review",
+  "est_minutes": 12,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "I should give things back on time.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D50/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "I should say sorry.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D50/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "We should keep our word.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D50/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "We should tell the truth.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D50/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "I should be an honest child.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D50/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "The honest boy wins.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D50/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：我应该按时归还物品。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D50/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：我应该道歉。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D50/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：我们应该信守承诺。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D50/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：我们应该说实话。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D50/q10.mp3"
+    },
+    {
+      "id": 11,
+      "type": "qa",
+      "hint": "用完整句回答：我应该做一个诚实的孩子。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D50/q11.mp3"
+    },
+    {
+      "id": 12,
+      "type": "qa",
+      "hint": "用完整句回答：他因为诚实而获胜。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D50/q12.mp3"
+    }
+  ]
+}

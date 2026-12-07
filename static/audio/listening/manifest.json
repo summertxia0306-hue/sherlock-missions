@@ -10187,6 +10187,804 @@
    "voice": "en-US-AnaNeural",
    "rate": "-10%",
    "text": "Shenshen is making a video call with James. James is making a sandwich. Sandwiches are his favourite breakfast. He has them twice or three times a week. He thinks they are healthy and easy to make. Shenshen likes baozi best. There are vegetables and meat in his favourite baozi. They talk about their favourite breakfasts."
+  },
+  "16541e9f3620709d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "honest"
+  },
+  "4f760004cf5d9b49": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "tell the truth"
+  },
+  "57faf54fa86bc52b": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "keep her word"
+  },
+  "0ffc07e0bbe4ed39": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "give things back"
+  },
+  "2247660ab7473625": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "My friend always keeps her word."
+  },
+  "a2edf104bb4d1e3e": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "She gives things back on time."
+  },
+  "f1ba2a54f56abe1c": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "My friend always tells the truth."
+  },
+  "780bef5e30917c20": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "She never tells a lie."
+  },
+  "a964f6232c440276": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Your friend always tells the truth. What can you say about your friend?"
+  },
+  "f3ebc8f99a2008b7": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "You promise to give a book back. What is the honest thing to do?"
+  },
+  "e397db36a2b6dfc2": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What does an honest friend tell?"
+  },
+  "c3c618fb9e73c8eb": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Does the lovely friend in the song tell lies?"
+  },
+  "b4de22bf028ac17b": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "My friend always keeps her word."
+  },
+  "4719f69e2d15981a": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "She is an honest friend."
+  },
+  "319f648f7cb61b24": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does the friend always keep?"
+  },
+  "155254945fa83756": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Here is your book. I said I would give it back today."
+  },
+  "0a9dc8520c747b5f": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Thank you. You keep your word."
+  },
+  "6dc1069d429c0aaf": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does the first speaker give back?"
+  },
+  "66af99fd55f21ab7": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "My friend never tells a lie."
+  },
+  "42d015cb2bb5c88e": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "That is good. An honest friend tells the truth."
+  },
+  "4f078f1849c25cf0": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does an honest friend tell?"
+  },
+  "5f85e28fdedf18ea": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "I have a lovely friend."
+  },
+  "45ca02778028aba6": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "What is your friend like?"
+  },
+  "c3e88435494bb7c1": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "She tells the truth and gives things back on time."
+  },
+  "4bf3c12ef7be2c5d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What is the friend like?"
+  },
+  "74101ad438f88728": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I have a lovely friend. She always keeps her word. She gives things back on time. She always tells the truth and never tells a lie. I like my honest friend. We talk about what it means to be honest."
+  },
+  "e3670e1ae238c150": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "a favourite doll"
+  },
+  "6bf07875806f9fb2": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "left arm"
+  },
+  "e0a0f5555d36122a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "tell her about it"
+  },
+  "a192136afe7ac4c9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "right now"
+  },
+  "4b87f1d254ba4581": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Xiaopu is thinking about Xiaojiang's doll."
+  },
+  "303d564bc1b77915": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Xiaopu broke the doll's left arm."
+  },
+  "2b2654fb1efdecfb": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Mum says Xiaopu should tell the truth now."
+  },
+  "d0bddf8d70ce34a8": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Mum says the right time is now."
+  },
+  "6dd9d7a62daafb23": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What happened to the doll in the dialogue?"
+  },
+  "deb5d55f5ae33341": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Why has Xiaopu not told Xiaojiang yet?"
+  },
+  "f4c57b1bca515707": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What does Mum think is the right time to tell Xiaojiang?"
+  },
+  "911a72a96b02891b": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What should Xiaopu do now?"
+  },
+  "81cf77ea468dfb3c": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Are you all right, Xiaopu?"
+  },
+  "5f53f7b0a4576e03": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "No. I cannot stop thinking about Xiaojiang's favourite doll."
+  },
+  "ebb6de42a77dc596": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What is Xiaopu thinking about?"
+  },
+  "566e5cc853788685": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "What happened?"
+  },
+  "d6f3c2b0f8d1c163": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "I broke its left arm."
+  },
+  "30f2553e8af9f181": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which part of the doll did Xiaopu break?"
+  },
+  "0e7de96a76ecff25": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Did you tell Xiaojiang about it?"
+  },
+  "bf0b75c1f2127400": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "No. What if she gets angry?"
+  },
+  "b5590fd668d148a5": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "You should tell her about it."
+  },
+  "6b8f8bd89ebe25ff": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What is Xiaopu worried about?"
+  },
+  "f8d5bdd0a89b58d1": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "I am thinking about the right time to tell her."
+  },
+  "476b00de7f2521e2": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "The right time is now."
+  },
+  "575418f6e4053e52": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What advice does Mum give?"
+  },
+  "f30a40616349fa3f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "At breakfast, Xiaopu tells Mum about Xiaojiang's favourite doll. Xiaopu broke the doll's left arm. Xiaopu has not told Xiaojiang because she may get angry. Mum says Xiaopu should tell her about it. Xiaopu is thinking about the right time. Mum says the right time is now. Xiaopu agrees to tell her right now."
+  },
+  "ebca65332af7c6f4": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "should tell"
+  },
+  "68658eabee4bec84": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "should be"
+  },
+  "1fd60273bd9028a9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "be honest"
+  },
+  "1928e5c618f52af5": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "We should tell the truth."
+  },
+  "713997f29c3d94c9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "She should tell the truth."
+  },
+  "bd749045f7a0078a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Xiaopu should be honest."
+  },
+  "25af431d5942565b": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I should tell her right now."
+  },
+  "3d1aacd512f38952": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What should we tell?"
+  },
+  "54e9ab49120e4c3d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which sentence gives good advice about being honest?"
+  },
+  "259052a6cc7b28d2": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Your friend is thinking about hiding the truth. What advice can you give?"
+  },
+  "d47a566a45b8fc4f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Xiaopu has broken the doll. What should Xiaopu do?"
+  },
+  "d7611d0eafd35f03": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "I broke the doll's left arm."
+  },
+  "f8abfe8069a6d46f": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "You should tell your friend about it."
+  },
+  "6e00a235b1b9cd52": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What should the first speaker do?"
+  },
+  "974fa6dc1d707c78": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Should I tell her tomorrow?"
+  },
+  "28abde91ae3faed2": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which advice does the second speaker give?"
+  },
+  "a99147607b864b0c": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "We should keep our word too."
+  },
+  "901543097475451c": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What should both speakers do?"
+  },
+  "ef265b5ee7f0cfd8": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Should I be honest with my friend?"
+  },
+  "4fb56191f0d90856": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Yes. You should tell the truth."
+  },
+  "78dcfdbb6af4e38e": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does the second speaker advise?"
+  },
+  "79fecee1edff385f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In our class, we talk about honest friends. A friend should tell the truth and keep promises. In the textbook dialogue, Xiaopu breaks a doll's arm and worries about telling Xiaojiang. Mum gives clear advice. Xiaopu should be honest and tell her right now. We should tell the truth too."
+  },
+  "f5cefa358a0f5685": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "an empty pot"
+  },
+  "168af73da1b5f631": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "a flower seed"
+  },
+  "309095f33fa5dfb2": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "three months"
+  },
+  "ffb56b20b1890416": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "boiled seeds"
+  },
+  "53b136e6af59fa57": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "the winner"
+  },
+  "67e9252df150676c": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "An old king gives every child a flower seed."
+  },
+  "f410584987a3f607": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The little boy waters the seed every day."
+  },
+  "5e15641c572a8029": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The little boy's seed does not grow."
+  },
+  "3376574a8a9e9281": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The honest boy wins."
+  },
+  "54835738d1a70ad9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The king says the seeds are boiled."
+  },
+  "64ba959b68262618": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What does the old king give every child?"
+  },
+  "4b3899e942c53809": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "How often does the little boy water the seed?"
+  },
+  "76311df3188bcb49": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What does the boy take to the king?"
+  },
+  "932482a04cccb884": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Why can no flowers grow from the king's seeds?"
+  },
+  "72942e7aa8533480": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Who wins in the end?"
+  },
+  "05be0c173a443f57": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "The old king gives every child a flower seed."
+  },
+  "1727bb8e84f9c236": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "He wants to see their flowers in three months."
+  },
+  "d327e4630cec9fa4": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does each child get?"
+  },
+  "00a45f29908b9e10": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "I plant the seed and water it every day."
+  },
+  "f064b7d7734c3fbb": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Does it grow?"
+  },
+  "cebbfe4197d358f8": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What happens to the boy's seed?"
+  },
+  "21d68231f7543bfd": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "All the other children have beautiful flowers."
+  },
+  "e208eb681ccb4c59": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "But the little boy's pot is empty."
+  },
+  "ef1bb2c16f231eb6": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Whose pot is empty?"
+  },
+  "f86f541c36a82afc": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "The king says the boy is the winner."
+  },
+  "3e2818c2ce8ea5e0": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "The seeds are boiled. The boy is honest."
+  },
+  "0803b4fa82d138aa": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Why is the boy the winner?"
+  },
+  "4d360dd3a27e6b62": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "The king smiles at the empty pot."
+  },
+  "880bd78b92c72e79": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "People are surprised."
+  },
+  "f099335ab7c8e0ee": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: How do people feel about the king's choice?"
+  },
+  "098b366d9ff4fa15": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "An old king gives every child a flower seed. A little boy plants the seed in his pot and waters it every day. But the seed does not grow. Three months later, the other children take beautiful flowers to the king. The boy takes an empty pot. The king says the boy is the winner. People are surprised. The king explains that the seeds are boiled, so no flowers can grow from them. The honest boy wins."
+  },
+  "f6f868ef8477a4fb": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "on time"
+  },
+  "4ca0ec902958c84f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "say sorry"
+  },
+  "61d67f7ec6b9da6e": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "keep your word"
+  },
+  "c06a6b9677469f61": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I should give things back on time."
+  },
+  "c69ba59e999a8248": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I should say sorry about a broken doll."
+  },
+  "5db5009746e124cb": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "We should keep our word."
+  },
+  "3cec809224a0c79a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The honest boy wins with an empty pot."
+  },
+  "5467e4ba700228a6": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Xiaopu should tell Xiaojiang right now."
+  },
+  "39d58b21b6e09cb6": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "You break your friend's doll. What should you say?"
+  },
+  "3957ca0dae8a3c04": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "You borrow a book. What should you do?"
+  },
+  "436ac82a4be47809": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which sentence uses should correctly?"
+  },
+  "4cff37f9fb2bcefa": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What lesson does the empty pot story teach?"
+  },
+  "6948c9a10857b8d2": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What does it mean to keep your word?"
+  },
+  "19632d7ca6f0b706": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "I said I would give your book back today. Here it is."
+  },
+  "d7b28c4b5434de58": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Thank you for keeping your word."
+  },
+  "96aac8e19a30edbb": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does the first speaker do?"
+  },
+  "9e1ea7bedff021ee": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "I broke the doll. I am sorry."
+  },
+  "04f35fc5ead5f420": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Thank you for telling me the truth."
+  },
+  "5c17ffa78eb88732": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Why does the second speaker say thank you?"
+  },
+  "f1e8ce417c6be390": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "The boy has an empty pot."
+  },
+  "14aad705bc19a8b9": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "The king says he is the winner because he is honest."
+  },
+  "b40fb050ad33a242": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What makes the boy the winner?"
+  },
+  "e1a95015e1e9d4b8": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Should I tell my friend about the broken doll?"
+  },
+  "6ffe8ee8fbf2d830": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Yes, and you should say sorry."
+  },
+  "3d76edb4480d9db1": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "What are your tips for being honest?"
+  },
+  "fde20bb38c18389b": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Keep your word and give things back on time."
+  },
+  "e2b76c51001f9119": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which two tips does the second speaker give?"
+  },
+  "a22dfbcc7d24535d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Our class makes tips for being honest. We should tell the truth and keep our word. We should give things back on time. If we break something, we should say sorry. In the doll dialogue, Xiaopu should tell Xiaojiang right now. In the empty pot story, the boy takes an empty pot to the king. The boy wins because he is honest. We can learn about honesty from both stories."
   }
  },
  "courses": {
@@ -11397,6 +12195,114 @@
    "static/audio/listening/L4A-T1-W01-D45/p01.mp3": "5a9bcae150a32714",
    "static/audio/listening/L4A-T1-W01-D45/q16.mp3": "8e9e76fd07de24a7",
    "static/audio/listening/L4A-T1-W01-D45/q19.mp3": "0aa92fee4093d8bf"
+  },
+  "L4A-T1-W01-D46": {
+   "static/audio/listening/L4A-T1-W01-D46/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D46/q01.mp3": "1e868fdfb0ffb7ff",
+   "static/audio/listening/L4A-T1-W01-D46/q02.mp3": "ee9d0eee003fd442",
+   "static/audio/listening/L4A-T1-W01-D46/q03.mp3": "53560464d559b9df",
+   "static/audio/listening/L4A-T1-W01-D46/q04.mp3": "4f4c59f53e6853a0",
+   "static/audio/listening/L4A-T1-W01-D46/q05.mp3": "9b1d52854043285a",
+   "static/audio/listening/L4A-T1-W01-D46/q06.mp3": "a8627fc7f2517b74",
+   "static/audio/listening/L4A-T1-W01-D46/q07.mp3": "877954b4b24bf292",
+   "static/audio/listening/L4A-T1-W01-D46/q08.mp3": "259539e94f3ed8b8",
+   "static/audio/listening/L4A-T1-W01-D46/q09.mp3": "74e458f2a22dbdd0",
+   "static/audio/listening/L4A-T1-W01-D46/q10.mp3": "5eb6fc121108bdaa",
+   "static/audio/listening/L4A-T1-W01-D46/q11.mp3": "4785159bf1aa2bfc",
+   "static/audio/listening/L4A-T1-W01-D46/q12.mp3": "20fcc7d05011042d",
+   "static/audio/listening/L4A-T1-W01-D46/q13.mp3": "f7b1bc2f28267211",
+   "static/audio/listening/L4A-T1-W01-D46/q14.mp3": "eae9c8a1c7a2fcdb",
+   "static/audio/listening/L4A-T1-W01-D46/q15.mp3": "fddba0ede8cc4f76",
+   "static/audio/listening/L4A-T1-W01-D46/q16.mp3": "c667b801ab94aa63",
+   "static/audio/listening/L4A-T1-W01-D46/p01.mp3": "f09338b4fbed462a"
+  },
+  "L4A-T1-W01-D47": {
+   "static/audio/listening/L4A-T1-W01-D47/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D47/q01.mp3": "437442a3ce9af9f3",
+   "static/audio/listening/L4A-T1-W01-D47/q02.mp3": "cae60663d549c680",
+   "static/audio/listening/L4A-T1-W01-D47/q03.mp3": "03034a252b4bd1d2",
+   "static/audio/listening/L4A-T1-W01-D47/q04.mp3": "76fa231c5d3cd369",
+   "static/audio/listening/L4A-T1-W01-D47/q05.mp3": "09065b4dba61f82b",
+   "static/audio/listening/L4A-T1-W01-D47/q06.mp3": "e4bdbb6774ae36c2",
+   "static/audio/listening/L4A-T1-W01-D47/q07.mp3": "fea6d057a15075d0",
+   "static/audio/listening/L4A-T1-W01-D47/q08.mp3": "30f242824f455196",
+   "static/audio/listening/L4A-T1-W01-D47/q11.mp3": "5f03727b04594949",
+   "static/audio/listening/L4A-T1-W01-D47/q13.mp3": "1b6b3aaaea397501",
+   "static/audio/listening/L4A-T1-W01-D47/q14.mp3": "05e139137055d7e5",
+   "static/audio/listening/L4A-T1-W01-D47/q16.mp3": "3efda20f743f8760",
+   "static/audio/listening/L4A-T1-W01-D47/p01.mp3": "47b158dc0ea379fd",
+   "static/audio/listening/L4A-T1-W01-D47/q09.mp3": "e83cf9c89fb0410e",
+   "static/audio/listening/L4A-T1-W01-D47/q10.mp3": "974b02ba345793b1",
+   "static/audio/listening/L4A-T1-W01-D47/q12.mp3": "f519915a15fe3221",
+   "static/audio/listening/L4A-T1-W01-D47/q15.mp3": "c789332752a649a8"
+  },
+  "L4A-T1-W01-D48": {
+   "static/audio/listening/L4A-T1-W01-D48/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D48/q01.mp3": "4415af06aafc5e4c",
+   "static/audio/listening/L4A-T1-W01-D48/q02.mp3": "fe4d032ab8a1d49b",
+   "static/audio/listening/L4A-T1-W01-D48/q03.mp3": "ee9d0eee003fd442",
+   "static/audio/listening/L4A-T1-W01-D48/q04.mp3": "4d21521131dd7a78",
+   "static/audio/listening/L4A-T1-W01-D48/q05.mp3": "9a52e6d01d8cf1cb",
+   "static/audio/listening/L4A-T1-W01-D48/q06.mp3": "45a6198e9ffddcbd",
+   "static/audio/listening/L4A-T1-W01-D48/q07.mp3": "696c8e0e6156d15f",
+   "static/audio/listening/L4A-T1-W01-D48/q08.mp3": "bb1ff757858a2583",
+   "static/audio/listening/L4A-T1-W01-D48/q09.mp3": "b58e09c5a98f61ab",
+   "static/audio/listening/L4A-T1-W01-D48/q10.mp3": "cf430f3f63457c11",
+   "static/audio/listening/L4A-T1-W01-D48/q11.mp3": "671c9d4d8e55764d",
+   "static/audio/listening/L4A-T1-W01-D48/q12.mp3": "10b72c84f5bf5d90",
+   "static/audio/listening/L4A-T1-W01-D48/q14.mp3": "e381519ae6900def",
+   "static/audio/listening/L4A-T1-W01-D48/q15.mp3": "b7e0775b785391e9",
+   "static/audio/listening/L4A-T1-W01-D48/q16.mp3": "7dff7ea18b8c294f",
+   "static/audio/listening/L4A-T1-W01-D48/p01.mp3": "ba5b5462a8954187",
+   "static/audio/listening/L4A-T1-W01-D48/q13.mp3": "83d89f3a6a7eca74"
+  },
+  "L4A-T1-W01-D49": {
+   "static/audio/listening/L4A-T1-W01-D49/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D49/q01.mp3": "fd865a43687472e0",
+   "static/audio/listening/L4A-T1-W01-D49/q02.mp3": "277240f969d5acbc",
+   "static/audio/listening/L4A-T1-W01-D49/q05.mp3": "0753676a0d899d85",
+   "static/audio/listening/L4A-T1-W01-D49/q06.mp3": "5d1f93b0d30d6980",
+   "static/audio/listening/L4A-T1-W01-D49/q07.mp3": "1b7522b8d5515a7c",
+   "static/audio/listening/L4A-T1-W01-D49/q08.mp3": "3260a6d8c4c4431a",
+   "static/audio/listening/L4A-T1-W01-D49/q09.mp3": "fca6db819da033d7",
+   "static/audio/listening/L4A-T1-W01-D49/q10.mp3": "96b1db20f1538ef0",
+   "static/audio/listening/L4A-T1-W01-D49/q11.mp3": "120b69906fb86242",
+   "static/audio/listening/L4A-T1-W01-D49/q12.mp3": "15974e9fae546fae",
+   "static/audio/listening/L4A-T1-W01-D49/q13.mp3": "5cb979a9501d78c1",
+   "static/audio/listening/L4A-T1-W01-D49/q14.mp3": "35d728ed6ab45890",
+   "static/audio/listening/L4A-T1-W01-D49/q15.mp3": "8263a475c0455449",
+   "static/audio/listening/L4A-T1-W01-D49/q16.mp3": "5be1c27b4acc4cc7",
+   "static/audio/listening/L4A-T1-W01-D49/q17.mp3": "5c424388b2e663df",
+   "static/audio/listening/L4A-T1-W01-D49/q18.mp3": "a2b5593bf6c4121b",
+   "static/audio/listening/L4A-T1-W01-D49/q19.mp3": "4ed740e02e59ff26",
+   "static/audio/listening/L4A-T1-W01-D49/q20.mp3": "cafa520f28dae31e",
+   "static/audio/listening/L4A-T1-W01-D49/q03.mp3": "e5c272a0f8be2bcd",
+   "static/audio/listening/L4A-T1-W01-D49/q04.mp3": "9f64089a34ff2463",
+   "static/audio/listening/L4A-T1-W01-D49/p01.mp3": "ad6eb75835eb459f"
+  },
+  "L4A-T1-W01-D50": {
+   "static/audio/listening/L4A-T1-W01-D50/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D50/q01.mp3": "e1b5d864c647a8dd",
+   "static/audio/listening/L4A-T1-W01-D50/q02.mp3": "335e352fb39723b8",
+   "static/audio/listening/L4A-T1-W01-D50/q03.mp3": "0b44fed02126315f",
+   "static/audio/listening/L4A-T1-W01-D50/q04.mp3": "4d21521131dd7a78",
+   "static/audio/listening/L4A-T1-W01-D50/q05.mp3": "ee9d0eee003fd442",
+   "static/audio/listening/L4A-T1-W01-D50/q06.mp3": "99f858f0f9bf17c7",
+   "static/audio/listening/L4A-T1-W01-D50/q07.mp3": "b83945b80936789d",
+   "static/audio/listening/L4A-T1-W01-D50/q09.mp3": "9b29197d765a9c58",
+   "static/audio/listening/L4A-T1-W01-D50/q10.mp3": "daa716afbec3b4b9",
+   "static/audio/listening/L4A-T1-W01-D50/q11.mp3": "05cba1dee9811b69",
+   "static/audio/listening/L4A-T1-W01-D50/q12.mp3": "02fc4a610f4630bc",
+   "static/audio/listening/L4A-T1-W01-D50/q13.mp3": "45031908a07e435d",
+   "static/audio/listening/L4A-T1-W01-D50/q14.mp3": "114cf37d61707f60",
+   "static/audio/listening/L4A-T1-W01-D50/q15.mp3": "2361a21043ac6877",
+   "static/audio/listening/L4A-T1-W01-D50/q16.mp3": "5105f515038700a9",
+   "static/audio/listening/L4A-T1-W01-D50/q19.mp3": "3765dc90978a4bf5",
+   "static/audio/listening/L4A-T1-W01-D50/p01.mp3": "377957a529c51fe3",
+   "static/audio/listening/L4A-T1-W01-D50/q08.mp3": "a43ba3ca49497e5d",
+   "static/audio/listening/L4A-T1-W01-D50/q17.mp3": "7c293786d9d38af0",
+   "static/audio/listening/L4A-T1-W01-D50/q18.mp3": "a9b5c88196117ae9",
+   "static/audio/listening/L4A-T1-W01-D50/q20.mp3": "6341ed7bb60d07ba"
   }
  }
 }

@@ -1,0 +1,57 @@
+[
+  {
+    "course_id": "S4A-T1-W01-D46",
+    "course_version": "a4c555386f72905a",
+    "title": "四上·第46课｜Unit 8诚实的朋友（口语）",
+    "course_type": "training",
+    "week": 10,
+    "day": 1,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D46",
+    "study_pack": "4A-T1-W01-D46"
+  },
+  {
+    "course_id": "S4A-T1-W01-D47",
+    "course_version": "b36f1cde403ac9af",
+    "title": "四上·第47课｜Unit 8现在就说实话（口语）",
+    "course_type": "training",
+    "week": 10,
+    "day": 2,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D47",
+    "study_pack": "4A-T1-W01-D47"
+  },
+  {
+    "course_id": "S4A-T1-W01-D48",
+    "course_version": "423de179e54b9126",
+    "title": "四上·第48课｜Unit 8我应该怎样做（口语）",
+    "course_type": "training",
+    "week": 10,
+    "day": 3,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D48",
+    "study_pack": "4A-T1-W01-D48"
+  },
+  {
+    "course_id": "S4A-T1-W01-D49",
+    "course_version": "67ce0673a71c3421",
+    "title": "四上·第49课｜Unit 8空花盆的故事（口语）",
+    "course_type": "training",
+    "week": 10,
+    "day": 4,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D49",
+    "study_pack": "4A-T1-W01-D49"
+  },
+  {
+    "course_id": "S4A-T1-W01-D50",
+    "course_version": "c98d42eed2207929",
+    "title": "四上·第50课｜Unit 8诚信提示与综合（口语）",
+    "course_type": "weekly_review",
+    "week": 10,
+    "day": 5,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D50",
+    "study_pack": "4A-T1-W01-D50"
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D49",
+  "pair_id": "4A-T1-W01-D49",
+  "publication_status": "formal",
+  "week": 10,
+  "day": 4,
+  "scope": "4A Unit 8 p63-p69",
+  "difficulty": "L2",
+  "course_id": "S4A-T1-W01-D49",
+  "title": "四上·第49课｜Unit 8空花盆的故事（口语）",
+  "course_type": "training",
+  "est_minutes": 12,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "The king gives every child a flower seed.",
+      "tag": "A主线·p63-p69·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D49/q01.mp3",
+      "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "The boy waters it every day.",
+      "tag": "A主线·p63-p69·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D49/q02.mp3",
+      "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "The seed does not grow.",
+      "tag": "A主线·p63-p69·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D49/q03.mp3",
+      "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "The boy's pot is empty.",
+      "tag": "A主线·p63-p69·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D49/q04.mp3",
+      "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "The seeds are boiled.",
+      "tag": "A主线·p63-p69·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D49/q05.mp3",
+      "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "The honest boy wins.",
+      "tag": "A主线·p63-p69·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D49/q06.mp3",
+      "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What does the king give every child?",
+      "expected": "He gives every child a flower seed.",
+      "hint": "用完整句回答：他给每个孩子一粒花种。",
+      "tag": "C微调·p63-p69·引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D49/q07.mp3",
+      "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p63-p69，不作未掌握结论"
+    },
+    {
+      "type": "qa",
+      "question": "How often does the boy water the seed?",
+      "expected": "He waters it every day.",
+      "hint": "用完整句回答：他每天给它浇水。",
+      "tag": "A主线·p63-p69·引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D49/q08.mp3",
+      "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Does the boy's seed grow?",
+      "expected": "No, it does not grow.",
+      "hint": "用完整句回答：不，它没有发芽。",
+      "tag": "A主线·p63-p69·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D49/q09.mp3",
+      "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What does the boy take to the king?",
+      "expected": "He takes an empty pot.",
+      "hint": "用完整句回答：他带去一个空花盆。",
+      "tag": "A主线·p63-p69·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D49/q10.mp3",
+      "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Why can no flowers grow from the seeds?",
+      "expected": "The seeds are boiled.",
+      "hint": "用完整句回答：这些种子是煮过的。",
+      "tag": "A主线·p63-p69·引导问答与信息对应",
+      "id": 11,
+      "audio": "static/audio/speaking/S4A-T1-W01-D49/q11.mp3",
+      "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Who wins in the end?",
+      "expected": "The honest boy wins.",
+      "hint": "用完整句回答：诚实的男孩获胜了。",
+      "tag": "A主线·p63-p69·引导问答与信息对应",
+      "id": 12,
+      "audio": "static/audio/speaking/S4A-T1-W01-D49/q12.mp3",
+      "parent_note": "确认版教材p63-p69主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "course_id": "L4A-T1-W01-D50",
+  "pair_id": "4A-T1-W01-D50",
+  "study_pack": "4A-T1-W01-D50",
+  "course_version": "82a493c253c90976",
+  "title": "四上·第50课｜Unit 8诚信提示与综合（听力）",
+  "week": 10,
+  "day": 5,
+  "course_type": "weekly_test",
+  "est_minutes": 25,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D50/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "on time",
+            "right arm",
+            "three seeds"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "tell a lie",
+            "grow flowers",
+            "say sorry"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "keep your word",
+            "keep a pot",
+            "give a seed"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "be healthy",
+            "be honest",
+            "be hungry"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q04.mp3"
+        },
+        {
+          "id": 5,
+          "type": "word_choice",
+          "options": [
+            "take a photo",
+            "have breakfast",
+            "tell the truth"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 1,
+      "questions": [
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "I should give things back on time.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "I should hide a broken doll.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "We should keep our word.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q08.mp3"
+        },
+        {
+          "id": 9,
+          "type": "sentence_judge",
+          "display": "The honest boy wins with an empty pot.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "sentence_judge",
+          "display": "Xiaopu should tell Xiaojiang tomorrow.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "I am sorry.",
+            "I never saw the doll.",
+            "It is breakfast time."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "Give it back on time.",
+            "Keep it forever.",
+            "Hide it in a pot."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q12.mp3"
+        },
+        {
+          "id": 13,
+          "type": "question_response",
+          "options": [
+            "He should tells the truth.",
+            "He should telling the truth.",
+            "He should tell the truth."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "question_response",
+          "options": [
+            "We should always have flowers.",
+            "We should be honest.",
+            "We should hide empty pots."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "question_response",
+          "options": [
+            "Always tell lies.",
+            "Keep every book you borrow.",
+            "Do what you promise to do."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "Hides the book.",
+            "Gives the book back on time.",
+            "Breaks the book."
+          ],
+          "question_text": "What does the first speaker do?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q16.mp3"
+        },
+        {
+          "id": 17,
+          "type": "dialogue_choice",
+          "options": [
+            "For telling the truth.",
+            "For making breakfast.",
+            "For growing a flower."
+          ],
+          "question_text": "Why does the second speaker say thank you?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q17.mp3"
+        },
+        {
+          "id": 18,
+          "type": "dialogue_choice",
+          "options": [
+            "A beautiful flower.",
+            "A large pot.",
+            "Being honest."
+          ],
+          "question_text": "What makes the boy the winner?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q18.mp3"
+        },
+        {
+          "id": 19,
+          "type": "dialogue_choice",
+          "options": [
+            "Hide the doll.",
+            "Wait for three months.",
+            "Tell the friend and say sorry."
+          ],
+          "question_text": "What should the first speaker do?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q19.mp3"
+        },
+        {
+          "id": 20,
+          "type": "dialogue_choice",
+          "options": [
+            "Keep your word and return things on time.",
+            "Grow flowers and water seeds.",
+            "Eat bread and drink milk."
+          ],
+          "question_text": "Which two tips does the second speaker give?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D50/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D50/p01.mp3",
+      "questions": [
+        {
+          "id": 21,
+          "type": "passage_judge",
+          "statement": "The class makes tips for being honest."
+        },
+        {
+          "id": 22,
+          "type": "passage_judge",
+          "statement": "The tips say we should keep things we borrow forever."
+        },
+        {
+          "id": 23,
+          "type": "passage_judge",
+          "statement": "We should say sorry if we break something."
+        },
+        {
+          "id": 24,
+          "type": "passage_judge",
+          "statement": "Xiaopu should tell Xiaojiang right now."
+        },
+        {
+          "id": 25,
+          "type": "passage_judge",
+          "statement": "The boy wins because he has the biggest flower."
+        }
+      ]
+    }
+  ]
+}

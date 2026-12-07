@@ -1,0 +1,2050 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "generation_status": "READY_TO_GENERATE",
+  "publication_status": "formal",
+  "expected_listening_outputs": 98,
+  "expected_speaking_outputs": 56,
+  "expected_total_outputs": 154,
+  "items": [
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D46/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "honest"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "tell the truth"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "keep her word"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "give things back"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "My friend always keeps her word."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "She gives things back on time."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "My friend always tells the truth."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "She never tells a lie."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "Your friend always tells the truth. What can you say about your friend?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "You promise to give a book back. What is the honest thing to do?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "What does an honest friend tell?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "Does the lovely friend in the song tell lies?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q13.mp3",
+      "clips": [
+        [
+          "f",
+          "My friend always keeps her word."
+        ],
+        [
+          "m",
+          "She is an honest friend."
+        ],
+        [
+          "n",
+          "Question: What does the friend always keep?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q14.mp3",
+      "clips": [
+        [
+          "f",
+          "Here is your book. I said I would give it back today."
+        ],
+        [
+          "m",
+          "Thank you. You keep your word."
+        ],
+        [
+          "n",
+          "Question: What does the first speaker give back?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q15.mp3",
+      "clips": [
+        [
+          "f",
+          "My friend never tells a lie."
+        ],
+        [
+          "m",
+          "That is good. An honest friend tells the truth."
+        ],
+        [
+          "n",
+          "Question: What does an honest friend tell?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D46/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "I have a lovely friend."
+        ],
+        [
+          "m",
+          "What is your friend like?"
+        ],
+        [
+          "f",
+          "She tells the truth and gives things back on time."
+        ],
+        [
+          "n",
+          "Question: What is the friend like?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D46",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D46/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "I have a lovely friend. She always keeps her word. She gives things back on time. She always tells the truth and never tells a lie. I like my honest friend. We talk about what it means to be honest."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D47/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "a favourite doll"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "left arm"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "tell her about it"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "right now"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "Xiaopu is thinking about Xiaojiang's doll."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "Xiaopu broke the doll's left arm."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "Mum says Xiaopu should tell the truth now."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "Mum says the right time is now."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "What happened to the doll in the dialogue?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "Why has Xiaopu not told Xiaojiang yet?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "What does Mum think is the right time to tell Xiaojiang?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "What should Xiaopu do now?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q13.mp3",
+      "clips": [
+        [
+          "f",
+          "Are you all right, Xiaopu?"
+        ],
+        [
+          "m",
+          "No. I cannot stop thinking about Xiaojiang's favourite doll."
+        ],
+        [
+          "n",
+          "Question: What is Xiaopu thinking about?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q14.mp3",
+      "clips": [
+        [
+          "f",
+          "What happened?"
+        ],
+        [
+          "m",
+          "I broke its left arm."
+        ],
+        [
+          "n",
+          "Question: Which part of the doll did Xiaopu break?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q15.mp3",
+      "clips": [
+        [
+          "f",
+          "Did you tell Xiaojiang about it?"
+        ],
+        [
+          "m",
+          "No. What if she gets angry?"
+        ],
+        [
+          "f",
+          "You should tell her about it."
+        ],
+        [
+          "n",
+          "Question: What is Xiaopu worried about?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D47/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "I am thinking about the right time to tell her."
+        ],
+        [
+          "m",
+          "The right time is now."
+        ],
+        [
+          "n",
+          "Question: What advice does Mum give?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D47",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D47/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "At breakfast, Xiaopu tells Mum about Xiaojiang's favourite doll. Xiaopu broke the doll's left arm. Xiaopu has not told Xiaojiang because she may get angry. Mum says Xiaopu should tell her about it. Xiaopu is thinking about the right time. Mum says the right time is now. Xiaopu agrees to tell her right now."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D48/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "should tell"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "should be"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "tell the truth"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "be honest"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "We should tell the truth."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "She should tell the truth."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "Xiaopu should be honest."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "I should tell her right now."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "What should we tell?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "Which sentence gives good advice about being honest?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "Your friend is thinking about hiding the truth. What advice can you give?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "Xiaopu has broken the doll. What should Xiaopu do?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q13.mp3",
+      "clips": [
+        [
+          "f",
+          "I broke the doll's left arm."
+        ],
+        [
+          "m",
+          "You should tell your friend about it."
+        ],
+        [
+          "n",
+          "Question: What should the first speaker do?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q14.mp3",
+      "clips": [
+        [
+          "f",
+          "Should I tell her tomorrow?"
+        ],
+        [
+          "m",
+          "The right time is now."
+        ],
+        [
+          "n",
+          "Question: Which advice does the second speaker give?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q15.mp3",
+      "clips": [
+        [
+          "f",
+          "My friend always keeps her word."
+        ],
+        [
+          "m",
+          "We should keep our word too."
+        ],
+        [
+          "n",
+          "Question: What should both speakers do?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D48/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "Should I be honest with my friend?"
+        ],
+        [
+          "m",
+          "Yes. You should tell the truth."
+        ],
+        [
+          "n",
+          "Question: What does the second speaker advise?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D48",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D48/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "In our class, we talk about honest friends. A friend should tell the truth and keep promises. In the textbook dialogue, Xiaopu breaks a doll's arm and worries about telling Xiaojiang. Mum gives clear advice. Xiaopu should be honest and tell her right now. We should tell the truth too."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D49/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "an empty pot"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "a flower seed"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "three months"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "boiled seeds"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "the winner"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "An old king gives every child a flower seed."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "The little boy waters the seed every day."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "The little boy's seed does not grow."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "The honest boy wins."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "The king says the seeds are boiled."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "What does the old king give every child?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "How often does the little boy water the seed?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q13.mp3",
+      "clips": [
+        [
+          "n",
+          "What does the boy take to the king?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q14.mp3",
+      "clips": [
+        [
+          "n",
+          "Why can no flowers grow from the king's seeds?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q15.mp3",
+      "clips": [
+        [
+          "n",
+          "Who wins in the end?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "The old king gives every child a flower seed."
+        ],
+        [
+          "m",
+          "He wants to see their flowers in three months."
+        ],
+        [
+          "n",
+          "Question: What does each child get?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_17",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q17.mp3",
+      "clips": [
+        [
+          "f",
+          "I plant the seed and water it every day."
+        ],
+        [
+          "m",
+          "Does it grow?"
+        ],
+        [
+          "f",
+          "No, it does not."
+        ],
+        [
+          "n",
+          "Question: What happens to the boy's seed?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_18",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q18.mp3",
+      "clips": [
+        [
+          "f",
+          "All the other children have beautiful flowers."
+        ],
+        [
+          "m",
+          "But the little boy's pot is empty."
+        ],
+        [
+          "n",
+          "Question: Whose pot is empty?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_19",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q19.mp3",
+      "clips": [
+        [
+          "f",
+          "The king says the boy is the winner."
+        ],
+        [
+          "m",
+          "Why?"
+        ],
+        [
+          "f",
+          "The seeds are boiled. The boy is honest."
+        ],
+        [
+          "n",
+          "Question: Why is the boy the winner?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "question_20",
+      "path": "static/audio/listening/L4A-T1-W01-D49/q20.mp3",
+      "clips": [
+        [
+          "f",
+          "The king smiles at the empty pot."
+        ],
+        [
+          "m",
+          "People are surprised."
+        ],
+        [
+          "n",
+          "Question: How do people feel about the king's choice?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D49",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D49/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "An old king gives every child a flower seed. A little boy plants the seed in his pot and waters it every day. But the seed does not grow. Three months later, the other children take beautiful flowers to the king. The boy takes an empty pot. The king says the boy is the winner. People are surprised. The king explains that the seeds are boiled, so no flowers can grow from them. The honest boy wins."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D50/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "on time"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "say sorry"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "keep your word"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "be honest"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "tell the truth"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "I should give things back on time."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "I should say sorry about a broken doll."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "We should keep our word."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "The honest boy wins with an empty pot."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "Xiaopu should tell Xiaojiang right now."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "You break your friend's doll. What should you say?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "You borrow a book. What should you do?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q13.mp3",
+      "clips": [
+        [
+          "n",
+          "Which sentence uses should correctly?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q14.mp3",
+      "clips": [
+        [
+          "n",
+          "What lesson does the empty pot story teach?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q15.mp3",
+      "clips": [
+        [
+          "n",
+          "What does it mean to keep your word?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "I said I would give your book back today. Here it is."
+        ],
+        [
+          "m",
+          "Thank you for keeping your word."
+        ],
+        [
+          "n",
+          "Question: What does the first speaker do?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_17",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q17.mp3",
+      "clips": [
+        [
+          "f",
+          "I broke the doll. I am sorry."
+        ],
+        [
+          "m",
+          "Thank you for telling me the truth."
+        ],
+        [
+          "n",
+          "Question: Why does the second speaker say thank you?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_18",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q18.mp3",
+      "clips": [
+        [
+          "f",
+          "The boy has an empty pot."
+        ],
+        [
+          "m",
+          "The king says he is the winner because he is honest."
+        ],
+        [
+          "n",
+          "Question: What makes the boy the winner?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_19",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q19.mp3",
+      "clips": [
+        [
+          "f",
+          "Should I tell my friend about the broken doll?"
+        ],
+        [
+          "m",
+          "Yes, and you should say sorry."
+        ],
+        [
+          "n",
+          "Question: What should the first speaker do?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "question_20",
+      "path": "static/audio/listening/L4A-T1-W01-D50/q20.mp3",
+      "clips": [
+        [
+          "f",
+          "What are your tips for being honest?"
+        ],
+        [
+          "m",
+          "Keep your word and give things back on time."
+        ],
+        [
+          "n",
+          "Question: Which two tips does the second speaker give?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D50",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D50/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "Our class makes tips for being honest. We should tell the truth and keep our word. We should give things back on time. If we break something, we should say sorry. In the doll dialogue, Xiaopu should tell Xiaojiang right now. In the empty pot story, the boy takes an empty pot to the king. The boy wins because he is honest. We can learn about honesty from both stories."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D46",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D46/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "I have a lovely friend."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D46",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D46/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "She always keeps her word."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D46",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D46/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "She gives things back on time."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D46",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D46/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "She always tells the truth."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D46",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D46/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "She never tells a lie."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D46",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D46/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "My friend is honest."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D46",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D46/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "What does your honest friend always tell?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D46",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D46/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "What does your friend always keep?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D46",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D46/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "What does your friend do with things she borrows?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D46",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D46/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "What is your friend like?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D47",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D47/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "I cannot stop thinking about the doll."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D47",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D47/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "I broke its left arm."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D47",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D47/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "You should tell her about it."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D47",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D47/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "I am thinking about the right time."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D47",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D47/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "The right time is now."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D47",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D47/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "I should tell her right now."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D47",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D47/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "Act as Xiaopu. What happened to the doll?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D47",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D47/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "What does Mum say Xiaopu should do?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D47",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D47/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "What is the right time to tell the truth in this dialogue?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D47",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D47/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "Act as Xiaopu. What should you do now?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D48",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D48/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "We should tell the truth."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D48",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D48/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "I should be honest."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D48",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D48/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "You should tell her about it."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D48",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D48/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "She should keep her word."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D48",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D48/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "He should give things back."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D48",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D48/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "I should tell her right now."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D48",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D48/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "What should we tell?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D48",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D48/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "What advice can you give about being honest?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D48",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D48/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "What should she keep?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D48",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D48/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "What should he do with things he borrows?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D48",
+      "kind": "question_11_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D48/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "Act as Xiaopu. What should you do right now?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D48",
+      "kind": "question_12_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D48/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "What advice does Mum give about the doll?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D49",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D49/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "The king gives every child a flower seed."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D49",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D49/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "The boy waters it every day."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D49",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D49/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "The seed does not grow."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D49",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D49/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "The boy's pot is empty."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D49",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D49/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "The seeds are boiled."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D49",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D49/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "The honest boy wins."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D49",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D49/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "What does the king give every child?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D49",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D49/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "How often does the boy water the seed?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D49",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D49/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "Does the boy's seed grow?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D49",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D49/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "What does the boy take to the king?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D49",
+      "kind": "question_11_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D49/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "Why can no flowers grow from the seeds?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D49",
+      "kind": "question_12_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D49/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "Who wins in the end?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D50",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D50/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "I should give things back on time."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D50",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D50/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "I should say sorry."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D50",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D50/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "We should keep our word."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D50",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D50/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "We should tell the truth."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D50",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D50/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "I should be an honest child."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D50",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D50/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "The honest boy wins."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D50",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D50/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "What should you do with things you borrow?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D50",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D50/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "What should you do if you break something?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D50",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D50/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "What should we keep?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D50",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D50/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "What should we tell?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D50",
+      "kind": "question_11_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D50/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "What kind of child should you be?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D50",
+      "kind": "question_12_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D50/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "Why does the boy with the empty pot win?"
+        ]
+      ]
+    }
+  ]
+}

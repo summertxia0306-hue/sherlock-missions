@@ -1,0 +1,435 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D46",
+  "pair_id": "4A-T1-W01-D46",
+  "publication_status": "formal",
+  "week": 10,
+  "day": 1,
+  "scope": "4A Unit 8 p63-p65",
+  "difficulty": "L1",
+  "course_id": "L4A-T1-W01-D46",
+  "title": "四上·第46课｜Unit 8诚实的朋友（听力）",
+  "course_type": "training",
+  "est_minutes": 12,
+  "scoring": {
+    "per_question": 5,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D46/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "C微调·p63-p65·诚信词汇辨别",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p63-p65，不作未掌握结论",
+          "options": [
+            "honest",
+            "happy",
+            "healthy"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "honest"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p65·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "options": [
+            "keep your word",
+            "tell the truth",
+            "give things back"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "tell the truth"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p65·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "options": [
+            "tell a lie",
+            "give things back",
+            "keep her word"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "keep her word"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p65·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "options": [
+            "tell the truth",
+            "give things back",
+            "keep your word"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "give things back"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p65·信息对应",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "display": "My friend always keeps her word.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "My friend always keeps her word."
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q05.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p65·信息对应",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "display": "She gives things back every day.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "She gives things back on time."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p65·信息对应",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "display": "My friend always tells the truth.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "My friend always tells the truth."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p65·信息对应",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "display": "She always tells a lie.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "She never tells a lie."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "C微调·p63-p65·句型与问答对应",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p63-p65，不作未掌握结论",
+          "options": [
+            "My friend tells lies.",
+            "My friend is honest.",
+            "My friend is a farmer."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "Your friend always tells the truth. What can you say about your friend?"
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q09.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p65·句型与问答对应",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Keep the book forever.",
+            "Give the book back on time.",
+            "Hide the book."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "You promise to give a book back. What is the honest thing to do?"
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q10.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p65·句型与问答对应",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "options": [
+            "The truth.",
+            "A lie.",
+            "A menu."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "What does an honest friend tell?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p65·句型与问答对应",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Yes, she always tells lies.",
+            "She gives a flower.",
+            "No, she never tells a lie."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "Does the lovely friend in the song tell lies?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p65·诚信情境与细节",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "question_text": "What does the friend always keep?",
+          "options": [
+            "Her book.",
+            "Her pen.",
+            "Her word."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "My friend always keeps her word."
+            ],
+            [
+              "m",
+              "She is an honest friend."
+            ],
+            [
+              "n",
+              "Question: What does the friend always keep?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q13.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p65·诚信情境与细节",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "question_text": "What does the first speaker give back?",
+          "options": [
+            "A book.",
+            "A doll.",
+            "A flower."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "Here is your book. I said I would give it back today."
+            ],
+            [
+              "m",
+              "Thank you. You keep your word."
+            ],
+            [
+              "n",
+              "Question: What does the first speaker give back?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q14.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p65·诚信情境与细节",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "question_text": "What does an honest friend tell?",
+          "options": [
+            "A story about breakfast.",
+            "The truth.",
+            "A lie."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "My friend never tells a lie."
+            ],
+            [
+              "m",
+              "That is good. An honest friend tells the truth."
+            ],
+            [
+              "n",
+              "Question: What does an honest friend tell?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q15.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p65·诚信情境与细节",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "question_text": "What is the friend like?",
+          "options": [
+            "Angry.",
+            "Honest.",
+            "Hungry."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "I have a lovely friend."
+            ],
+            [
+              "m",
+              "What is your friend like?"
+            ],
+            [
+              "f",
+              "She tells the truth and gives things back on time."
+            ],
+            [
+              "n",
+              "Question: What is the friend like?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D46/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p65·短文取证",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "statement": "The speaker has a lovely friend.",
+          "answer": "true",
+          "id": 17
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p65·短文取证",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "statement": "The friend gives things back on time.",
+          "answer": "true",
+          "id": 18
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p65·短文取证",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "statement": "The friend never keeps her word.",
+          "answer": "false",
+          "id": 19
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p65·短文取证",
+          "parent_note": "确认版教材p63-p65主线或不增加新知识的同语境受控重组",
+          "statement": "The friend always tells lies.",
+          "answer": "false",
+          "id": 20
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D46/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "I have a lovely friend. She always keeps her word. She gives things back on time. She always tells the truth and never tells a lie. I like my honest friend. We talk about what it means to be honest."
+        ]
+      ]
+    }
+  ]
+}

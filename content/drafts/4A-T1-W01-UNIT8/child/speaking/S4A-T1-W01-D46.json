@@ -1,0 +1,73 @@
+{
+  "course_id": "S4A-T1-W01-D46",
+  "pair_id": "4A-T1-W01-D46",
+  "study_pack": "4A-T1-W01-D46",
+  "course_version": "a4c555386f72905a",
+  "title": "四上·第46课｜Unit 8诚实的朋友（口语）",
+  "week": 10,
+  "day": 1,
+  "course_type": "training",
+  "est_minutes": 10,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "I have a lovely friend.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D46/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "She always keeps her word.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D46/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "She gives things back on time.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D46/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "She always tells the truth.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D46/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "She never tells a lie.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D46/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "My friend is honest.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D46/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：她总是说实话。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D46/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：她总是信守承诺。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D46/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：她按时归还物品。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D46/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：我的朋友很诚实。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D46/q10.mp3"
+    }
+  ]
+}

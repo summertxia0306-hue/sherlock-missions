@@ -1,0 +1,435 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D47",
+  "pair_id": "4A-T1-W01-D47",
+  "publication_status": "formal",
+  "week": 10,
+  "day": 2,
+  "scope": "4A Unit 8 p63-p67",
+  "difficulty": "L1",
+  "course_id": "L4A-T1-W01-D47",
+  "title": "四上·第47课｜Unit 8现在就说实话（听力）",
+  "course_type": "training",
+  "est_minutes": 14,
+  "scoring": {
+    "per_question": 5,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D47/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "C微调·p63-p67·诚信词汇辨别",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p63-p67，不作未掌握结论",
+          "options": [
+            "a blue kite",
+            "a small book",
+            "a favourite doll"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "a favourite doll"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p67·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "options": [
+            "left arm",
+            "right arm",
+            "left leg"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "left arm"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p67·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "options": [
+            "think about it",
+            "give it back",
+            "tell her about it"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "tell her about it"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p63-p67·诚信词汇辨别",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "options": [
+            "on time",
+            "right now",
+            "three months later"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "right now"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p67·信息对应",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "display": "Xiaopu is thinking about Xiaojiang's doll.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Xiaopu is thinking about Xiaojiang's doll."
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q05.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p67·信息对应",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "display": "Xiaopu broke the doll's right arm.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "Xiaopu broke the doll's left arm."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p67·信息对应",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "display": "Mum says Xiaopu should tell the truth now.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Mum says Xiaopu should tell the truth now."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p63-p67·信息对应",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "display": "Mum says the right time is tomorrow.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "Mum says the right time is now."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "C微调·p63-p67·句型与问答对应",
+          "parent_note": "00确认的历史题型微调；语言材料仍只取确认版教材p63-p67，不作未掌握结论",
+          "options": [
+            "Xiaopu lost a book.",
+            "Mum gave it back.",
+            "Xiaopu broke its left arm."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "What happened to the doll in the dialogue?"
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q09.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p67·句型与问答对应",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Xiaopu worries that Xiaojiang may get angry.",
+            "Xiaopu is making breakfast.",
+            "Xiaopu is watering flowers."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "Why has Xiaopu not told Xiaojiang yet?"
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q10.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p67·句型与问答对应",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Tomorrow.",
+            "Now.",
+            "Three months later."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "What does Mum think is the right time to tell Xiaojiang?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p63-p67·句型与问答对应",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Hide the doll.",
+            "Wait for a long time.",
+            "Tell Xiaojiang about the doll."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "What should Xiaopu do now?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p67·诚信情境与细节",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "question_text": "What is Xiaopu thinking about?",
+          "options": [
+            "A flower.",
+            "A book.",
+            "A doll."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "Are you all right, Xiaopu?"
+            ],
+            [
+              "m",
+              "No. I cannot stop thinking about Xiaojiang's favourite doll."
+            ],
+            [
+              "n",
+              "Question: What is Xiaopu thinking about?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q13.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p67·诚信情境与细节",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "question_text": "Which part of the doll did Xiaopu break?",
+          "options": [
+            "Its left arm.",
+            "Its right arm.",
+            "Its left leg."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "What happened?"
+            ],
+            [
+              "m",
+              "I broke its left arm."
+            ],
+            [
+              "n",
+              "Question: Which part of the doll did Xiaopu break?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q14.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p67·诚信情境与细节",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "question_text": "What is Xiaopu worried about?",
+          "options": [
+            "The breakfast menu.",
+            "The birthday party.",
+            "Xiaojiang getting angry."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "Did you tell Xiaojiang about it?"
+            ],
+            [
+              "m",
+              "No. What if she gets angry?"
+            ],
+            [
+              "f",
+              "You should tell her about it."
+            ],
+            [
+              "n",
+              "Question: What is Xiaopu worried about?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q15.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p63-p67·诚信情境与细节",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "question_text": "What advice does Mum give?",
+          "options": [
+            "Tell her tomorrow.",
+            "Tell her now.",
+            "Never tell her."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "I am thinking about the right time to tell her."
+            ],
+            [
+              "m",
+              "The right time is now."
+            ],
+            [
+              "n",
+              "Question: What advice does Mum give?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D47/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p67·短文取证",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "statement": "Xiaopu talks to Mum at breakfast.",
+          "answer": "true",
+          "id": 17
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p67·短文取证",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "statement": "Xiaopu broke the doll's right arm.",
+          "answer": "false",
+          "id": 18
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p67·短文取证",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "statement": "Xiaopu is worried that Xiaojiang may get angry.",
+          "answer": "true",
+          "id": 19
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p63-p67·短文取证",
+          "parent_note": "确认版教材p63-p67主线或不增加新知识的同语境受控重组",
+          "statement": "Mum tells Xiaopu to wait until tomorrow.",
+          "answer": "false",
+          "id": 20
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D47/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "At breakfast, Xiaopu tells Mum about Xiaojiang's favourite doll. Xiaopu broke the doll's left arm. Xiaopu has not told Xiaojiang because she may get angry. Mum says Xiaopu should tell her about it. Xiaopu is thinking about the right time. Mum says the right time is now. Xiaopu agrees to tell her right now."
+        ]
+      ]
+    }
+  ]
+}

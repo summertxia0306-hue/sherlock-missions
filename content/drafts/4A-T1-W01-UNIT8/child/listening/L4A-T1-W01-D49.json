@@ -1,0 +1,266 @@
+{
+  "course_id": "L4A-T1-W01-D49",
+  "pair_id": "4A-T1-W01-D49",
+  "study_pack": "4A-T1-W01-D49",
+  "course_version": "9dac5dbfcf9b997f",
+  "title": "四上·第49课｜Unit 8空花盆的故事（听力）",
+  "week": 10,
+  "day": 4,
+  "course_type": "training",
+  "est_minutes": 21,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D49/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "a lovely doll",
+            "an empty pot",
+            "a healthy breakfast"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "a tall tree",
+            "a broken arm",
+            "a flower seed"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "three days",
+            "three weeks",
+            "three months"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "boiled seeds",
+            "beautiful flowers",
+            "colourful leaves"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q04.mp3"
+        },
+        {
+          "id": 5,
+          "type": "word_choice",
+          "options": [
+            "the farmer",
+            "the winner",
+            "the worker"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "An old king gives every child a flower seed.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "The little boy waters the seed every day.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "The little boy's seed grows into a beautiful flower.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q08.mp3"
+        },
+        {
+          "id": 9,
+          "type": "sentence_judge",
+          "display": "The honest boy wins.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "sentence_judge",
+          "display": "The king says the seeds can grow flowers.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "An empty doll.",
+            "A breakfast menu.",
+            "A flower seed."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "Once a month.",
+            "Every day.",
+            "Never."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q12.mp3"
+        },
+        {
+          "id": 13,
+          "type": "question_response",
+          "options": [
+            "A beautiful flower.",
+            "A new seed.",
+            "An empty pot."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "question_response",
+          "options": [
+            "The flowers are blue.",
+            "The seeds are boiled.",
+            "The pots are too big."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "question_response",
+          "options": [
+            "The honest boy with the empty pot.",
+            "The child with the biggest flower.",
+            "The child with the most pots."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "A doll.",
+            "A book.",
+            "A flower seed."
+          ],
+          "question_text": "What does each child get?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q16.mp3"
+        },
+        {
+          "id": 17,
+          "type": "dialogue_choice",
+          "options": [
+            "It becomes a tree.",
+            "It does not grow.",
+            "It becomes a big flower."
+          ],
+          "question_text": "What happens to the boy's seed?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q17.mp3"
+        },
+        {
+          "id": 18,
+          "type": "dialogue_choice",
+          "options": [
+            "The old king's pot.",
+            "The little boy's pot.",
+            "All the children's pots."
+          ],
+          "question_text": "Whose pot is empty?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q18.mp3"
+        },
+        {
+          "id": 19,
+          "type": "dialogue_choice",
+          "options": [
+            "He has the biggest flower.",
+            "He gives the king breakfast.",
+            "He is honest."
+          ],
+          "question_text": "Why is the boy the winner?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q19.mp3"
+        },
+        {
+          "id": 20,
+          "type": "dialogue_choice",
+          "options": [
+            "They are surprised.",
+            "They are hungry.",
+            "They are tired."
+          ],
+          "question_text": "How do people feel about the king's choice?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D49/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D49/p01.mp3",
+      "questions": [
+        {
+          "id": 21,
+          "type": "passage_judge",
+          "statement": "The king gives the children flower seeds."
+        },
+        {
+          "id": 22,
+          "type": "passage_judge",
+          "statement": "The boy waters his seed every day."
+        },
+        {
+          "id": 23,
+          "type": "passage_judge",
+          "statement": "The boy takes a beautiful flower to the king."
+        },
+        {
+          "id": 24,
+          "type": "passage_judge",
+          "statement": "The seeds are boiled."
+        },
+        {
+          "id": 25,
+          "type": "passage_judge",
+          "statement": "The boy loses because his pot is empty."
+        }
+      ]
+    }
+  ]
+}
