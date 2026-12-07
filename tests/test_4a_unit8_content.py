@@ -1,4 +1,5 @@
 """Unit 8 checks using isolated progress and checkpoint data."""
+import importlib
 import json
 import os
 import tempfile
@@ -19,6 +20,43 @@ def read_json(path):
 
 
 class Unit8ContentTests(unittest.TestCase):
+    def test_hot_deploy_refreshes_u8_audio_and_preserves_component_registration(self):
+        from listening import audio, page as listening_page
+        from speaking import page as speaking_page
+
+        component = audio._component
+        del audio._UNIT8_AUDIO_BASES
+        try:
+            with tempfile.TemporaryDirectory() as runtime, mock.patch.dict(os.environ, {
+                "SHERLOCK_RUNTIME_DIR": runtime, "RESULTS_TOKEN": "", "RESULTS_REPO": "",
+            }):
+                app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=20)
+                app.query_params["course_id"] = "L4A-T1-W01-D46"
+                app.run()
+                self.assertFalse(app.exception)
+                self.assertIn("fdc7f23f4f4806cccca7943d19196bcca1eb7da3", audio.audio_url("static/audio/listening/L4A-T1-W01-D46/hello.mp3"))
+                self.assertIs(component, audio._component)
+                self.assertIs(listening_page.limited_audio, audio.limited_audio)
+                self.assertIs(speaking_page.limited_audio, audio.limited_audio)
+                app.run()
+                self.assertFalse(app.exception)
+                self.assertIs(component, audio._component)
+        finally:
+            if not hasattr(audio, "_UNIT8_AUDIO_BASES"):
+                importlib.reload(audio)
+
+    def test_fixed_backup_revision_and_exact_batch_boundaries(self):
+        from listening import audio
+
+        revision = "fdc7f23f4f4806cccca7943d19196bcca1eb7da3"
+        for day in range(46, 51):
+            for module, prefix in (("listening", "L"), ("speaking", "S")):
+                path = f"static/audio/{module}/{prefix}4A-T1-W01-D{day}/q01.mp3"
+                self.assertEqual([f"https://raw.githubusercontent.com/summertxia0306-hue/sherlock-missions/{revision}/{path}"],
+                                 audio.audio_sources(path))
+        self.assertIn("d031e9b9", audio.audio_url("static/audio/listening/L4A-T1-W01-D45/q01.mp3"))
+        self.assertIn("b5dbb07a", audio.audio_url("static/audio/listening/L4A-T1-W01-D51/q01.mp3"))
+
     def test_paired_scopes_counts_and_supported_question_types(self):
         for index, day in enumerate(range(46, 51)):
             with self.subTest(day=day):
