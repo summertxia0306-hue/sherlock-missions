@@ -124,13 +124,19 @@ async function catalogueCheck(page) {
     await page.goto(host + '?module=' + module, { waitUntil: 'domcontentloaded' });
     const app = mainFrame(page);
     await app.getByRole('heading', { name: new RegExp(label) }).waitFor({ timeout: 45000 });
-    const body = await app.locator('body').innerText();
-    const ids = [...body.matchAll(new RegExp(`(${prefix}4A-T1-W01-D\\d{2}) ·`, 'g'))].map(match => match[1]);
-    const recommended = body.match(/当前推荐[：:]\s*([A-Z0-9-]+)/)?.[1];
+    const deadline = Date.now() + 35000;
+    let body, ids, recommended;
+    do {
+      body = await app.locator('body').innerText();
+      ids = [...body.matchAll(new RegExp(`(${prefix}4A-T1-W01-D\\d{2}) ·`, 'g'))].map(match => match[1]);
+      recommended = body.match(/当前推荐[：:]\s*([A-Z0-9-]+)/)?.[1];
+      if (ids.length === 5 && ids.includes(recommended)) break;
+      await new Promise(resolve => setTimeout(resolve, 250));
+    } while (Date.now() < deadline);
+    assert.ok(!/暂时无法读取学习进度|最近同步的学习进度/.test(body), module + ' progress read unavailable');
     assert.equal(new Set(ids).size, 5, module);
     assert.deepEqual(ids, [...ids].sort(), module);
     assert.ok(ids.includes(recommended), module);
-    assert.doesNotMatch(body, /暂时无法读取学习进度|最近同步的学习进度/);
   }
 }
 
@@ -149,6 +155,7 @@ async function main() {
     if (live) await page.goto(host, { waitUntil: 'domcontentloaded', timeout: 60000 });
     const request = live ? page.request : undefined;
     const files = await checkAssets(request);
+    process.stderr.write(`Verified ${files.length} ${live ? 'primary and fallback' : 'primary'} audio hashes\n`);
     if (live) await catalogueCheck(page);
     for (let day = 51; day <= 55; day++) {
       const lid = `L4A-T1-W01-D${day}`;
