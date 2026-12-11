@@ -56,7 +56,7 @@ class Unit6ContentTests(unittest.TestCase):
                 self.assertEqual(f"https://raw.githubusercontent.com/summertxia0306-hue/sherlock-missions/{revision}/{name}",
                                  sources[0])
         self.assertIn("0d7a46d1", audio.audio_url("static/audio/listening/L4A-T1-W01-D35/q01.mp3"))
-        self.assertIn("b5dbb07a", audio.audio_url("static/audio/listening/L4A-T1-W01-D51/q01.mp3"))
+        self.assertIn("b5dbb07a", audio.audio_url("static/audio/listening/L4A-T1-W01-D56/q01.mp3"))
 
     def test_five_paired_lessons_within_their_textbook_pages(self):
         end_pages = [49, 50, 51, 53, 54]

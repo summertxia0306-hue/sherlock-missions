@@ -231,6 +231,8 @@ def _start_page(course, s, student_id):
                 '满意就交给老师打星星。三颗星就过关；最多试 3 次，'
                 '第三次后还没到三颗星也可以先过这题。</div>',
                 unsafe_allow_html=True)
+    if course.get("preview_first_demo"):
+        _demo_player(course, s, course["questions"][0], "试听第 1 题示范，还能听")
     st.markdown("**第一步：试试话筒**（点话筒说一句话，听到自己的声音就可以开始）")
     # 注意：整节课（含试音）共用同一个组件实例（key 只含课程+attempt，不含题号/录次）——
     # iOS 对每个新 iframe 实例都重弹麦克风权限（2026-06-12 家长反馈），
@@ -250,6 +252,18 @@ def _start_page(course, s, student_id):
         st.caption("先试音：录一小段，点'✅就用这个'后这里就会亮起来")
 
 
+def _demo_player(course, s, q, label):
+    # The introduction and the first question share the same play count.
+    qid = q["id"]
+    pkey = "sq%d" % qid
+    gen = s.setdefault("demo_gen", {}).get(qid, 0)
+    plays = s.setdefault("plays", {})
+    value = limited_audio(q["audio"], pkey, models.DEMO_PLAYS, plays.get(pkey, 0),
+                          key="sau_%s_%d_a%d_g%d" % (course["course_id"], qid, s["attempt"], gen),
+                          label=label)
+    merge_plays(plays, pkey, value)
+
+
 def _question_page(course, s, q, student_id):
     qid = q["id"]
     qs_ = _qstate(s, qid)
@@ -265,14 +279,7 @@ def _question_page(course, s, q, student_id):
         au_label = "听问题，还能听"
     # 示范音可听次数：每次录音不到 3 星会被重置回满（_consume_take 里 bump demo_gen），
     # 让孩子永远有地方再听一遍。前端计数只升不降，故用"换组件实例"(key 带 g{gen})实现重置。
-    pkey = "sq%d" % qid
-    gen = s.setdefault("demo_gen", {}).get(qid, 0)
-    v = limited_audio(q["audio"], pkey, models.DEMO_PLAYS,
-                      s.setdefault("plays", {}).get(pkey, 0),
-                      key="sau_%s_%d_a%d_g%d"
-                          % (course["course_id"], qid, s["attempt"], gen),
-                      label=au_label)
-    merge_plays(s["plays"], pkey, v)
+    _demo_player(course, s, q, au_label)
 
     capture_error = s.pop("capture_error", None)
     if capture_error:

@@ -55,7 +55,7 @@ class Unit7ContentTests(unittest.TestCase):
                 self.assertEqual([f"https://raw.githubusercontent.com/summertxia0306-hue/sherlock-missions/{revision}/{path}"],
                                  audio.audio_sources(path))
         self.assertIn("36b82554", audio.audio_url("static/audio/listening/L4A-T1-W01-D40/q01.mp3"))
-        self.assertIn("b5dbb07a", audio.audio_url("static/audio/listening/L4A-T1-W01-D51/q01.mp3"))
+        self.assertIn("b5dbb07a", audio.audio_url("static/audio/listening/L4A-T1-W01-D56/q01.mp3"))
 
     def test_paired_scopes_counts_and_supported_question_types(self):
         for index, day in enumerate(range(41, 46)):

@@ -37,7 +37,8 @@ progress = importlib.reload(progress)
 # Refresh audio routes if a hot deployment retained an older course batch.
 if (not hasattr(laudio, "_UNIT6_AUDIO_BASES")
         or not hasattr(laudio, "_UNIT7_AUDIO_BASES")
-        or not hasattr(laudio, "_UNIT8_AUDIO_BASES")):
+        or not hasattr(laudio, "_UNIT8_AUDIO_BASES")
+        or not getattr(laudio, "_UNIT9_AUDIO_BASES", ())):
     laudio = importlib.reload(laudio)
 lpage = importlib.reload(lpage)
 if not hasattr(srecorder, "validate_wav_integrity"):
