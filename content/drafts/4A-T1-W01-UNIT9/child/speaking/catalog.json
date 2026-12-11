@@ -1,0 +1,57 @@
+[
+  {
+    "course_id": "S4A-T1-W01-D51",
+    "course_version": "e17622b3f51dbec0",
+    "title": "四上·第51课｜Unit 9 钟表和日常时间（口语）",
+    "course_type": "training",
+    "week": 11,
+    "day": 1,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D51",
+    "study_pack": "4A-T1-W01-D51"
+  },
+  {
+    "course_id": "S4A-T1-W01-D52",
+    "course_version": "eaa96124e24a80c3",
+    "title": "四上·第52课｜Unit 9 新年通话（口语）",
+    "course_type": "training",
+    "week": 11,
+    "day": 2,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D52",
+    "study_pack": "4A-T1-W01-D52"
+  },
+  {
+    "course_id": "S4A-T1-W01-D53",
+    "course_version": "7f6d3ebdd3c6b12d",
+    "title": "四上·第53课｜Unit 9 换一种方式报时（口语）",
+    "course_type": "training",
+    "week": 11,
+    "day": 3,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D53",
+    "study_pack": "4A-T1-W01-D53"
+  },
+  {
+    "course_id": "S4A-T1-W01-D54",
+    "course_version": "3dafa1cadf4fc35a",
+    "title": "四上·第54课｜Unit 9 时间是什么（口语）",
+    "course_type": "training",
+    "week": 11,
+    "day": 4,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D54",
+    "study_pack": "4A-T1-W01-D54"
+  },
+  {
+    "course_id": "S4A-T1-W01-D55",
+    "course_version": "545e2fcf6dc70099",
+    "title": "四上·第55课｜Unit 9 时间棋盘综合（口语）",
+    "course_type": "weekly_review",
+    "week": 11,
+    "day": 5,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D55",
+    "study_pack": "4A-T1-W01-D55"
+  }
+]

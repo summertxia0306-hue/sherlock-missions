@@ -1,0 +1,73 @@
+{
+  "course_id": "S4A-T1-W01-D51",
+  "pair_id": "4A-T1-W01-D51",
+  "study_pack": "4A-T1-W01-D51",
+  "course_version": "e17622b3f51dbec0",
+  "title": "四上·第51课｜Unit 9 钟表和日常时间（口语）",
+  "week": 11,
+  "day": 1,
+  "course_type": "training",
+  "est_minutes": 10,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "Look at the hour hand.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D51/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "Look at the minute hand.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D51/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "What time is it?",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D51/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "It’s seven o’clock.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D51/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "It’s half past eleven.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D51/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "It’s ten to four.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D51/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：现在是七点整。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D51/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：现在是十一点半。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D51/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：现在差十分四点。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D51/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：我十一点半吃午饭。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D51/q10.mp3"
+    }
+  ]
+}

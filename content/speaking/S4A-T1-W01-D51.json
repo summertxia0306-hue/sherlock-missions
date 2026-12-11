@@ -1,0 +1,105 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D51",
+  "pair_id": "4A-T1-W01-D51",
+  "publication_status": "formal",
+  "week": 11,
+  "day": 1,
+  "scope": "4A Unit 9 p71-p73",
+  "difficulty": "L1",
+  "course_id": "S4A-T1-W01-D51",
+  "title": "四上·第51课｜Unit 9 钟表和日常时间（口语）",
+  "course_type": "training",
+  "est_minutes": 10,
+  "preview_first_demo": true,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "Look at the hour hand.",
+      "tag": "A主线·p71-p73·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D51/q01.mp3",
+      "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Look at the minute hand.",
+      "tag": "A主线·p71-p73·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D51/q02.mp3",
+      "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "What time is it?",
+      "tag": "A主线·p71-p73·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D51/q03.mp3",
+      "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s seven o’clock.",
+      "tag": "A主线·p71-p73·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D51/q04.mp3",
+      "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s half past eleven.",
+      "tag": "A主线·p71-p73·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D51/q05.mp3",
+      "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s ten to four.",
+      "tag": "A主线·p71-p73·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D51/q06.mp3",
+      "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "The clock says seven. What time is it?",
+      "expected": "It’s seven o’clock.",
+      "hint": "用完整句回答：现在是七点整。",
+      "tag": "A主线·p71-p73·基础复练：引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D51/q07.mp3",
+      "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "The clock says eleven thirty. What time is it?",
+      "expected": "It’s half past eleven.",
+      "hint": "用完整句回答：现在是十一点半。",
+      "tag": "A主线·p71-p73·基础复练：引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D51/q08.mp3",
+      "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "The clock says three fifty. What time is it?",
+      "expected": "It’s ten to four.",
+      "hint": "用完整句回答：现在差十分四点。",
+      "tag": "A主线·p71-p73·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D51/q09.mp3",
+      "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "In the chant, what do you do at half past eleven?",
+      "expected": "I have lunch at half past eleven.",
+      "hint": "用完整句回答：我十一点半吃午饭。",
+      "tag": "A主线·p71-p73·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D51/q10.mp3",
+      "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

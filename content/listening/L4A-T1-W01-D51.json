@@ -1,0 +1,431 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D51",
+  "pair_id": "4A-T1-W01-D51",
+  "publication_status": "formal",
+  "week": 11,
+  "day": 1,
+  "scope": "4A Unit 9 p71-p73",
+  "difficulty": "L1",
+  "course_id": "L4A-T1-W01-D51",
+  "title": "四上·第51课｜Unit 9 钟表和日常时间（听力）",
+  "course_type": "training",
+  "est_minutes": 12,
+  "scoring": {
+    "per_question": 5,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D51/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p73·基础复练：时间词汇辨别",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "options": [
+            "hour hand",
+            "minute hand",
+            "time"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "hour hand"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p73·时间词汇辨别",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "options": [
+            "minute hand",
+            "hour hand",
+            "time"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "minute hand"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p73·时间词汇辨别",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "options": [
+            "eleven o’clock",
+            "seven o’clock",
+            "half past eleven"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "half past eleven"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p73·时间词汇辨别",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "options": [
+            "four o’clock",
+            "ten to four",
+            "half past eleven"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "ten to four"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p73·基础复练：信息对应",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "display": "It’s seven o’clock. Time to get up.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "It’s seven o’clock. Time to get up."
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q05.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p73·信息对应",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "display": "It’s half past eleven. Time to go home.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "It’s half past eleven. Time to have lunch."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p73·信息对应",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "display": "It’s ten to four. Time to go home.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "It’s ten to four. Time to go home."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p73·信息对应",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "display": "Look at the minute hand.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "Look at the hour hand."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p73·基础复练：句型与问答对应",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "options": [
+            "It’s eleven o’clock.",
+            "It’s ten to four.",
+            "It’s seven o’clock."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "Which answer means seven exactly?"
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q09.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p73·句型与问答对应",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "options": [
+            "The minute hand.",
+            "The hour hand.",
+            "Both hands."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "Which hand shows the minutes?"
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q10.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p73·句型与问答对应",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "options": [
+            "At half past eleven.",
+            "At seven o’clock.",
+            "At ten to four."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "In the chant, when is it time to have lunch?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p73·句型与问答对应",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Get up.",
+            "Go home.",
+            "Have lunch."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "In the chant, what is it time to do at ten to four?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p73·基础复练：时间情境与细节",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "question_text": "What is it time to do?",
+          "options": [
+            "Get up.",
+            "Go home.",
+            "Have lunch."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "What time is it?"
+            ],
+            [
+              "m",
+              "It’s seven o’clock. Time to get up."
+            ],
+            [
+              "n",
+              "Question: What is it time to do?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q13.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p73·时间情境与细节",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "question_text": "What time is it?",
+          "options": [
+            "11:00",
+            "11:30",
+            "7:00"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "Is it eleven o’clock?"
+            ],
+            [
+              "m",
+              "No, it’s half past eleven."
+            ],
+            [
+              "n",
+              "Question: What time is it?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q14.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p73·时间情境与细节",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "question_text": "What time is it?",
+          "options": [
+            "4:10",
+            "4:00",
+            "3:50"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "Is it time to go home?"
+            ],
+            [
+              "m",
+              "Yes. It’s ten to four."
+            ],
+            [
+              "n",
+              "Question: What time is it?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q15.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p73·时间情境与细节",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "question_text": "Which hand is the speaker looking at?",
+          "options": [
+            "The minute hand.",
+            "The hour hand.",
+            "Both hands."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "Which hand are you looking at?"
+            ],
+            [
+              "m",
+              "I’m looking at the minute hand."
+            ],
+            [
+              "n",
+              "Question: Which hand is the speaker looking at?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D51/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p73·短文取证",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "statement": "The clock has an hour hand and a minute hand.",
+          "answer": "true",
+          "id": 17
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p73·短文取证",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "statement": "The speaker gets up at eleven o’clock.",
+          "answer": "false",
+          "id": 18
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p73·短文取证",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "statement": "The speaker has lunch at half past eleven.",
+          "answer": "true",
+          "id": 19
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p73·短文取证",
+          "parent_note": "确认版教材p71-p73主线或不增加新知识的同语境受控重组",
+          "statement": "The speaker goes home at four o’clock.",
+          "answer": "false",
+          "id": 20
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D51/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "Look at the clock. It has an hour hand and a minute hand. In the chant, I get up at seven o’clock. I have lunch at half past eleven. I go home at ten to four. The clock helps me tell the time."
+        ]
+      ]
+    }
+  ]
+}

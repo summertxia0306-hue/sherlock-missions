@@ -1,0 +1,72 @@
+{
+  "checked": [
+    {
+      "course": "L4A-T1-W01-D51",
+      "playback": [
+        "hello.mp3",
+        "q01.mp3"
+      ]
+    },
+    {
+      "course": "S4A-T1-W01-D51",
+      "playback": [
+        "q01.mp3"
+      ]
+    },
+    {
+      "course": "L4A-T1-W01-D52",
+      "playback": [
+        "hello.mp3",
+        "q01.mp3"
+      ]
+    },
+    {
+      "course": "S4A-T1-W01-D52",
+      "playback": [
+        "q01.mp3"
+      ]
+    },
+    {
+      "course": "L4A-T1-W01-D53",
+      "playback": [
+        "hello.mp3",
+        "q01.mp3"
+      ]
+    },
+    {
+      "course": "S4A-T1-W01-D53",
+      "playback": [
+        "q01.mp3"
+      ]
+    },
+    {
+      "course": "L4A-T1-W01-D54",
+      "playback": [
+        "hello.mp3",
+        "q01.mp3"
+      ]
+    },
+    {
+      "course": "S4A-T1-W01-D54",
+      "playback": [
+        "q01.mp3"
+      ]
+    },
+    {
+      "course": "L4A-T1-W01-D55",
+      "playback": [
+        "hello.mp3",
+        "q01.mp3"
+      ]
+    },
+    {
+      "course": "S4A-T1-W01-D55",
+      "playback": [
+        "q01.mp3"
+      ]
+    }
+  ],
+  "sameOriginAudioShaMatches": 154,
+  "pageErrors": 0,
+  "resultSubmissions": 0
+}

@@ -1,0 +1,2038 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "generation_status": "READY_TO_GENERATE",
+  "publication_status": "formal",
+  "expected_listening_outputs": 98,
+  "expected_speaking_outputs": 56,
+  "expected_total_outputs": 154,
+  "items": [
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D51/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "hour hand"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "minute hand"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "half past eleven"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "ten to four"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s seven o’clock. Time to get up."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s half past eleven. Time to have lunch."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s ten to four. Time to go home."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "Look at the hour hand."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "Which answer means seven exactly?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "Which hand shows the minutes?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "In the chant, when is it time to have lunch?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "In the chant, what is it time to do at ten to four?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q13.mp3",
+      "clips": [
+        [
+          "f",
+          "What time is it?"
+        ],
+        [
+          "m",
+          "It’s seven o’clock. Time to get up."
+        ],
+        [
+          "n",
+          "Question: What is it time to do?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q14.mp3",
+      "clips": [
+        [
+          "f",
+          "Is it eleven o’clock?"
+        ],
+        [
+          "m",
+          "No, it’s half past eleven."
+        ],
+        [
+          "n",
+          "Question: What time is it?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q15.mp3",
+      "clips": [
+        [
+          "f",
+          "Is it time to go home?"
+        ],
+        [
+          "m",
+          "Yes. It’s ten to four."
+        ],
+        [
+          "n",
+          "Question: What time is it?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D51/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "Which hand are you looking at?"
+        ],
+        [
+          "m",
+          "I’m looking at the minute hand."
+        ],
+        [
+          "n",
+          "Question: Which hand is the speaker looking at?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D51",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D51/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "Look at the clock. It has an hour hand and a minute hand. In the chant, I get up at seven o’clock. I have lunch at half past eleven. I go home at ten to four. The clock helps me tell the time."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D52/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "in the morning"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "family dinner"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "New Year’s party"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "time difference"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "Shenshen is talking with Lily."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s seven o’clock in the evening in Shanghai."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "I’m waiting for the New Year’s party."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "New Year’s Day comes earlier in China."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "Where is Shenshen during the call?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "What is Shenshen’s family having?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "What does Lily say when Shenshen says good evening?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "What time is it in the UK in the dialogue?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q13.mp3",
+      "clips": [
+        [
+          "f",
+          "Good evening, Lily."
+        ],
+        [
+          "m",
+          "Good morning, Shenshen."
+        ],
+        [
+          "n",
+          "Question: Who says good morning?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q14.mp3",
+      "clips": [
+        [
+          "f",
+          "It’s seven o’clock in the evening in Shanghai."
+        ],
+        [
+          "m",
+          "What are you doing?"
+        ],
+        [
+          "f",
+          "We’re having a family dinner."
+        ],
+        [
+          "n",
+          "Question: What is the family doing?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q15.mp3",
+      "clips": [
+        [
+          "f",
+          "What time is it in the UK?"
+        ],
+        [
+          "m",
+          "It’s eleven o’clock in the morning. I’m waiting for the party."
+        ],
+        [
+          "n",
+          "Question: Which time does the answer give?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D52/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "It’s evening here in China."
+        ],
+        [
+          "m",
+          "It’s still morning here in the UK."
+        ],
+        [
+          "n",
+          "Question: What explains the different greetings?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D52",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D52/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "Shenshen and Lily are on the phone. It’s seven in the evening in Shanghai. Shenshen is having a family dinner. In the UK, it’s eleven in the morning. Lily is waiting for a New Year’s party. They wish each other a happy New Year."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D53/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "twelve noon"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "twelve midnight"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "half past one"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "five to eight"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s half past one."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s five to eight."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s twelve midnight in Shanghai."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "Shenshen is making a phone call at midnight."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "Which clock shows half past one?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "Which clock shows five to eight?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "Which phrase means twelve in the middle of the day?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "In the midnight example, what is Shenshen doing?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q13.mp3",
+      "clips": [
+        [
+          "f",
+          "What time is it in the UK?"
+        ],
+        [
+          "m",
+          "It’s twelve noon."
+        ],
+        [
+          "n",
+          "Question: What part of the day is it?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q14.mp3",
+      "clips": [
+        [
+          "f",
+          "Is it eight o’clock?"
+        ],
+        [
+          "m",
+          "Almost. It’s five to eight."
+        ],
+        [
+          "n",
+          "Question: How many minutes until eight?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q15.mp3",
+      "clips": [
+        [
+          "f",
+          "What time is it?"
+        ],
+        [
+          "m",
+          "It’s half past one."
+        ],
+        [
+          "n",
+          "Question: What time does the digital clock show?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D53/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "Is it twelve noon in Shanghai in this example?"
+        ],
+        [
+          "m",
+          "No, it’s twelve midnight. Shenshen is making a phone call."
+        ],
+        [
+          "n",
+          "Question: What time is it in the example?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D53",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D53/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "Here are three time cards. The first says half past one. The second says five to eight. The last says twelve midnight. The last card is for Shenshen in Shanghai. Shenshen is making a phone call. Time may be different in different countries."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D54/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "minutes"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "hours"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "then and now"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "the Earth and the moon"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "question"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "People ask me a question."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "You can’t see me."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "I’m with you all the time."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "I’m different on the Earth and on the moon."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "I can be night for someone and day for others."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "Who is speaking in What is time?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "Which answer names two units of time?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q13.mp3",
+      "clips": [
+        [
+          "n",
+          "Which group names the four seasons?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q14.mp3",
+      "clips": [
+        [
+          "n",
+          "Which word means the present time?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q15.mp3",
+      "clips": [
+        [
+          "n",
+          "Can you see time, according to the reading?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "Who are you?"
+        ],
+        [
+          "m",
+          "I am time. You can’t see me."
+        ],
+        [
+          "n",
+          "Question: Who answers the question?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_17",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q17.mp3",
+      "clips": [
+        [
+          "f",
+          "Is it always night for everyone at the same time?"
+        ],
+        [
+          "m",
+          "No. It can be night for someone and day for others."
+        ],
+        [
+          "n",
+          "Question: What can it be for others when it is night for someone?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_18",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q18.mp3",
+      "clips": [
+        [
+          "f",
+          "Can time be spring?"
+        ],
+        [
+          "m",
+          "Yes. It can also be summer, autumn and winter."
+        ],
+        [
+          "n",
+          "Question: What is this dialogue about?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_19",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q19.mp3",
+      "clips": [
+        [
+          "f",
+          "What question do people ask you?"
+        ],
+        [
+          "m",
+          "They ask me: What is time?"
+        ],
+        [
+          "n",
+          "Question: Which question do they ask?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "question_20",
+      "path": "static/audio/listening/L4A-T1-W01-D54/q20.mp3",
+      "clips": [
+        [
+          "f",
+          "Are you only in the past?"
+        ],
+        [
+          "m",
+          "No. I am then and now."
+        ],
+        [
+          "n",
+          "Question: Which word refers to the present?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D54",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D54/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "Time speaks to us in the reading. People use minutes, hours, days and weeks to talk about time. Time says you can’t see it, but it is always with you. It can be day for some people and night for others. It can be the four seasons. It can be then and now."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D55/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "a board game"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "go back to nine"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "seven twenty"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "the hour hand points to four"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "finish"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "Go to six."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "Go back to nine."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s seven twenty."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "The minute hand points to twelve."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "I can play the game with my friends."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "What time does seven twenty mean?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "The hour hand points to four. The minute hand points to twelve. What time is it?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q13.mp3",
+      "clips": [
+        [
+          "n",
+          "The board says go back to nine. Where do you move?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q14.mp3",
+      "clips": [
+        [
+          "n",
+          "What is the last square called?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q15.mp3",
+      "clips": [
+        [
+          "n",
+          "Which clock can show half past eleven?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "The digital clock on this square says seven twenty."
+        ],
+        [
+          "m",
+          "I’ll say the time."
+        ],
+        [
+          "n",
+          "Question: Which digital time did you hear?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_17",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q17.mp3",
+      "clips": [
+        [
+          "f",
+          "The hour hand is at four."
+        ],
+        [
+          "m",
+          "The minute hand is at twelve."
+        ],
+        [
+          "n",
+          "Question: What time do both hands show?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_18",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q18.mp3",
+      "clips": [
+        [
+          "f",
+          "I’m on square fifteen."
+        ],
+        [
+          "m",
+          "It says go back to nine."
+        ],
+        [
+          "n",
+          "Question: Where should the player move?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_19",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q19.mp3",
+      "clips": [
+        [
+          "f",
+          "My square says go to eighteen."
+        ],
+        [
+          "m",
+          "Mine says go to six."
+        ],
+        [
+          "n",
+          "Question: Where does the first player go?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "question_20",
+      "path": "static/audio/listening/L4A-T1-W01-D55/q20.mp3",
+      "clips": [
+        [
+          "f",
+          "Where can you see what time it is?"
+        ],
+        [
+          "m",
+          "On the clock in our classroom."
+        ],
+        [
+          "n",
+          "Question: Where does the second speaker look?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D55",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D55/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "We play a board game about time. On one square, a digital clock shows seven twenty. On the next square, the hour hand is at four and the minute hand is at twelve. We say four o’clock. One square tells us to go back to nine. We finish at square twenty."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D51",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D51/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "Look at the hour hand."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D51",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D51/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "Look at the minute hand."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D51",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D51/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "What time is it?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D51",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D51/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s seven o’clock."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D51",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D51/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s half past eleven."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D51",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D51/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s ten to four."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D51",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D51/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "The clock says seven. What time is it?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D51",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D51/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "The clock says eleven thirty. What time is it?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D51",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D51/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "The clock says three fifty. What time is it?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D51",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D51/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "In the chant, what do you do at half past eleven?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D52",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D52/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "Good evening, Lily."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D52",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D52/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "Good morning, Shenshen."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D52",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D52/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "We are having a family dinner."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D52",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D52/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "What time is it in the UK?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D52",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D52/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "I’m waiting for the New Year’s party."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D52",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D52/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "Happy New Year, Shenshen!"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D52",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D52/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "Where is Shenshen during the call?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D52",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D52/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "What is Shenshen’s family doing?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D52",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D52/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "What time is it in the UK in the dialogue?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D52",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D52/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "Act as Lily. What are you waiting for?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D53",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D53/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s twelve noon."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D53",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D53/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s twelve midnight in Shanghai."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D53",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D53/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "Shenshen is making a phone call."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D53",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D53/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s half past one."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D53",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D53/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s five to eight."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D53",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D53/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "Time may be different in different countries."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D53",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D53/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "Say one thirty using half past."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D53",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D53/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "Say seven fifty-five using to."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D53",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D53/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "What do we call twelve in the middle of the day?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D53",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D53/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "In the midnight example, what time is it in Shanghai?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D53",
+      "kind": "question_11_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D53/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "In the midnight example, what is Shenshen doing?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D53",
+      "kind": "question_12_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D53/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "Do clocks in different countries always show the same time?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D54",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D54/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "I am time."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D54",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D54/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "Many people ask me a question."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D54",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D54/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "You can’t see me."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D54",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D54/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "I am always with you."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D54",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D54/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "I can be night for someone and day for others."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D54",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D54/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "I am spring, summer, autumn and winter."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D54",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D54/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "Act as time. Who are you?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D54",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D54/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "Name two short units from the reading."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D54",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D54/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "Can we see time in the reading?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D54",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D54/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "Act as time. Are you with us?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D54",
+      "kind": "question_11_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D54/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "Which seasons can time be?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D54",
+      "kind": "question_12_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D54/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "What question do people ask time?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D55",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D55/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "I can play a board game about time."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D55",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D55/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "The hour hand points to four."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D55",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D55/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "The minute hand points to twelve."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D55",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D55/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s four o’clock."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D55",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D55/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s seven twenty."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D55",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D55/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "Go back to nine."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D55",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D55/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "The digital clock says seven twenty. What time is it?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D55",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D55/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "The hour hand is at four. The minute hand is at twelve. What time is it?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D55",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D55/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "When the clock shows four o’clock, which hand points to twelve?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D55",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D55/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "Your square says go back to nine. Where do you go?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D55",
+      "kind": "question_11_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D55/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "Where can you see what time it is? Think of a clock."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D55",
+      "kind": "question_12_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D55/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "What kind of game can you play with friends in this project?"
+        ]
+      ]
+    }
+  ]
+}

@@ -10985,6 +10985,816 @@
    "voice": "en-US-AnaNeural",
    "rate": "-10%",
    "text": "Our class makes tips for being honest. We should tell the truth and keep our word. We should give things back on time. If we break something, we should say sorry. In the doll dialogue, Xiaopu should tell Xiaojiang right now. In the empty pot story, the boy takes an empty pot to the king. The boy wins because he is honest. We can learn about honesty from both stories."
+  },
+  "675ad0b7f8f6ebde": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "hour hand"
+  },
+  "a312fbe79c14b602": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "minute hand"
+  },
+  "5f70ca8d4b6710c8": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "half past eleven"
+  },
+  "5db5efa9c0b02fa3": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "ten to four"
+  },
+  "86b241ffb3b03204": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s seven o’clock. Time to get up."
+  },
+  "d549ce60029d227e": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s half past eleven. Time to have lunch."
+  },
+  "b9d6d82a3898a2da": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s ten to four. Time to go home."
+  },
+  "8d6c4704b63528ed": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Look at the hour hand."
+  },
+  "9fb8323d2472895c": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which answer means seven exactly?"
+  },
+  "5f31dc3e3fd0a60b": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which hand shows the minutes?"
+  },
+  "6aa0ddcbfd5ead88": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In the chant, when is it time to have lunch?"
+  },
+  "6c7d83dc5f33ca13": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In the chant, what is it time to do at ten to four?"
+  },
+  "12f2ed80faae3e5e": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "What time is it?"
+  },
+  "54d46875b7ec53e9": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "It’s seven o’clock. Time to get up."
+  },
+  "8e109bfb867ff66b": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What is it time to do?"
+  },
+  "86e9de29a7062d4e": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Is it eleven o’clock?"
+  },
+  "a34ad9e467dabdcb": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What time is it?"
+  },
+  "744d5f4521a2120a": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Is it time to go home?"
+  },
+  "aaf074609189e669": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Yes. It’s ten to four."
+  },
+  "8568ec7aaa0669fc": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Which hand are you looking at?"
+  },
+  "a72584f9805dc6f2": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "I’m looking at the minute hand."
+  },
+  "7661281eb952c139": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which hand is the speaker looking at?"
+  },
+  "b96c849711a907ea": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Look at the clock. It has an hour hand and a minute hand. In the chant, I get up at seven o’clock. I have lunch at half past eleven. I go home at ten to four. The clock helps me tell the time."
+  },
+  "504bd035bdbad485": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "No, it’s half past eleven."
+  },
+  "22485e725996a8d8": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "in the morning"
+  },
+  "8983fa99fc6be079": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "family dinner"
+  },
+  "1fadcc28bc4fbddb": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "New Year’s party"
+  },
+  "512dc1a3c2ef8d2b": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "time difference"
+  },
+  "991126da750b4473": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Shenshen is talking with Lily."
+  },
+  "ab28935a04cea1e0": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s seven o’clock in the evening in Shanghai."
+  },
+  "c07be900c18b540e": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I’m waiting for the New Year’s party."
+  },
+  "236437da8d9c1cd3": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "New Year’s Day comes earlier in China."
+  },
+  "f1d6acb7cd805913": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Where is Shenshen during the call?"
+  },
+  "4e2261aea3355db5": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What is Shenshen’s family having?"
+  },
+  "d6b4ee21810e2db7": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What does Lily say when Shenshen says good evening?"
+  },
+  "24959e83e93b9626": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What time is it in the UK in the dialogue?"
+  },
+  "d079e49a7a8ba9fd": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Good evening, Lily."
+  },
+  "53ac73f51fb20011": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Good morning, Shenshen."
+  },
+  "8b1127ee3d88fcfa": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Who says good morning?"
+  },
+  "d9e7e6675755a332": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "It’s seven o’clock in the evening in Shanghai."
+  },
+  "5029888ab8ec81db": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "What are you doing?"
+  },
+  "cfcc4bca90d241d0": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "We’re having a family dinner."
+  },
+  "b6fbad164e3bccd4": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What is the family doing?"
+  },
+  "9d5b5ff6d21bea37": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "What time is it in the UK?"
+  },
+  "98b5050315b6168f": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "It’s eleven o’clock in the morning. I’m waiting for the party."
+  },
+  "e4e8c9d5a2028cd2": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which time does the answer give?"
+  },
+  "f459de58db8ab812": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "It’s evening here in China."
+  },
+  "ba1acc22eb9ca0c9": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "It’s still morning here in the UK."
+  },
+  "04ac60becc71ceb6": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What explains the different greetings?"
+  },
+  "44c71de6f2bdbba1": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Shenshen and Lily are on the phone. It’s seven in the evening in Shanghai. Shenshen is having a family dinner. In the UK, it’s eleven in the morning. Lily is waiting for a New Year’s party. They wish each other a happy New Year."
+  },
+  "8e1ac557b53a1104": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "twelve noon"
+  },
+  "f5928e83b1c65d7c": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "twelve midnight"
+  },
+  "1434abb0354e31b3": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "half past one"
+  },
+  "fbbf4ead3bd3cdc3": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "five to eight"
+  },
+  "ce5e95eb0c7a5a5e": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s half past one."
+  },
+  "27968255b3121b83": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s five to eight."
+  },
+  "d9f78733aa0d0164": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s twelve midnight in Shanghai."
+  },
+  "492c3f6afa863fc6": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Shenshen is making a phone call at midnight."
+  },
+  "108dee953078aec8": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which clock shows half past one?"
+  },
+  "c97cefaffa186555": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which clock shows five to eight?"
+  },
+  "ef2166963292681b": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which phrase means twelve in the middle of the day?"
+  },
+  "9b55ff43b719533f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In the midnight example, what is Shenshen doing?"
+  },
+  "8db90ebd4946fa50": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "It’s twelve noon."
+  },
+  "b7a27f9dd1e87b39": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What part of the day is it?"
+  },
+  "93aad4caffa7c3cf": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Is it eight o’clock?"
+  },
+  "e9ec6c22c81533b0": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Almost. It’s five to eight."
+  },
+  "ac02384185f7dfbe": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: How many minutes until eight?"
+  },
+  "b075ec2d62360731": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "It’s half past one."
+  },
+  "1f84a8c5a1354250": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What time does the digital clock show?"
+  },
+  "ed4db826f1abb296": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Is it twelve noon in Shanghai in this example?"
+  },
+  "63e41808f9cb616c": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "No, it’s twelve midnight. Shenshen is making a phone call."
+  },
+  "176793f73ea3540b": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What time is it in the example?"
+  },
+  "5cfaf02306edaa59": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Here are three time cards. The first says half past one. The second says five to eight. The last says twelve midnight. The last card is for Shenshen in Shanghai. Shenshen is making a phone call. Time may be different in different countries."
+  },
+  "5cfdef132571bf1e": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "minutes"
+  },
+  "5b2ffb1adf276042": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "hours"
+  },
+  "b249f29d63bef5d2": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "then and now"
+  },
+  "185b74d96a53a841": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "the Earth and the moon"
+  },
+  "a98edfa739f90c8d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "question"
+  },
+  "628cd19ff58b3807": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "People ask me a question."
+  },
+  "bdcb9e98cfe8cdcb": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "You can’t see me."
+  },
+  "c3359a68f30599a8": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I’m with you all the time."
+  },
+  "02559ad2f64a84c0": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I’m different on the Earth and on the moon."
+  },
+  "9b946fddb59a385f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I can be night for someone and day for others."
+  },
+  "e048698f2aa40aa7": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Who is speaking in What is time?"
+  },
+  "d9c27fe051df8d0b": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which answer names two units of time?"
+  },
+  "2e19be0f7e7a60cc": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which group names the four seasons?"
+  },
+  "36bdebfb86bb727b": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which word means the present time?"
+  },
+  "72cbd62b25eb82bc": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Can you see time, according to the reading?"
+  },
+  "ceaa5bbd8b5c9a41": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Who are you?"
+  },
+  "090ab7b5f8f7b27a": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "I am time. You can’t see me."
+  },
+  "e7beeb99d2455ff7": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Who answers the question?"
+  },
+  "8450b37b264f276f": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Is it always night for everyone at the same time?"
+  },
+  "ded77a1e30c378a5": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "No. It can be night for someone and day for others."
+  },
+  "8f2a284b0beb369d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What can it be for others when it is night for someone?"
+  },
+  "ac9187123179e0aa": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Can time be spring?"
+  },
+  "6c5c3c4b5d391303": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Yes. It can also be summer, autumn and winter."
+  },
+  "853d20788b2eaa31": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What is this dialogue about?"
+  },
+  "f61b0eddae1b387a": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "What question do people ask you?"
+  },
+  "37e78ff2587c5866": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "They ask me: What is time?"
+  },
+  "658eec9c96ce08ed": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which question do they ask?"
+  },
+  "9d956477b42dd1e8": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Are you only in the past?"
+  },
+  "4596c9ea3d3d047f": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "No. I am then and now."
+  },
+  "943f134249a2f573": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which word refers to the present?"
+  },
+  "1b3a6a11fcc8e316": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Time speaks to us in the reading. People use minutes, hours, days and weeks to talk about time. Time says you can’t see it, but it is always with you. It can be day for some people and night for others. It can be the four seasons. It can be then and now."
+  },
+  "d559637514aadb7a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "a board game"
+  },
+  "06ce7677cdce8621": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "go back to nine"
+  },
+  "a9a76fd10a6678d9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "seven twenty"
+  },
+  "6fc149bb0196f73a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "the hour hand points to four"
+  },
+  "af07d7997d73b214": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "finish"
+  },
+  "93fce89553d82db1": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Go to six."
+  },
+  "bf62f52f3c4c3abf": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Go back to nine."
+  },
+  "3bf7019da9cc7f09": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s seven twenty."
+  },
+  "001e90993b67a50d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The minute hand points to twelve."
+  },
+  "1cdd70cacc768ba6": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I can play the game with my friends."
+  },
+  "ce22fda6e12208a1": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What time does seven twenty mean?"
+  },
+  "fa202a8378a7a6a9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The hour hand points to four. The minute hand points to twelve. What time is it?"
+  },
+  "ab9e011b2021350d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The board says go back to nine. Where do you move?"
+  },
+  "686b66e0b559ace8": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What is the last square called?"
+  },
+  "26ec3dfaade02651": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which clock can show half past eleven?"
+  },
+  "7acf7adfb2d51fbe": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "The digital clock on this square says seven twenty."
+  },
+  "967a84fc54596390": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "I’ll say the time."
+  },
+  "05ad645c5227a246": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which digital time did you hear?"
+  },
+  "fd628bc3db7b66bb": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "The hour hand is at four."
+  },
+  "38ac3dfc761a0453": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "The minute hand is at twelve."
+  },
+  "20487ab91dc50e97": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What time do both hands show?"
+  },
+  "a638ab3d197a9317": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "I’m on square fifteen."
+  },
+  "dac8f159aec8c479": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "It says go back to nine."
+  },
+  "d253b9f1a0392ae9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Where should the player move?"
+  },
+  "90a1e158b490ec8e": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "My square says go to eighteen."
+  },
+  "1b04f45fe6feca8d": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Mine says go to six."
+  },
+  "81bea114bd78c2bd": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Where does the first player go?"
+  },
+  "3a50f1fee5bd91af": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Where can you see what time it is?"
+  },
+  "55675cf63cc21564": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "On the clock in our classroom."
+  },
+  "4b60a0db120c8fb4": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Where does the second speaker look?"
+  },
+  "3e409a0ff0768779": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "We play a board game about time. On one square, a digital clock shows seven twenty. On the next square, the hour hand is at four and the minute hand is at twelve. We say four o’clock. One square tells us to go back to nine. We finish at square twenty."
   }
  },
  "courses": {
@@ -12303,6 +13113,114 @@
    "static/audio/listening/L4A-T1-W01-D50/q17.mp3": "7c293786d9d38af0",
    "static/audio/listening/L4A-T1-W01-D50/q18.mp3": "a9b5c88196117ae9",
    "static/audio/listening/L4A-T1-W01-D50/q20.mp3": "6341ed7bb60d07ba"
+  },
+  "L4A-T1-W01-D51": {
+   "static/audio/listening/L4A-T1-W01-D51/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D51/q01.mp3": "12958215e6ac3e1d",
+   "static/audio/listening/L4A-T1-W01-D51/q02.mp3": "0eba73c7811ae904",
+   "static/audio/listening/L4A-T1-W01-D51/q03.mp3": "b546595f69e981eb",
+   "static/audio/listening/L4A-T1-W01-D51/q05.mp3": "036be2cd444650e0",
+   "static/audio/listening/L4A-T1-W01-D51/q06.mp3": "57aeddb5e8187bdf",
+   "static/audio/listening/L4A-T1-W01-D51/q07.mp3": "9fca16c09d9ddebb",
+   "static/audio/listening/L4A-T1-W01-D51/q08.mp3": "3b121f3d5d2321ad",
+   "static/audio/listening/L4A-T1-W01-D51/q09.mp3": "dc2101d3a3698396",
+   "static/audio/listening/L4A-T1-W01-D51/q11.mp3": "7d9c46ffad4c45ef",
+   "static/audio/listening/L4A-T1-W01-D51/q12.mp3": "00ed649e02aa932e",
+   "static/audio/listening/L4A-T1-W01-D51/q13.mp3": "e27b344c79e7c53a",
+   "static/audio/listening/L4A-T1-W01-D51/q14.mp3": "ce7fc63a00eaa9f7",
+   "static/audio/listening/L4A-T1-W01-D51/q15.mp3": "b2233f4d96c30bdf",
+   "static/audio/listening/L4A-T1-W01-D51/q16.mp3": "0231918e36ee75d0",
+   "static/audio/listening/L4A-T1-W01-D51/p01.mp3": "01e1722f97781b1d",
+   "static/audio/listening/L4A-T1-W01-D51/q04.mp3": "b2ab095588f1123b",
+   "static/audio/listening/L4A-T1-W01-D51/q10.mp3": "504dfa09b87a238d"
+  },
+  "L4A-T1-W01-D52": {
+   "static/audio/listening/L4A-T1-W01-D52/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D52/q01.mp3": "5c685fbf9f7c0b49",
+   "static/audio/listening/L4A-T1-W01-D52/q02.mp3": "b187ca41d9c783c9",
+   "static/audio/listening/L4A-T1-W01-D52/q03.mp3": "6b12f917234fb7d7",
+   "static/audio/listening/L4A-T1-W01-D52/q04.mp3": "f1d6316060a3212d",
+   "static/audio/listening/L4A-T1-W01-D52/q05.mp3": "4e0224a4e76810d4",
+   "static/audio/listening/L4A-T1-W01-D52/q06.mp3": "37bff662be05254c",
+   "static/audio/listening/L4A-T1-W01-D52/q07.mp3": "9448097406f4086e",
+   "static/audio/listening/L4A-T1-W01-D52/q08.mp3": "c0273c4c09c1e5d9",
+   "static/audio/listening/L4A-T1-W01-D52/q09.mp3": "f73d044a21172295",
+   "static/audio/listening/L4A-T1-W01-D52/q10.mp3": "2e4fd037257930ea",
+   "static/audio/listening/L4A-T1-W01-D52/q11.mp3": "2acedbd141a819c0",
+   "static/audio/listening/L4A-T1-W01-D52/q12.mp3": "cbd42a6a0b41e20a",
+   "static/audio/listening/L4A-T1-W01-D52/q13.mp3": "33967e5afe1eada7",
+   "static/audio/listening/L4A-T1-W01-D52/q14.mp3": "8579c955cd4bc9cd",
+   "static/audio/listening/L4A-T1-W01-D52/q15.mp3": "5898baa70af548f5",
+   "static/audio/listening/L4A-T1-W01-D52/q16.mp3": "c090c06846172b3e",
+   "static/audio/listening/L4A-T1-W01-D52/p01.mp3": "353346bc86d1416c"
+  },
+  "L4A-T1-W01-D53": {
+   "static/audio/listening/L4A-T1-W01-D53/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D53/q01.mp3": "1a8fdd52f31289f7",
+   "static/audio/listening/L4A-T1-W01-D53/q02.mp3": "c49a15c9fd8f7d6c",
+   "static/audio/listening/L4A-T1-W01-D53/q03.mp3": "21b38659fe1912a3",
+   "static/audio/listening/L4A-T1-W01-D53/q04.mp3": "b405d43b77bb2c44",
+   "static/audio/listening/L4A-T1-W01-D53/q05.mp3": "db427582756c12f7",
+   "static/audio/listening/L4A-T1-W01-D53/q06.mp3": "fbf68fc0eadb9b5e",
+   "static/audio/listening/L4A-T1-W01-D53/q07.mp3": "baa2909ac26222be",
+   "static/audio/listening/L4A-T1-W01-D53/q08.mp3": "f562749367d8f5d3",
+   "static/audio/listening/L4A-T1-W01-D53/q09.mp3": "53f377b9cce10586",
+   "static/audio/listening/L4A-T1-W01-D53/q10.mp3": "720047910bc091d8",
+   "static/audio/listening/L4A-T1-W01-D53/q11.mp3": "89e04bb6a65f8708",
+   "static/audio/listening/L4A-T1-W01-D53/q12.mp3": "925a2eb127ba2cbd",
+   "static/audio/listening/L4A-T1-W01-D53/q13.mp3": "47469f99c5b92442",
+   "static/audio/listening/L4A-T1-W01-D53/q15.mp3": "c905ed8dce833337",
+   "static/audio/listening/L4A-T1-W01-D53/q16.mp3": "6f4dc3de77d974a6",
+   "static/audio/listening/L4A-T1-W01-D53/p01.mp3": "d3d610bc598d47a2",
+   "static/audio/listening/L4A-T1-W01-D53/q14.mp3": "0d7ac6ababa8c85f"
+  },
+  "L4A-T1-W01-D54": {
+   "static/audio/listening/L4A-T1-W01-D54/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D54/q02.mp3": "cbb904f479f2f0ad",
+   "static/audio/listening/L4A-T1-W01-D54/q04.mp3": "c1122303154a0382",
+   "static/audio/listening/L4A-T1-W01-D54/q05.mp3": "b3fad77253d23d5e",
+   "static/audio/listening/L4A-T1-W01-D54/q06.mp3": "247f60c427df179b",
+   "static/audio/listening/L4A-T1-W01-D54/q07.mp3": "09b7efed389692fb",
+   "static/audio/listening/L4A-T1-W01-D54/q08.mp3": "a038e92456841d1d",
+   "static/audio/listening/L4A-T1-W01-D54/q09.mp3": "f79215d58d7ee251",
+   "static/audio/listening/L4A-T1-W01-D54/q10.mp3": "b9ec5824d9642312",
+   "static/audio/listening/L4A-T1-W01-D54/q11.mp3": "76408e1f1871bc50",
+   "static/audio/listening/L4A-T1-W01-D54/q12.mp3": "aafec01a6474e88f",
+   "static/audio/listening/L4A-T1-W01-D54/q13.mp3": "06349eb69c850f11",
+   "static/audio/listening/L4A-T1-W01-D54/q14.mp3": "758e12023fa74872",
+   "static/audio/listening/L4A-T1-W01-D54/q15.mp3": "2252e5e02056e779",
+   "static/audio/listening/L4A-T1-W01-D54/q16.mp3": "9a4785f3b5dbe3c4",
+   "static/audio/listening/L4A-T1-W01-D54/q17.mp3": "f452f64c67babcef",
+   "static/audio/listening/L4A-T1-W01-D54/q18.mp3": "69313b3ad5e54345",
+   "static/audio/listening/L4A-T1-W01-D54/q19.mp3": "e561a2c26023b12a",
+   "static/audio/listening/L4A-T1-W01-D54/q20.mp3": "a69c1ad8ab628391",
+   "static/audio/listening/L4A-T1-W01-D54/p01.mp3": "9d825084232230e1",
+   "static/audio/listening/L4A-T1-W01-D54/q01.mp3": "6e0fd3823b9ae305",
+   "static/audio/listening/L4A-T1-W01-D54/q03.mp3": "7edcc5a6e4c2f7ad"
+  },
+  "L4A-T1-W01-D55": {
+   "static/audio/listening/L4A-T1-W01-D55/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D55/q01.mp3": "75307b1d45b84d36",
+   "static/audio/listening/L4A-T1-W01-D55/q02.mp3": "3d87e40c48ed5b6d",
+   "static/audio/listening/L4A-T1-W01-D55/q03.mp3": "65071688cc6cd910",
+   "static/audio/listening/L4A-T1-W01-D55/q04.mp3": "7dfcd311848b597b",
+   "static/audio/listening/L4A-T1-W01-D55/q05.mp3": "48a6951022d19d2d",
+   "static/audio/listening/L4A-T1-W01-D55/q06.mp3": "0fe74ffe6f0a35c7",
+   "static/audio/listening/L4A-T1-W01-D55/q07.mp3": "8df31e7b876aa3a0",
+   "static/audio/listening/L4A-T1-W01-D55/q08.mp3": "ce578aedebae8e1e",
+   "static/audio/listening/L4A-T1-W01-D55/q09.mp3": "50cf952846b4bc74",
+   "static/audio/listening/L4A-T1-W01-D55/q10.mp3": "9c71d053715c05e2",
+   "static/audio/listening/L4A-T1-W01-D55/q11.mp3": "34d004e389198196",
+   "static/audio/listening/L4A-T1-W01-D55/q12.mp3": "1d2f77c521f366d7",
+   "static/audio/listening/L4A-T1-W01-D55/q13.mp3": "85670531e28891eb",
+   "static/audio/listening/L4A-T1-W01-D55/q14.mp3": "fd22bdad2d826b17",
+   "static/audio/listening/L4A-T1-W01-D55/q15.mp3": "16e121841d9a11c0",
+   "static/audio/listening/L4A-T1-W01-D55/q16.mp3": "3718c3a7c1b9f9cb",
+   "static/audio/listening/L4A-T1-W01-D55/q17.mp3": "90371dd47267df0b",
+   "static/audio/listening/L4A-T1-W01-D55/q18.mp3": "d705d2a8654dccc0",
+   "static/audio/listening/L4A-T1-W01-D55/q19.mp3": "57a442edf3292408",
+   "static/audio/listening/L4A-T1-W01-D55/q20.mp3": "7b98585dfc147359",
+   "static/audio/listening/L4A-T1-W01-D55/p01.mp3": "0f395259536bcfe0"
   }
  }
 }

@@ -1,0 +1,85 @@
+{
+  "course_id": "S4A-T1-W01-D54",
+  "pair_id": "4A-T1-W01-D54",
+  "study_pack": "4A-T1-W01-D54",
+  "course_version": "3dafa1cadf4fc35a",
+  "title": "四上·第54课｜Unit 9 时间是什么（口语）",
+  "week": 11,
+  "day": 4,
+  "course_type": "training",
+  "est_minutes": 12,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "I am time.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D54/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "Many people ask me a question.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D54/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "You can’t see me.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D54/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "I am always with you.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D54/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "I can be night for someone and day for others.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D54/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "I am spring, summer, autumn and winter.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D54/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：我是时间。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D54/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：人们用分钟和小时来表示时间。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D54/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：不，我们看不见时间。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D54/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：我一直与你们同在。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D54/q10.mp3"
+    },
+    {
+      "id": 11,
+      "type": "qa",
+      "hint": "用完整句回答：它可以是春、夏、秋、冬。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D54/q11.mp3"
+    },
+    {
+      "id": 12,
+      "type": "qa",
+      "hint": "用完整句回答：他们问：时间是什么？",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D54/q12.mp3"
+    }
+  ]
+}

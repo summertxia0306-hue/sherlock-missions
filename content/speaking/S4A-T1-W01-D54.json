@@ -1,0 +1,125 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D54",
+  "pair_id": "4A-T1-W01-D54",
+  "publication_status": "formal",
+  "week": 11,
+  "day": 4,
+  "scope": "4A Unit 9 p71-p77",
+  "difficulty": "L2",
+  "course_id": "S4A-T1-W01-D54",
+  "title": "四上·第54课｜Unit 9 时间是什么（口语）",
+  "course_type": "training",
+  "est_minutes": 12,
+  "preview_first_demo": true,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "I am time.",
+      "tag": "A主线·p71-p77·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D54/q01.mp3",
+      "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Many people ask me a question.",
+      "tag": "A主线·p71-p77·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D54/q02.mp3",
+      "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "You can’t see me.",
+      "tag": "A主线·p71-p77·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D54/q03.mp3",
+      "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "I am always with you.",
+      "tag": "A主线·p71-p77·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D54/q04.mp3",
+      "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "I can be night for someone and day for others.",
+      "tag": "A主线·p71-p77·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D54/q05.mp3",
+      "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "I am spring, summer, autumn and winter.",
+      "tag": "A主线·p71-p77·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D54/q06.mp3",
+      "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Act as time. Who are you?",
+      "expected": "I am time.",
+      "hint": "用完整句回答：我是时间。",
+      "tag": "A主线·p71-p77·基础复练：引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D54/q07.mp3",
+      "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Name two short units from the reading.",
+      "expected": "People use minutes and hours.",
+      "hint": "用完整句回答：人们用分钟和小时来表示时间。",
+      "tag": "A主线·p71-p77·基础复练：引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D54/q08.mp3",
+      "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Can we see time in the reading?",
+      "expected": "No, we can’t see time.",
+      "hint": "用完整句回答：不，我们看不见时间。",
+      "tag": "A主线·p71-p77·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D54/q09.mp3",
+      "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Act as time. Are you with us?",
+      "expected": "I am always with you.",
+      "hint": "用完整句回答：我一直与你们同在。",
+      "tag": "A主线·p71-p77·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D54/q10.mp3",
+      "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Which seasons can time be?",
+      "expected": "It can be spring, summer, autumn and winter.",
+      "hint": "用完整句回答：它可以是春、夏、秋、冬。",
+      "tag": "A主线·p71-p77·引导问答与信息对应",
+      "id": 11,
+      "audio": "static/audio/speaking/S4A-T1-W01-D54/q11.mp3",
+      "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What question do people ask time?",
+      "expected": "They ask, What is time?",
+      "hint": "用完整句回答：他们问：时间是什么？",
+      "tag": "A主线·p71-p77·引导问答与信息对应",
+      "id": 12,
+      "audio": "static/audio/speaking/S4A-T1-W01-D54/q12.mp3",
+      "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

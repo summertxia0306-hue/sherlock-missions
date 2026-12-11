@@ -1,0 +1,85 @@
+{
+  "course_id": "S4A-T1-W01-D53",
+  "pair_id": "4A-T1-W01-D53",
+  "study_pack": "4A-T1-W01-D53",
+  "course_version": "7f6d3ebdd3c6b12d",
+  "title": "四上·第53课｜Unit 9 换一种方式报时（口语）",
+  "week": 11,
+  "day": 3,
+  "course_type": "training",
+  "est_minutes": 12,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "It’s twelve noon.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D53/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "It’s twelve midnight in Shanghai.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D53/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "Shenshen is making a phone call.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D53/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "It’s half past one.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D53/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "It’s five to eight.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D53/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "Time may be different in different countries.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D53/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：现在是一点半。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D53/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：现在差五分八点。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D53/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：现在是正午十二点。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D53/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：上海现在是午夜十二点。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D53/q10.mp3"
+    },
+    {
+      "id": 11,
+      "type": "qa",
+      "hint": "用完整句回答：Shenshen 正在打电话。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D53/q11.mp3"
+    },
+    {
+      "id": 12,
+      "type": "qa",
+      "hint": "用完整句回答：不，不同国家的时间可能不同。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D53/q12.mp3"
+    }
+  ]
+}

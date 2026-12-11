@@ -1,0 +1,431 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D53",
+  "pair_id": "4A-T1-W01-D53",
+  "publication_status": "formal",
+  "week": 11,
+  "day": 3,
+  "scope": "4A Unit 9 p71-p75",
+  "difficulty": "L2",
+  "course_id": "L4A-T1-W01-D53",
+  "title": "四上·第53课｜Unit 9 换一种方式报时（听力）",
+  "course_type": "training",
+  "est_minutes": 17,
+  "scoring": {
+    "per_question": 5,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D53/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p75·基础复练：时间词汇辨别",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "options": [
+            "twelve midnight",
+            "eleven o’clock",
+            "twelve noon"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "twelve noon"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p75·时间词汇辨别",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "options": [
+            "twelve noon",
+            "twelve midnight",
+            "half past one"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "twelve midnight"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p75·时间词汇辨别",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "options": [
+            "five to eight",
+            "one o’clock",
+            "half past one"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "half past one"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p75·时间词汇辨别",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "options": [
+            "five to eight",
+            "five past eight",
+            "eight o’clock"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "five to eight"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p75·基础复练：信息对应",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "display": "It’s half past one.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "It’s half past one."
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q05.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p75·信息对应",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "display": "It’s five past eight.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "It’s five to eight."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p75·信息对应",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "display": "It’s twelve midnight in Shanghai.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "It’s twelve midnight in Shanghai."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p75·信息对应",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "display": "Shenshen is having lunch at midnight.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "Shenshen is making a phone call at midnight."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p75·基础复练：句型与问答对应",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "options": [
+            "1:00",
+            "12:30",
+            "1:30"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "Which clock shows half past one?"
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q09.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p75·句型与问答对应",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "options": [
+            "7:55",
+            "8:05",
+            "8:00"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "Which clock shows five to eight?"
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q10.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p75·句型与问答对应",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Twelve midnight.",
+            "Eleven o’clock.",
+            "Twelve noon."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "Which phrase means twelve in the middle of the day?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p75·句型与问答对应",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Eating lunch.",
+            "Making a phone call.",
+            "Starting school."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "In the midnight example, what is Shenshen doing?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p75·基础复练：时间情境与细节",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "question_text": "What part of the day is it?",
+          "options": [
+            "The middle of the day.",
+            "Midnight.",
+            "Early morning."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "What time is it in the UK?"
+            ],
+            [
+              "m",
+              "It’s twelve noon."
+            ],
+            [
+              "n",
+              "Question: What part of the day is it?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q13.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p75·时间情境与细节",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "question_text": "How many minutes until eight?",
+          "options": [
+            "Three.",
+            "Five.",
+            "Ten."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "Is it eight o’clock?"
+            ],
+            [
+              "m",
+              "Almost. It’s five to eight."
+            ],
+            [
+              "n",
+              "Question: How many minutes until eight?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q14.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p75·时间情境与细节",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "question_text": "What time does the digital clock show?",
+          "options": [
+            "1:00",
+            "12:30",
+            "1:30"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "What time is it?"
+            ],
+            [
+              "m",
+              "It’s half past one."
+            ],
+            [
+              "n",
+              "Question: What time does the digital clock show?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q15.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p75·时间情境与细节",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "question_text": "What time is it in the example?",
+          "options": [
+            "Twelve noon.",
+            "Seven in the evening.",
+            "Twelve midnight."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "Is it twelve noon in Shanghai in this example?"
+            ],
+            [
+              "m",
+              "No, it’s twelve midnight. Shenshen is making a phone call."
+            ],
+            [
+              "n",
+              "Question: What time is it in the example?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D53/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p75·短文取证",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "statement": "The first card shows one thirty.",
+          "answer": "true",
+          "id": 17
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p75·短文取证",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "statement": "The second card shows eight oh five.",
+          "answer": "false",
+          "id": 18
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p75·短文取证",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "statement": "The last card shows twelve noon.",
+          "answer": "false",
+          "id": 19
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p75·短文取证",
+          "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组",
+          "statement": "The last card is about a phone call in Shanghai.",
+          "answer": "true",
+          "id": 20
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D53/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "Here are three time cards. The first says half past one. The second says five to eight. The last says twelve midnight. The last card is for Shenshen in Shanghai. Shenshen is making a phone call. Time may be different in different countries."
+        ]
+      ]
+    }
+  ]
+}

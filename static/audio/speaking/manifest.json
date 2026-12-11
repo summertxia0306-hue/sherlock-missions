@@ -3109,6 +3109,286 @@
    "voice": "en-US-AnaNeural",
    "rate": "-10%",
    "text": "Why does the boy with the empty pot win?"
+  },
+  "e699970a011e2bd7": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Look at the hour hand."
+  },
+  "888453473f34bf12": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Look at the minute hand."
+  },
+  "06c43b4e656a9eb1": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What time is it?"
+  },
+  "459e11bbf7a5866c": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s seven o’clock."
+  },
+  "7aad345ac1839393": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s half past eleven."
+  },
+  "528882bb3e2cea23": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s ten to four."
+  },
+  "601427b46dfca828": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The clock says seven. What time is it?"
+  },
+  "a222bddba3b19021": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The clock says eleven thirty. What time is it?"
+  },
+  "4746fcaa71b95c19": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The clock says three fifty. What time is it?"
+  },
+  "fda5f7e79bfa6a20": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In the chant, what do you do at half past eleven?"
+  },
+  "fe25aae3313a3333": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Good evening, Lily."
+  },
+  "cdc01990dbb03214": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Good morning, Shenshen."
+  },
+  "e147f8119947816e": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "We are having a family dinner."
+  },
+  "38a2cc3792348804": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What time is it in the UK?"
+  },
+  "6f7f03d755e296d9": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I’m waiting for the New Year’s party."
+  },
+  "41ad0feea3cc9a7f": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Happy New Year, Shenshen!"
+  },
+  "89c8d07935bf16f2": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Where is Shenshen during the call?"
+  },
+  "c1085c30ce51f082": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What is Shenshen’s family doing?"
+  },
+  "65fb4b4d673ce571": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What time is it in the UK in the dialogue?"
+  },
+  "9c451d9bfa66fa4c": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Act as Lily. What are you waiting for?"
+  },
+  "8a85296c137700c0": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s twelve noon."
+  },
+  "99aed8b33118693e": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s twelve midnight in Shanghai."
+  },
+  "16ff9af4db733955": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Shenshen is making a phone call."
+  },
+  "30c261ec813b17aa": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s half past one."
+  },
+  "ba24da0887df97ea": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s five to eight."
+  },
+  "03d3ef6cb14d6700": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Time may be different in different countries."
+  },
+  "e5ca2b21b44d4caf": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Say one thirty using half past."
+  },
+  "c0123b8fb0313ba9": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Say seven fifty-five using to."
+  },
+  "4e4eec0a9cc9d15d": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What do we call twelve in the middle of the day?"
+  },
+  "6f2dc7ee55cac533": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In the midnight example, what time is it in Shanghai?"
+  },
+  "fe01bcdac1d7575d": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In the midnight example, what is Shenshen doing?"
+  },
+  "40a835e10a621dc8": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Do clocks in different countries always show the same time?"
+  },
+  "bdc77ddf99fdbb7f": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I am time."
+  },
+  "d8d5b4d22eeba36a": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Many people ask me a question."
+  },
+  "7e56f5ec2af73001": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "You can’t see me."
+  },
+  "14811931055ccb9f": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I am always with you."
+  },
+  "0189e1a000536a80": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I can be night for someone and day for others."
+  },
+  "259a4adb32015e2f": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I am spring, summer, autumn and winter."
+  },
+  "43aa3631c41564bb": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Act as time. Who are you?"
+  },
+  "fe79464d70ba25e3": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Name two short units from the reading."
+  },
+  "f9148473ab538e1a": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Can we see time in the reading?"
+  },
+  "3f146dbe05d8c9aa": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Act as time. Are you with us?"
+  },
+  "150914e8c014da35": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which seasons can time be?"
+  },
+  "0c25e5532d00d073": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What question do people ask time?"
+  },
+  "e3107ac6d1382759": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I can play a board game about time."
+  },
+  "a9389e9175bd7cb8": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The hour hand points to four."
+  },
+  "15766c5d35238355": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The minute hand points to twelve."
+  },
+  "088eb2672c89eef6": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s four o’clock."
+  },
+  "3a155689a0dba69c": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s seven twenty."
+  },
+  "f812af39db0f8c1f": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Go back to nine."
+  },
+  "25527065757000a1": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The digital clock says seven twenty. What time is it?"
+  },
+  "424fddb4fb2e09a9": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "The hour hand is at four. The minute hand is at twelve. What time is it?"
+  },
+  "18190f36e9fa6944": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "When the clock shows four o’clock, which hand points to twelve?"
+  },
+  "5dccc38304397342": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Your square says go back to nine. Where do you go?"
+  },
+  "af9bb63f630c695b": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Where can you see what time it is? Think of a clock."
+  },
+  "894571234ec10c1a": {
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What kind of game can you play with friends in this project?"
   }
  },
  "courses": {
@@ -3843,6 +4123,72 @@
    "static/audio/speaking/S4A-T1-W01-D50/q10.mp3": "b849aa32bff3472a",
    "static/audio/speaking/S4A-T1-W01-D50/q11.mp3": "d5622e097d974740",
    "static/audio/speaking/S4A-T1-W01-D50/q12.mp3": "f8a3f8418e910901"
+  },
+  "S4A-T1-W01-D51": {
+   "static/audio/speaking/S4A-T1-W01-D51/q01.mp3": "e699970a011e2bd7",
+   "static/audio/speaking/S4A-T1-W01-D51/q02.mp3": "888453473f34bf12",
+   "static/audio/speaking/S4A-T1-W01-D51/q03.mp3": "06c43b4e656a9eb1",
+   "static/audio/speaking/S4A-T1-W01-D51/q04.mp3": "459e11bbf7a5866c",
+   "static/audio/speaking/S4A-T1-W01-D51/q05.mp3": "7aad345ac1839393",
+   "static/audio/speaking/S4A-T1-W01-D51/q06.mp3": "528882bb3e2cea23",
+   "static/audio/speaking/S4A-T1-W01-D51/q07.mp3": "601427b46dfca828",
+   "static/audio/speaking/S4A-T1-W01-D51/q08.mp3": "a222bddba3b19021",
+   "static/audio/speaking/S4A-T1-W01-D51/q09.mp3": "4746fcaa71b95c19",
+   "static/audio/speaking/S4A-T1-W01-D51/q10.mp3": "fda5f7e79bfa6a20"
+  },
+  "S4A-T1-W01-D52": {
+   "static/audio/speaking/S4A-T1-W01-D52/q01.mp3": "fe25aae3313a3333",
+   "static/audio/speaking/S4A-T1-W01-D52/q02.mp3": "cdc01990dbb03214",
+   "static/audio/speaking/S4A-T1-W01-D52/q03.mp3": "e147f8119947816e",
+   "static/audio/speaking/S4A-T1-W01-D52/q04.mp3": "38a2cc3792348804",
+   "static/audio/speaking/S4A-T1-W01-D52/q05.mp3": "6f7f03d755e296d9",
+   "static/audio/speaking/S4A-T1-W01-D52/q06.mp3": "41ad0feea3cc9a7f",
+   "static/audio/speaking/S4A-T1-W01-D52/q07.mp3": "89c8d07935bf16f2",
+   "static/audio/speaking/S4A-T1-W01-D52/q08.mp3": "c1085c30ce51f082",
+   "static/audio/speaking/S4A-T1-W01-D52/q09.mp3": "65fb4b4d673ce571",
+   "static/audio/speaking/S4A-T1-W01-D52/q10.mp3": "9c451d9bfa66fa4c"
+  },
+  "S4A-T1-W01-D53": {
+   "static/audio/speaking/S4A-T1-W01-D53/q01.mp3": "8a85296c137700c0",
+   "static/audio/speaking/S4A-T1-W01-D53/q02.mp3": "99aed8b33118693e",
+   "static/audio/speaking/S4A-T1-W01-D53/q03.mp3": "16ff9af4db733955",
+   "static/audio/speaking/S4A-T1-W01-D53/q04.mp3": "30c261ec813b17aa",
+   "static/audio/speaking/S4A-T1-W01-D53/q05.mp3": "ba24da0887df97ea",
+   "static/audio/speaking/S4A-T1-W01-D53/q06.mp3": "03d3ef6cb14d6700",
+   "static/audio/speaking/S4A-T1-W01-D53/q07.mp3": "e5ca2b21b44d4caf",
+   "static/audio/speaking/S4A-T1-W01-D53/q08.mp3": "c0123b8fb0313ba9",
+   "static/audio/speaking/S4A-T1-W01-D53/q09.mp3": "4e4eec0a9cc9d15d",
+   "static/audio/speaking/S4A-T1-W01-D53/q10.mp3": "6f2dc7ee55cac533",
+   "static/audio/speaking/S4A-T1-W01-D53/q11.mp3": "fe01bcdac1d7575d",
+   "static/audio/speaking/S4A-T1-W01-D53/q12.mp3": "40a835e10a621dc8"
+  },
+  "S4A-T1-W01-D54": {
+   "static/audio/speaking/S4A-T1-W01-D54/q01.mp3": "bdc77ddf99fdbb7f",
+   "static/audio/speaking/S4A-T1-W01-D54/q02.mp3": "d8d5b4d22eeba36a",
+   "static/audio/speaking/S4A-T1-W01-D54/q03.mp3": "7e56f5ec2af73001",
+   "static/audio/speaking/S4A-T1-W01-D54/q04.mp3": "14811931055ccb9f",
+   "static/audio/speaking/S4A-T1-W01-D54/q05.mp3": "0189e1a000536a80",
+   "static/audio/speaking/S4A-T1-W01-D54/q06.mp3": "259a4adb32015e2f",
+   "static/audio/speaking/S4A-T1-W01-D54/q07.mp3": "43aa3631c41564bb",
+   "static/audio/speaking/S4A-T1-W01-D54/q08.mp3": "fe79464d70ba25e3",
+   "static/audio/speaking/S4A-T1-W01-D54/q09.mp3": "f9148473ab538e1a",
+   "static/audio/speaking/S4A-T1-W01-D54/q10.mp3": "3f146dbe05d8c9aa",
+   "static/audio/speaking/S4A-T1-W01-D54/q11.mp3": "150914e8c014da35",
+   "static/audio/speaking/S4A-T1-W01-D54/q12.mp3": "0c25e5532d00d073"
+  },
+  "S4A-T1-W01-D55": {
+   "static/audio/speaking/S4A-T1-W01-D55/q01.mp3": "e3107ac6d1382759",
+   "static/audio/speaking/S4A-T1-W01-D55/q02.mp3": "a9389e9175bd7cb8",
+   "static/audio/speaking/S4A-T1-W01-D55/q03.mp3": "15766c5d35238355",
+   "static/audio/speaking/S4A-T1-W01-D55/q04.mp3": "088eb2672c89eef6",
+   "static/audio/speaking/S4A-T1-W01-D55/q05.mp3": "3a155689a0dba69c",
+   "static/audio/speaking/S4A-T1-W01-D55/q06.mp3": "f812af39db0f8c1f",
+   "static/audio/speaking/S4A-T1-W01-D55/q07.mp3": "25527065757000a1",
+   "static/audio/speaking/S4A-T1-W01-D55/q08.mp3": "424fddb4fb2e09a9",
+   "static/audio/speaking/S4A-T1-W01-D55/q09.mp3": "18190f36e9fa6944",
+   "static/audio/speaking/S4A-T1-W01-D55/q10.mp3": "5dccc38304397342",
+   "static/audio/speaking/S4A-T1-W01-D55/q11.mp3": "af9bb63f630c695b",
+   "static/audio/speaking/S4A-T1-W01-D55/q12.mp3": "894571234ec10c1a"
   }
  }
 }

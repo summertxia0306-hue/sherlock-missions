@@ -1,0 +1,73 @@
+{
+  "course_id": "S4A-T1-W01-D52",
+  "pair_id": "4A-T1-W01-D52",
+  "study_pack": "4A-T1-W01-D52",
+  "course_version": "eaa96124e24a80c3",
+  "title": "四上·第52课｜Unit 9 新年通话（口语）",
+  "week": 11,
+  "day": 2,
+  "course_type": "training",
+  "est_minutes": 10,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "Good evening, Lily.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D52/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "Good morning, Shenshen.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D52/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "We are having a family dinner.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D52/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "What time is it in the UK?",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D52/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "I’m waiting for the New Year’s party.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D52/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "Happy New Year, Shenshen!",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D52/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：Shenshen 在上海。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D52/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：他们正在吃晚饭。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D52/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：现在是上午十一点整。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D52/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：我正在等新年派对。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D52/q10.mp3"
+    }
+  ]
+}

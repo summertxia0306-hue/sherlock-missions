@@ -1,0 +1,520 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D54",
+  "pair_id": "4A-T1-W01-D54",
+  "publication_status": "formal",
+  "week": 11,
+  "day": 4,
+  "scope": "4A Unit 9 p71-p77",
+  "difficulty": "L2",
+  "course_id": "L4A-T1-W01-D54",
+  "title": "四上·第54课｜Unit 9 时间是什么（听力）",
+  "course_type": "training",
+  "est_minutes": 21,
+  "scoring": {
+    "per_question": 4,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D54/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p77·基础复练：时间词汇辨别",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "options": [
+            "minutes",
+            "months",
+            "seasons"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "minutes"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p77·时间词汇辨别",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "options": [
+            "days",
+            "hours",
+            "weeks"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "hours"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p77·时间词汇辨别",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "options": [
+            "night and day",
+            "spring and summer",
+            "then and now"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "then and now"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p77·时间词汇辨别",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "options": [
+            "the Earth and the moon",
+            "the Earth and the sun",
+            "Shanghai and the UK"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "the Earth and the moon"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q04.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p77·时间词汇辨别",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "options": [
+            "season",
+            "question",
+            "difference"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "question"
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p77·基础复练：信息对应",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "display": "People ask me a question.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "People ask me a question."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p77·信息对应",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "display": "You can see me.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "You can’t see me."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p77·信息对应",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "display": "I’m with you all the time.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "I’m with you all the time."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q08.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p77·信息对应",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "display": "I’m the same on the Earth and on the moon.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "I’m different on the Earth and on the moon."
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q09.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p77·信息对应",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "display": "I can be night for someone and day for others.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "I can be night for someone and day for others."
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p77·基础复练：句型与问答对应",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "options": [
+            "The moon.",
+            "A child.",
+            "Time."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "Who is speaking in What is time?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p77·句型与问答对应",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Minutes and hours.",
+            "Day and night.",
+            "Spring and summer."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "Which answer names two units of time?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q12.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p77·句型与问答对应",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Minutes, hours, days and weeks.",
+            "Spring, summer, autumn and winter.",
+            "Morning, noon, evening and night."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "Which group names the four seasons?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q13.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p77·句型与问答对应",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Then.",
+            "Now.",
+            "Night."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "Which word means the present time?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q14.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p77·句型与问答对应",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "options": [
+            "No, you can’t see it.",
+            "Yes, it is a hand on the clock.",
+            "Yes, it is the moon."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "Can you see time, according to the reading?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p77·基础复练：时间情境与细节",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "question_text": "Who answers the question?",
+          "options": [
+            "Time.",
+            "The hour hand.",
+            "A season."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "Who are you?"
+            ],
+            [
+              "m",
+              "I am time. You can’t see me."
+            ],
+            [
+              "n",
+              "Question: Who answers the question?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q16.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p77·时间情境与细节",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "question_text": "What can it be for others when it is night for someone?",
+          "options": [
+            "Always winter.",
+            "Day.",
+            "Always night."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "Is it always night for everyone at the same time?"
+            ],
+            [
+              "m",
+              "No. It can be night for someone and day for others."
+            ],
+            [
+              "n",
+              "Question: What can it be for others when it is night for someone?"
+            ]
+          ],
+          "id": 17,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q17.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p77·时间情境与细节",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "question_text": "What is this dialogue about?",
+          "options": [
+            "Clock hands.",
+            "Seasons.",
+            "Meals."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "Can time be spring?"
+            ],
+            [
+              "m",
+              "Yes. It can also be summer, autumn and winter."
+            ],
+            [
+              "n",
+              "Question: What is this dialogue about?"
+            ]
+          ],
+          "id": 18,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q18.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p77·时间情境与细节",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "question_text": "Which question do they ask?",
+          "options": [
+            "What time is lunch?",
+            "Where is the moon?",
+            "What is time?"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "What question do people ask you?"
+            ],
+            [
+              "m",
+              "They ask me: What is time?"
+            ],
+            [
+              "n",
+              "Question: Which question do they ask?"
+            ]
+          ],
+          "id": 19,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q19.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p77·时间情境与细节",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "question_text": "Which word refers to the present?",
+          "options": [
+            "Now.",
+            "Then.",
+            "Winter."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "Are you only in the past?"
+            ],
+            [
+              "m",
+              "No. I am then and now."
+            ],
+            [
+              "n",
+              "Question: Which word refers to the present?"
+            ]
+          ],
+          "id": 20,
+          "audio": "static/audio/listening/L4A-T1-W01-D54/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p77·短文取证",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "statement": "The passage mentions minutes and hours.",
+          "answer": "true",
+          "id": 21
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p77·短文取证",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "statement": "The passage says you can see time.",
+          "answer": "false",
+          "id": 22
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p77·短文取证",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "statement": "It can be day for some and night for others.",
+          "answer": "true",
+          "id": 23
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p77·短文取证",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "statement": "The passage names only summer.",
+          "answer": "false",
+          "id": 24
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p77·短文取证",
+          "parent_note": "确认版教材p71-p77主线或不增加新知识的同语境受控重组",
+          "statement": "Time can be both then and now.",
+          "answer": "true",
+          "id": 25
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D54/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "Time speaks to us in the reading. People use minutes, hours, days and weeks to talk about time. Time says you can’t see it, but it is always with you. It can be day for some people and night for others. It can be the four seasons. It can be then and now."
+        ]
+      ]
+    }
+  ]
+}

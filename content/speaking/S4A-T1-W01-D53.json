@@ -1,0 +1,125 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D53",
+  "pair_id": "4A-T1-W01-D53",
+  "publication_status": "formal",
+  "week": 11,
+  "day": 3,
+  "scope": "4A Unit 9 p71-p75",
+  "difficulty": "L2",
+  "course_id": "S4A-T1-W01-D53",
+  "title": "四上·第53课｜Unit 9 换一种方式报时（口语）",
+  "course_type": "training",
+  "est_minutes": 12,
+  "preview_first_demo": true,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "It’s twelve noon.",
+      "tag": "A主线·p71-p75·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D53/q01.mp3",
+      "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s twelve midnight in Shanghai.",
+      "tag": "A主线·p71-p75·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D53/q02.mp3",
+      "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Shenshen is making a phone call.",
+      "tag": "A主线·p71-p75·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D53/q03.mp3",
+      "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s half past one.",
+      "tag": "A主线·p71-p75·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D53/q04.mp3",
+      "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s five to eight.",
+      "tag": "A主线·p71-p75·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D53/q05.mp3",
+      "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Time may be different in different countries.",
+      "tag": "A主线·p71-p75·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D53/q06.mp3",
+      "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Say one thirty using half past.",
+      "expected": "It’s half past one.",
+      "hint": "用完整句回答：现在是一点半。",
+      "tag": "A主线·p71-p75·基础复练：引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D53/q07.mp3",
+      "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Say seven fifty-five using to.",
+      "expected": "It’s five to eight.",
+      "hint": "用完整句回答：现在差五分八点。",
+      "tag": "A主线·p71-p75·基础复练：引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D53/q08.mp3",
+      "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What do we call twelve in the middle of the day?",
+      "expected": "It’s twelve noon.",
+      "hint": "用完整句回答：现在是正午十二点。",
+      "tag": "A主线·p71-p75·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D53/q09.mp3",
+      "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "In the midnight example, what time is it in Shanghai?",
+      "expected": "It’s twelve midnight in Shanghai.",
+      "hint": "用完整句回答：上海现在是午夜十二点。",
+      "tag": "A主线·p71-p75·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D53/q10.mp3",
+      "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "In the midnight example, what is Shenshen doing?",
+      "expected": "Shenshen is making a phone call.",
+      "hint": "用完整句回答：Shenshen 正在打电话。",
+      "tag": "A主线·p71-p75·引导问答与信息对应",
+      "id": 11,
+      "audio": "static/audio/speaking/S4A-T1-W01-D53/q11.mp3",
+      "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Do clocks in different countries always show the same time?",
+      "expected": "No, time may be different in different countries.",
+      "hint": "用完整句回答：不，不同国家的时间可能不同。",
+      "tag": "A主线·p71-p75·引导问答与信息对应",
+      "id": 12,
+      "audio": "static/audio/speaking/S4A-T1-W01-D53/q12.mp3",
+      "parent_note": "确认版教材p71-p75主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

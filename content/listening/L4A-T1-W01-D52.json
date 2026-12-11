@@ -1,0 +1,435 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D52",
+  "pair_id": "4A-T1-W01-D52",
+  "publication_status": "formal",
+  "week": 11,
+  "day": 2,
+  "scope": "4A Unit 9 p71-p74",
+  "difficulty": "L1",
+  "course_id": "L4A-T1-W01-D52",
+  "title": "四上·第52课｜Unit 9 新年通话（听力）",
+  "course_type": "training",
+  "est_minutes": 14,
+  "scoring": {
+    "per_question": 5,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D52/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p74·基础复练：时间词汇辨别",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "options": [
+            "in the evening",
+            "in the morning",
+            "at night"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "in the morning"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p74·时间词汇辨别",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "options": [
+            "family lunch",
+            "New Year’s party",
+            "family dinner"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "family dinner"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p74·时间词汇辨别",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "options": [
+            "family dinner",
+            "New Year’s party",
+            "New Year’s Day"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "New Year’s party"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p74·时间词汇辨别",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "options": [
+            "time difference",
+            "minute hand",
+            "family dinner"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "time difference"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p74·基础复练：信息对应",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "display": "Shenshen is talking with Lily.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Shenshen is talking with Lily."
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q05.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p74·信息对应",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "display": "It’s seven o’clock in the morning in Shanghai.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "It’s seven o’clock in the evening in Shanghai."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p74·信息对应",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "display": "I’m waiting for the New Year’s party.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "I’m waiting for the New Year’s party."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p74·信息对应",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "display": "New Year’s Day comes earlier in the UK.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "New Year’s Day comes earlier in China."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p74·基础复练：句型与问答对应",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "options": [
+            "In the UK.",
+            "In Shanghai.",
+            "On the moon."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "Where is Shenshen during the call?"
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q09.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p74·句型与问答对应",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Breakfast.",
+            "Dinner.",
+            "Lunch."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "What is Shenshen’s family having?"
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q10.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p74·句型与问答对应",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Good night!",
+            "Good evening!",
+            "Good morning!"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "What does Lily say when Shenshen says good evening?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p74·句型与问答对应",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Eleven in the morning.",
+            "Seven in the evening.",
+            "Eleven in the evening."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "What time is it in the UK in the dialogue?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p74·基础复练：时间情境与细节",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "question_text": "Who says good morning?",
+          "options": [
+            "Lily.",
+            "Shenshen.",
+            "Both speakers."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "Good evening, Lily."
+            ],
+            [
+              "m",
+              "Good morning, Shenshen."
+            ],
+            [
+              "n",
+              "Question: Who says good morning?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q13.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p74·时间情境与细节",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "question_text": "What is the family doing?",
+          "options": [
+            "Having breakfast.",
+            "Having dinner.",
+            "Going home."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "It’s seven o’clock in the evening in Shanghai."
+            ],
+            [
+              "m",
+              "What are you doing?"
+            ],
+            [
+              "f",
+              "We’re having a family dinner."
+            ],
+            [
+              "n",
+              "Question: What is the family doing?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q14.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p74·时间情境与细节",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "question_text": "Which time does the answer give?",
+          "options": [
+            "7 p.m.",
+            "11 a.m.",
+            "11 p.m."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "What time is it in the UK?"
+            ],
+            [
+              "m",
+              "It’s eleven o’clock in the morning. I’m waiting for the party."
+            ],
+            [
+              "n",
+              "Question: Which time does the answer give?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q15.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p74·时间情境与细节",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "question_text": "What explains the different greetings?",
+          "options": [
+            "Both speakers are in Shanghai.",
+            "Both speakers are seeing the same local time.",
+            "The places have different local times."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "It’s evening here in China."
+            ],
+            [
+              "m",
+              "It’s still morning here in the UK."
+            ],
+            [
+              "n",
+              "Question: What explains the different greetings?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D52/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p74·短文取证",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "statement": "Shenshen is in the UK.",
+          "answer": "false",
+          "id": 17
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p74·短文取证",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "statement": "Lily is waiting for a party.",
+          "answer": "true",
+          "id": 18
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p74·短文取证",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "statement": "The time in Shanghai is seven in the evening.",
+          "answer": "true",
+          "id": 19
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p74·短文取证",
+          "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组",
+          "statement": "Both speakers say it is morning where they are.",
+          "answer": "false",
+          "id": 20
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D52/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "Shenshen and Lily are on the phone. It’s seven in the evening in Shanghai. Shenshen is having a family dinner. In the UK, it’s eleven in the morning. Lily is waiting for a New Year’s party. They wish each other a happy New Year."
+        ]
+      ]
+    }
+  ]
+}

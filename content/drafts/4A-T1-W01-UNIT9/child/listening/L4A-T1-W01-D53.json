@@ -1,0 +1,224 @@
+{
+  "course_id": "L4A-T1-W01-D53",
+  "pair_id": "4A-T1-W01-D53",
+  "study_pack": "4A-T1-W01-D53",
+  "course_version": "62158674b089d1d8",
+  "title": "四上·第53课｜Unit 9 换一种方式报时（听力）",
+  "week": 11,
+  "day": 3,
+  "course_type": "training",
+  "est_minutes": 17,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D53/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "twelve midnight",
+            "eleven o’clock",
+            "twelve noon"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "twelve noon",
+            "twelve midnight",
+            "half past one"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "five to eight",
+            "one o’clock",
+            "half past one"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "five to eight",
+            "five past eight",
+            "eight o’clock"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 5,
+          "type": "sentence_judge",
+          "display": "It’s half past one.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q05.mp3"
+        },
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "It’s five past eight.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "It’s twelve midnight in Shanghai.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "Shenshen is having lunch at midnight.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 9,
+          "type": "question_response",
+          "options": [
+            "1:00",
+            "12:30",
+            "1:30"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "question_response",
+          "options": [
+            "7:55",
+            "8:05",
+            "8:00"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q10.mp3"
+        },
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "Twelve midnight.",
+            "Eleven o’clock.",
+            "Twelve noon."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "Eating lunch.",
+            "Making a phone call.",
+            "Starting school."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 13,
+          "type": "dialogue_choice",
+          "options": [
+            "The middle of the day.",
+            "Midnight.",
+            "Early morning."
+          ],
+          "question_text": "What part of the day is it?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "dialogue_choice",
+          "options": [
+            "Three.",
+            "Five.",
+            "Ten."
+          ],
+          "question_text": "How many minutes until eight?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "dialogue_choice",
+          "options": [
+            "1:00",
+            "12:30",
+            "1:30"
+          ],
+          "question_text": "What time does the digital clock show?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q15.mp3"
+        },
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "Twelve noon.",
+            "Seven in the evening.",
+            "Twelve midnight."
+          ],
+          "question_text": "What time is it in the example?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D53/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D53/p01.mp3",
+      "questions": [
+        {
+          "id": 17,
+          "type": "passage_judge",
+          "statement": "The first card shows one thirty."
+        },
+        {
+          "id": 18,
+          "type": "passage_judge",
+          "statement": "The second card shows eight oh five."
+        },
+        {
+          "id": 19,
+          "type": "passage_judge",
+          "statement": "The last card shows twelve noon."
+        },
+        {
+          "id": 20,
+          "type": "passage_judge",
+          "statement": "The last card is about a phone call in Shanghai."
+        }
+      ]
+    }
+  ]
+}

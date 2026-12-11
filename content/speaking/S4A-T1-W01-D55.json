@@ -1,0 +1,125 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D55",
+  "pair_id": "4A-T1-W01-D55",
+  "publication_status": "formal",
+  "week": 11,
+  "day": 5,
+  "scope": "4A Unit 9 p71-p78",
+  "difficulty": "L3",
+  "course_id": "S4A-T1-W01-D55",
+  "title": "四上·第55课｜Unit 9 时间棋盘综合（口语）",
+  "course_type": "weekly_review",
+  "est_minutes": 12,
+  "preview_first_demo": true,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "I can play a board game about time.",
+      "tag": "A主线·p71-p78·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D55/q01.mp3",
+      "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "The hour hand points to four.",
+      "tag": "A主线·p71-p78·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D55/q02.mp3",
+      "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "The minute hand points to twelve.",
+      "tag": "A主线·p71-p78·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D55/q03.mp3",
+      "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s four o’clock.",
+      "tag": "A主线·p71-p78·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D55/q04.mp3",
+      "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s seven twenty.",
+      "tag": "A主线·p71-p78·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D55/q05.mp3",
+      "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Go back to nine.",
+      "tag": "A主线·p71-p78·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D55/q06.mp3",
+      "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "The digital clock says seven twenty. What time is it?",
+      "expected": "It’s seven twenty.",
+      "hint": "用完整句回答：现在是七点二十分。",
+      "tag": "A主线·p71-p78·基础复练：引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D55/q07.mp3",
+      "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "The hour hand is at four. The minute hand is at twelve. What time is it?",
+      "expected": "It’s four o’clock.",
+      "hint": "用完整句回答：现在是四点整。",
+      "tag": "A主线·p71-p78·基础复练：引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D55/q08.mp3",
+      "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "When the clock shows four o’clock, which hand points to twelve?",
+      "expected": "The minute hand points to twelve.",
+      "hint": "用完整句回答：分针指向十二。",
+      "tag": "A主线·p71-p78·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D55/q09.mp3",
+      "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Your square says go back to nine. Where do you go?",
+      "expected": "I go back to square nine.",
+      "hint": "用完整句回答：我退回第九格。",
+      "tag": "A主线·p71-p78·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D55/q10.mp3",
+      "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Where can you see what time it is? Think of a clock.",
+      "expected": "I can see it on a clock.",
+      "hint": "用完整句回答：我可以在钟上看到时间。",
+      "tag": "A主线·p71-p78·引导问答与信息对应",
+      "id": 11,
+      "audio": "static/audio/speaking/S4A-T1-W01-D55/q11.mp3",
+      "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What kind of game can you play with friends in this project?",
+      "expected": "I can play a board game about time.",
+      "hint": "用完整句回答：我可以玩一个关于时间的棋盘游戏。",
+      "tag": "A主线·p71-p78·引导问答与信息对应",
+      "id": 12,
+      "audio": "static/audio/speaking/S4A-T1-W01-D55/q12.mp3",
+      "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

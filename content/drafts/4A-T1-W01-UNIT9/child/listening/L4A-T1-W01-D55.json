@@ -1,0 +1,266 @@
+{
+  "course_id": "L4A-T1-W01-D55",
+  "pair_id": "4A-T1-W01-D55",
+  "study_pack": "4A-T1-W01-D55",
+  "course_version": "52d0bc8d11805241",
+  "title": "四上·第55课｜Unit 9 时间棋盘综合（听力）",
+  "week": 11,
+  "day": 5,
+  "course_type": "weekly_test",
+  "est_minutes": 25,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D55/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "a board game",
+            "a phone call",
+            "a family dinner"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "go to six",
+            "go back to nine",
+            "go to eighteen"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "seven twelve",
+            "seven thirty",
+            "seven twenty"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "the minute hand points to four",
+            "the hour hand points to twelve",
+            "the hour hand points to four"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q04.mp3"
+        },
+        {
+          "id": 5,
+          "type": "word_choice",
+          "options": [
+            "start",
+            "finish",
+            "go back"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 1,
+      "questions": [
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "Go to six.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "Go back to six.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "It’s seven twenty.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q08.mp3"
+        },
+        {
+          "id": 9,
+          "type": "sentence_judge",
+          "display": "The minute hand points to four.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "sentence_judge",
+          "display": "I can play the game with my friends.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "7:20",
+            "7:02",
+            "7:12"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "Twelve twenty.",
+            "Twelve o’clock.",
+            "Four o’clock."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q12.mp3"
+        },
+        {
+          "id": 13,
+          "type": "question_response",
+          "options": [
+            "Square six.",
+            "Square nine.",
+            "Square eighteen."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "question_response",
+          "options": [
+            "Start.",
+            "Go back.",
+            "Finish."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "question_response",
+          "options": [
+            "11:00",
+            "11:30",
+            "11:05"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "7:02",
+            "7:20",
+            "7:12"
+          ],
+          "question_text": "Which digital time did you hear?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q16.mp3"
+        },
+        {
+          "id": 17,
+          "type": "dialogue_choice",
+          "options": [
+            "Twelve twenty.",
+            "Twelve o’clock.",
+            "Four o’clock."
+          ],
+          "question_text": "What time do both hands show?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q17.mp3"
+        },
+        {
+          "id": 18,
+          "type": "dialogue_choice",
+          "options": [
+            "To square fifteen.",
+            "To square six.",
+            "To square nine."
+          ],
+          "question_text": "Where should the player move?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q18.mp3"
+        },
+        {
+          "id": 19,
+          "type": "dialogue_choice",
+          "options": [
+            "To six.",
+            "To eighteen.",
+            "To nine."
+          ],
+          "question_text": "Where does the first player go?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q19.mp3"
+        },
+        {
+          "id": 20,
+          "type": "dialogue_choice",
+          "options": [
+            "At the classroom clock.",
+            "At the family dinner.",
+            "At the party."
+          ],
+          "question_text": "Where does the second speaker look?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D55/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D55/p01.mp3",
+      "questions": [
+        {
+          "id": 21,
+          "type": "passage_judge",
+          "statement": "The game is about time."
+        },
+        {
+          "id": 22,
+          "type": "passage_judge",
+          "statement": "The digital clock shows seven twelve."
+        },
+        {
+          "id": 23,
+          "type": "passage_judge",
+          "statement": "On the clock with hands, the minute hand is at twelve."
+        },
+        {
+          "id": 24,
+          "type": "passage_judge",
+          "statement": "One square says to go back to nine."
+        },
+        {
+          "id": 25,
+          "type": "passage_judge",
+          "statement": "Square eighteen is the finish."
+        }
+      ]
+    }
+  ]
+}

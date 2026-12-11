@@ -1,0 +1,105 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D52",
+  "pair_id": "4A-T1-W01-D52",
+  "publication_status": "formal",
+  "week": 11,
+  "day": 2,
+  "scope": "4A Unit 9 p71-p74",
+  "difficulty": "L1",
+  "course_id": "S4A-T1-W01-D52",
+  "title": "四上·第52课｜Unit 9 新年通话（口语）",
+  "course_type": "training",
+  "est_minutes": 10,
+  "preview_first_demo": true,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "Good evening, Lily.",
+      "tag": "A主线·p71-p74·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D52/q01.mp3",
+      "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Good morning, Shenshen.",
+      "tag": "A主线·p71-p74·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D52/q02.mp3",
+      "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "We are having a family dinner.",
+      "tag": "A主线·p71-p74·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D52/q03.mp3",
+      "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "What time is it in the UK?",
+      "tag": "A主线·p71-p74·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D52/q04.mp3",
+      "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "I’m waiting for the New Year’s party.",
+      "tag": "A主线·p71-p74·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D52/q05.mp3",
+      "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Happy New Year, Shenshen!",
+      "tag": "A主线·p71-p74·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D52/q06.mp3",
+      "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Where is Shenshen during the call?",
+      "expected": "Shenshen is in Shanghai.",
+      "hint": "用完整句回答：Shenshen 在上海。",
+      "tag": "A主线·p71-p74·基础复练：引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D52/q07.mp3",
+      "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What is Shenshen’s family doing?",
+      "expected": "They are having dinner.",
+      "hint": "用完整句回答：他们正在吃晚饭。",
+      "tag": "A主线·p71-p74·基础复练：引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D52/q08.mp3",
+      "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What time is it in the UK in the dialogue?",
+      "expected": "It’s eleven o’clock in the morning.",
+      "hint": "用完整句回答：现在是上午十一点整。",
+      "tag": "A主线·p71-p74·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D52/q09.mp3",
+      "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Act as Lily. What are you waiting for?",
+      "expected": "I’m waiting for the New Year’s party.",
+      "hint": "用完整句回答：我正在等新年派对。",
+      "tag": "A主线·p71-p74·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D52/q10.mp3",
+      "parent_note": "确认版教材p71-p74主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

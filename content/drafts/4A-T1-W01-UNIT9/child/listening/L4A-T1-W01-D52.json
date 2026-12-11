@@ -1,0 +1,224 @@
+{
+  "course_id": "L4A-T1-W01-D52",
+  "pair_id": "4A-T1-W01-D52",
+  "study_pack": "4A-T1-W01-D52",
+  "course_version": "543a3854469ca72d",
+  "title": "四上·第52课｜Unit 9 新年通话（听力）",
+  "week": 11,
+  "day": 2,
+  "course_type": "training",
+  "est_minutes": 14,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D52/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "in the evening",
+            "in the morning",
+            "at night"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "family lunch",
+            "New Year’s party",
+            "family dinner"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "family dinner",
+            "New Year’s party",
+            "New Year’s Day"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "time difference",
+            "minute hand",
+            "family dinner"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 5,
+          "type": "sentence_judge",
+          "display": "Shenshen is talking with Lily.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q05.mp3"
+        },
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "It’s seven o’clock in the morning in Shanghai.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "I’m waiting for the New Year’s party.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "New Year’s Day comes earlier in the UK.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 9,
+          "type": "question_response",
+          "options": [
+            "In the UK.",
+            "In Shanghai.",
+            "On the moon."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "question_response",
+          "options": [
+            "Breakfast.",
+            "Dinner.",
+            "Lunch."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q10.mp3"
+        },
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "Good night!",
+            "Good evening!",
+            "Good morning!"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "Eleven in the morning.",
+            "Seven in the evening.",
+            "Eleven in the evening."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 13,
+          "type": "dialogue_choice",
+          "options": [
+            "Lily.",
+            "Shenshen.",
+            "Both speakers."
+          ],
+          "question_text": "Who says good morning?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "dialogue_choice",
+          "options": [
+            "Having breakfast.",
+            "Having dinner.",
+            "Going home."
+          ],
+          "question_text": "What is the family doing?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "dialogue_choice",
+          "options": [
+            "7 p.m.",
+            "11 a.m.",
+            "11 p.m."
+          ],
+          "question_text": "Which time does the answer give?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q15.mp3"
+        },
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "Both speakers are in Shanghai.",
+            "Both speakers are seeing the same local time.",
+            "The places have different local times."
+          ],
+          "question_text": "What explains the different greetings?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D52/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D52/p01.mp3",
+      "questions": [
+        {
+          "id": 17,
+          "type": "passage_judge",
+          "statement": "Shenshen is in the UK."
+        },
+        {
+          "id": 18,
+          "type": "passage_judge",
+          "statement": "Lily is waiting for a party."
+        },
+        {
+          "id": 19,
+          "type": "passage_judge",
+          "statement": "The time in Shanghai is seven in the evening."
+        },
+        {
+          "id": 20,
+          "type": "passage_judge",
+          "statement": "Both speakers say it is morning where they are."
+        }
+      ]
+    }
+  ]
+}

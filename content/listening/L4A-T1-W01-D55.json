@@ -1,0 +1,520 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D55",
+  "pair_id": "4A-T1-W01-D55",
+  "publication_status": "formal",
+  "week": 11,
+  "day": 5,
+  "scope": "4A Unit 9 p71-p78",
+  "difficulty": "L3",
+  "course_id": "L4A-T1-W01-D55",
+  "title": "四上·第55课｜Unit 9 时间棋盘综合（听力）",
+  "course_type": "weekly_test",
+  "est_minutes": 25,
+  "scoring": {
+    "per_question": 4,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D55/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p78·基础复练：时间词汇辨别",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "options": [
+            "a board game",
+            "a phone call",
+            "a family dinner"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "a board game"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p78·时间词汇辨别",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "options": [
+            "go to six",
+            "go back to nine",
+            "go to eighteen"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "go back to nine"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p78·时间词汇辨别",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "options": [
+            "seven twelve",
+            "seven thirty",
+            "seven twenty"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "seven twenty"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p78·时间词汇辨别",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "options": [
+            "the minute hand points to four",
+            "the hour hand points to twelve",
+            "the hour hand points to four"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "the hour hand points to four"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q04.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p71-p78·时间词汇辨别",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "options": [
+            "start",
+            "finish",
+            "go back"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "finish"
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 1,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p78·基础复练：信息对应",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "display": "Go to six.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Go to six."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p78·信息对应",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "display": "Go back to six.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "Go back to nine."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p78·信息对应",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "display": "It’s seven twenty.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "It’s seven twenty."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q08.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p78·信息对应",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "display": "The minute hand points to four.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "The minute hand points to twelve."
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q09.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p71-p78·信息对应",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "display": "I can play the game with my friends.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "I can play the game with my friends."
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p78·基础复练：句型与问答对应",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "options": [
+            "7:20",
+            "7:02",
+            "7:12"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "What time does seven twenty mean?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p78·句型与问答对应",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Twelve twenty.",
+            "Twelve o’clock.",
+            "Four o’clock."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "The hour hand points to four. The minute hand points to twelve. What time is it?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q12.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p78·句型与问答对应",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Square six.",
+            "Square nine.",
+            "Square eighteen."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "The board says go back to nine. Where do you move?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q13.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p78·句型与问答对应",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Start.",
+            "Go back.",
+            "Finish."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "What is the last square called?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q14.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p71-p78·句型与问答对应",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "options": [
+            "11:00",
+            "11:30",
+            "11:05"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "Which clock can show half past eleven?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p78·基础复练：时间情境与细节",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "question_text": "Which digital time did you hear?",
+          "options": [
+            "7:02",
+            "7:20",
+            "7:12"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "The digital clock on this square says seven twenty."
+            ],
+            [
+              "m",
+              "I’ll say the time."
+            ],
+            [
+              "n",
+              "Question: Which digital time did you hear?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q16.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p78·时间情境与细节",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "question_text": "What time do both hands show?",
+          "options": [
+            "Twelve twenty.",
+            "Twelve o’clock.",
+            "Four o’clock."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "The hour hand is at four."
+            ],
+            [
+              "m",
+              "The minute hand is at twelve."
+            ],
+            [
+              "n",
+              "Question: What time do both hands show?"
+            ]
+          ],
+          "id": 17,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q17.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p78·时间情境与细节",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "question_text": "Where should the player move?",
+          "options": [
+            "To square fifteen.",
+            "To square six.",
+            "To square nine."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "I’m on square fifteen."
+            ],
+            [
+              "m",
+              "It says go back to nine."
+            ],
+            [
+              "n",
+              "Question: Where should the player move?"
+            ]
+          ],
+          "id": 18,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q18.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p78·时间情境与细节",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "question_text": "Where does the first player go?",
+          "options": [
+            "To six.",
+            "To eighteen.",
+            "To nine."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "My square says go to eighteen."
+            ],
+            [
+              "m",
+              "Mine says go to six."
+            ],
+            [
+              "n",
+              "Question: Where does the first player go?"
+            ]
+          ],
+          "id": 19,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q19.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p71-p78·时间情境与细节",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "question_text": "Where does the second speaker look?",
+          "options": [
+            "At the classroom clock.",
+            "At the family dinner.",
+            "At the party."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "Where can you see what time it is?"
+            ],
+            [
+              "m",
+              "On the clock in our classroom."
+            ],
+            [
+              "n",
+              "Question: Where does the second speaker look?"
+            ]
+          ],
+          "id": 20,
+          "audio": "static/audio/listening/L4A-T1-W01-D55/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p78·短文取证",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "statement": "The game is about time.",
+          "answer": "true",
+          "id": 21
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p78·短文取证",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "statement": "The digital clock shows seven twelve.",
+          "answer": "false",
+          "id": 22
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p78·短文取证",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "statement": "On the clock with hands, the minute hand is at twelve.",
+          "answer": "true",
+          "id": 23
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p78·短文取证",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "statement": "One square says to go back to nine.",
+          "answer": "true",
+          "id": 24
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p71-p78·短文取证",
+          "parent_note": "确认版教材p71-p78主线或不增加新知识的同语境受控重组",
+          "statement": "Square eighteen is the finish.",
+          "answer": "false",
+          "id": 25
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D55/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "We play a board game about time. On one square, a digital clock shows seven twenty. On the next square, the hour hand is at four and the minute hand is at twelve. We say four o’clock. One square tells us to go back to nine. We finish at square twenty."
+        ]
+      ]
+    }
+  ]
+}
