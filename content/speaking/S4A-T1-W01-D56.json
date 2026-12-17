@@ -1,0 +1,105 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D56",
+  "pair_id": "4A-T1-W01-D56",
+  "publication_status": "formal",
+  "week": 12,
+  "day": 1,
+  "scope": "4A Unit 10 p79-p81",
+  "difficulty": "L1",
+  "course_id": "S4A-T1-W01-D56",
+  "title": "四上·第56课｜Unit 10 天气词和喜欢的日子（口语）",
+  "course_type": "training",
+  "est_minutes": 10,
+  "preview_first_demo": true,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "Father likes sunny days.",
+      "tag": "A主线·p79-p81·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D56/q01.mp3",
+      "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Mother likes rainy days.",
+      "tag": "A主线·p79-p81·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D56/q02.mp3",
+      "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Sister paints beautiful clouds.",
+      "tag": "A主线·p79-p81·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D56/q03.mp3",
+      "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Brother flies kites in the wind.",
+      "tag": "A主线·p79-p81·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D56/q04.mp3",
+      "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "I play in the snow.",
+      "tag": "A主线·p79-p81·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D56/q05.mp3",
+      "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "We enjoy different weather.",
+      "tag": "A主线·p79-p81·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D56/q06.mp3",
+      "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "In the song, what days does Father like?",
+      "expected": "Father likes sunny days.",
+      "hint": "用完整句回答：爸爸喜欢晴天。",
+      "tag": "A主线·p79-p81·基础复练：引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D56/q07.mp3",
+      "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "In the song, what does Mother do on rainy days?",
+      "expected": "She listens to the rain.",
+      "hint": "用完整句回答：她听雨声。",
+      "tag": "A主线·p79-p81·基础复练：引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D56/q08.mp3",
+      "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "In the song, what does Brother do in the wind?",
+      "expected": "He flies kites in the wind.",
+      "hint": "用完整句回答：他在风中放风筝。",
+      "tag": "A主线·p79-p81·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D56/q09.mp3",
+      "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "In the song, what do you do on snowy days?",
+      "expected": "I play in the snow.",
+      "hint": "用完整句回答：我在雪里玩。",
+      "tag": "A主线·p79-p81·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D56/q10.mp3",
+      "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

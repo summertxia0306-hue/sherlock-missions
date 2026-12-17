@@ -1,0 +1,85 @@
+{
+  "course_id": "S4A-T1-W01-D60",
+  "pair_id": "4A-T1-W01-D60",
+  "study_pack": "4A-T1-W01-D60",
+  "course_version": "18fb19a9cd4263e1",
+  "title": "四上·第60课｜Unit 10 双城天气预报综合（口语）",
+  "week": 12,
+  "day": 5,
+  "course_type": "weekly_review",
+  "est_minutes": 12,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "This is the weather report for Shanghai today.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D60/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "It’s Thursday.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D60/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "It’s cold and sunny.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D60/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "It’s only four degrees.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D60/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "How’s the weather in London, Lily?",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D60/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "Thanks for listening!",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D60/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：今天是星期四。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D60/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：天气又冷又晴朗。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D60/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：气温只有四度。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D60/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：Lily，伦敦天气怎么样？",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D60/q10.mp3"
+    },
+    {
+      "id": 11,
+      "type": "qa",
+      "hint": "用完整句回答：谢谢收听！",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D60/q11.mp3"
+    },
+    {
+      "id": 12,
+      "type": "qa",
+      "hint": "用完整句回答：我会做一份天气预报。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D60/q12.mp3"
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D58",
+  "pair_id": "4A-T1-W01-D58",
+  "publication_status": "formal",
+  "week": 12,
+  "day": 3,
+  "scope": "4A Unit 10 p79-p83",
+  "difficulty": "L2",
+  "course_id": "L4A-T1-W01-D58",
+  "title": "四上·第58课｜Unit 10 询问各地天气（听力）",
+  "course_type": "training",
+  "est_minutes": 17,
+  "scoring": {
+    "per_question": 5,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D58/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p83·基础复练：天气词汇辨别",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "options": [
+            "cold and rainy",
+            "warm and sunny",
+            "cold and windy"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "warm and sunny"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p83·天气词汇辨别",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "options": [
+            "cold and rainy",
+            "warm and sunny",
+            "cold and snowy"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "cold and rainy"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p83·天气词汇辨别",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "options": [
+            "warm and sunny",
+            "cold and windy",
+            "cold and rainy"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "cold and windy"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p83·天气词汇辨别",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "options": [
+            "five degrees",
+            "twenty-three degrees",
+            "nine degrees"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "nine degrees"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p83·基础复练：信息对应",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "display": "Today is Monday. It’s cold and windy in Shanghai.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Today is Monday. It’s cold and windy in Shanghai."
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q05.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p83·信息对应",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "display": "It’s nine degrees in Auckland.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "It’s nine degrees in Shanghai."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p83·信息对应",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "display": "How’s the weather in Shanghai today? It’s cold and rainy.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "How’s the weather in Shanghai today? It’s cold and rainy."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p83·信息对应",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "display": "How’s the weather in Auckland today? It’s cold and windy.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "How’s the weather in Auckland today? It’s warm and sunny."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p83·基础复练：句型与问答对应",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "options": [
+            "How’s the weather in Shanghai today?",
+            "What time is it in Shanghai?",
+            "Where is Shanghai?"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "Which question asks about the weather in Shanghai?"
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q09.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p83·句型与问答对应",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Warm and sunny.",
+            "Cold and snowy.",
+            "Cold and windy."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "In the card on page eighty-three, how is the weather in Shanghai on Monday?"
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q10.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p83·句型与问答对应",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "options": [
+            "5°C",
+            "9°C",
+            "23°C"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "In the card on page eighty-three, what is the temperature in Shanghai?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p83·句型与问答对应",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Shanghai.",
+            "Auckland.",
+            "London."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "Which city is twenty-three degrees and warm and sunny?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p83·基础复练：天气情境与细节",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "question_text": "What is the weather in Auckland?",
+          "options": [
+            "Cold and windy.",
+            "Warm and sunny.",
+            "Cold and rainy."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "How’s the weather in Auckland today?"
+            ],
+            [
+              "m",
+              "It’s warm and sunny. It’s twenty-three degrees."
+            ],
+            [
+              "n",
+              "Question: What is the weather in Auckland?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q13.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p83·天气情境与细节",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "question_text": "What temperature does the speaker say?",
+          "options": [
+            "5°C",
+            "9°C",
+            "23°C"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "How’s the weather in Shanghai today?"
+            ],
+            [
+              "m",
+              "It’s cold and rainy. It’s five degrees."
+            ],
+            [
+              "n",
+              "Question: What temperature does the speaker say?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q14.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p83·天气情境与细节",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "question_text": "Which weather is on the card?",
+          "options": [
+            "Warm and sunny.",
+            "Cold and rainy.",
+            "Cold and windy."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "Read the weather card for Shanghai."
+            ],
+            [
+              "m",
+              "Today is Monday. It’s cold and windy in Shanghai. It’s nine degrees."
+            ],
+            [
+              "n",
+              "Question: Which weather is on the card?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q15.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p83·天气情境与细节",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "question_text": "What can we learn from the two cities?",
+          "options": [
+            "Both cities are always warm.",
+            "Weather can be different in different places.",
+            "Both cities have the same temperature."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "Is the weather the same in Shanghai and Auckland?"
+            ],
+            [
+              "m",
+              "No, it is cold in Shanghai and warm in Auckland."
+            ],
+            [
+              "n",
+              "Question: What can we learn from the two cities?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D58/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p83·短文取证",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "statement": "In the chart, Shanghai is five degrees.",
+          "answer": "true",
+          "id": 17
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p83·短文取证",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "statement": "In the chart, Auckland is cold and rainy.",
+          "answer": "false",
+          "id": 18
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p83·短文取证",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "statement": "On the example card, Shanghai is cold and windy.",
+          "answer": "true",
+          "id": 19
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p83·短文取证",
+          "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组",
+          "statement": "On the example card, Shanghai is twenty-three degrees.",
+          "answer": "false",
+          "id": 20
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D58/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "We can talk about the weather in different places. In the chart, Shanghai is cold and rainy, and the temperature is five degrees. Auckland is warm and sunny, and it is twenty-three degrees in summer. On the example card for Shanghai, today is Monday. It is cold and windy, and it is nine degrees."
+        ]
+      ]
+    }
+  ]
+}

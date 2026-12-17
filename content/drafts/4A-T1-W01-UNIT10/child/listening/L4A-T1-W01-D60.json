@@ -1,0 +1,266 @@
+{
+  "course_id": "L4A-T1-W01-D60",
+  "pair_id": "4A-T1-W01-D60",
+  "study_pack": "4A-T1-W01-D60",
+  "course_version": "67e067c89bee53ca",
+  "title": "四上·第60课｜Unit 10 双城天气预报综合（听力）",
+  "week": 12,
+  "day": 5,
+  "course_type": "weekly_test",
+  "est_minutes": 25,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D60/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "Monday",
+            "Thursday",
+            "Sunday"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "four degrees",
+            "five degrees",
+            "nine degrees"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "cold and sunny",
+            "warm and sunny",
+            "cold and rainy"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "Auckland",
+            "London",
+            "Shanghai"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q04.mp3"
+        },
+        {
+          "id": 5,
+          "type": "word_choice",
+          "options": [
+            "Let me see",
+            "I see",
+            "Thanks for listening"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 1,
+      "questions": [
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "This is the weather report for Shanghai today.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "It’s Monday. It’s cold and sunny in Shanghai.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "It’s only four degrees.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q08.mp3"
+        },
+        {
+          "id": 9,
+          "type": "sentence_judge",
+          "display": "Shenshen asks James about the weather in London.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "sentence_judge",
+          "display": "I can make a weather report.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "Thursday.",
+            "Monday.",
+            "Friday."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "Cold and rainy.",
+            "Cold and sunny.",
+            "Warm and sunny."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q12.mp3"
+        },
+        {
+          "id": 13,
+          "type": "question_response",
+          "options": [
+            "4°C",
+            "5°C",
+            "9°C"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "question_response",
+          "options": [
+            "Auckland.",
+            "London.",
+            "Shanghai."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "question_response",
+          "options": [
+            "Let me see.",
+            "There is no sign of rain.",
+            "Thanks for listening!"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "Cold and rainy.",
+            "Cold and sunny.",
+            "Warm and sunny."
+          ],
+          "question_text": "What is the weather in Shanghai in Shenshen’s project report?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q16.mp3"
+        },
+        {
+          "id": 17,
+          "type": "dialogue_choice",
+          "options": [
+            "James.",
+            "Lily.",
+            "Shenshen."
+          ],
+          "question_text": "Who gives the weather report for London?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q17.mp3"
+        },
+        {
+          "id": 18,
+          "type": "dialogue_choice",
+          "options": [
+            "Wind and windy.",
+            "Cloud and clouds.",
+            "Rain and wind."
+          ],
+          "question_text": "Which pair follows the Quick tip?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q18.mp3"
+        },
+        {
+          "id": 19,
+          "type": "dialogue_choice",
+          "options": [
+            "Auckland.",
+            "Shanghai.",
+            "London."
+          ],
+          "question_text": "Which city is warm and sunny at twenty-three degrees?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q19.mp3"
+        },
+        {
+          "id": 20,
+          "type": "dialogue_choice",
+          "options": [
+            "It is winter.",
+            "It is sunny all day.",
+            "The rain is coming soon."
+          ],
+          "question_text": "What do these animal signs tell us?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D60/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D60/p01.mp3",
+      "questions": [
+        {
+          "id": 21,
+          "type": "passage_judge",
+          "statement": "Shenshen and Lily make weather reports for two cities."
+        },
+        {
+          "id": 22,
+          "type": "passage_judge",
+          "statement": "In Shenshen’s project report, it is Monday."
+        },
+        {
+          "id": 23,
+          "type": "passage_judge",
+          "statement": "In Shenshen’s project report, Shanghai is cold and sunny."
+        },
+        {
+          "id": 24,
+          "type": "passage_judge",
+          "statement": "Shenshen asks Lily about the weather in Auckland."
+        },
+        {
+          "id": 25,
+          "type": "passage_judge",
+          "statement": "Lily ends her weather report with Thanks for listening."
+        }
+      ]
+    }
+  ]
+}

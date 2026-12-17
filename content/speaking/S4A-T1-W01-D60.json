@@ -1,0 +1,125 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D60",
+  "pair_id": "4A-T1-W01-D60",
+  "publication_status": "formal",
+  "week": 12,
+  "day": 5,
+  "scope": "4A Unit 10 p79-p86",
+  "difficulty": "L3",
+  "course_id": "S4A-T1-W01-D60",
+  "title": "四上·第60课｜Unit 10 双城天气预报综合（口语）",
+  "course_type": "weekly_review",
+  "est_minutes": 12,
+  "preview_first_demo": true,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "This is the weather report for Shanghai today.",
+      "tag": "A主线·p79-p86·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D60/q01.mp3",
+      "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s Thursday.",
+      "tag": "A主线·p79-p86·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D60/q02.mp3",
+      "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s cold and sunny.",
+      "tag": "A主线·p79-p86·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D60/q03.mp3",
+      "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s only four degrees.",
+      "tag": "A主线·p79-p86·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D60/q04.mp3",
+      "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "How’s the weather in London, Lily?",
+      "tag": "A主线·p79-p86·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D60/q05.mp3",
+      "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Thanks for listening!",
+      "tag": "A主线·p79-p86·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D60/q06.mp3",
+      "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "In the project, what day is it in Shenshen’s report?",
+      "expected": "It’s Thursday.",
+      "hint": "用完整句回答：今天是星期四。",
+      "tag": "A主线·p79-p86·基础复练：引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D60/q07.mp3",
+      "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "In the project, how’s the weather in Shanghai?",
+      "expected": "It’s cold and sunny.",
+      "hint": "用完整句回答：天气又冷又晴朗。",
+      "tag": "A主线·p79-p86·基础复练：引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D60/q08.mp3",
+      "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "In the project, what is the temperature in Shanghai?",
+      "expected": "It’s only four degrees.",
+      "hint": "用完整句回答：气温只有四度。",
+      "tag": "A主线·p79-p86·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D60/q09.mp3",
+      "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Ask Lily about the weather in London.",
+      "expected": "How’s the weather in London, Lily?",
+      "hint": "用完整句回答：Lily，伦敦天气怎么样？",
+      "tag": "A主线·p79-p86·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D60/q10.mp3",
+      "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "How do you end a weather report?",
+      "expected": "Thanks for listening!",
+      "hint": "用完整句回答：谢谢收听！",
+      "tag": "A主线·p79-p86·引导问答与信息对应",
+      "id": 11,
+      "audio": "static/audio/speaking/S4A-T1-W01-D60/q11.mp3",
+      "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What can you make after Unit ten?",
+      "expected": "I can make a weather report.",
+      "hint": "用完整句回答：我会做一份天气预报。",
+      "tag": "A主线·p79-p86·引导问答与信息对应",
+      "id": 12,
+      "audio": "static/audio/speaking/S4A-T1-W01-D60/q12.mp3",
+      "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

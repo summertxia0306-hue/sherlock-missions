@@ -1,0 +1,73 @@
+{
+  "course_id": "S4A-T1-W01-D57",
+  "pair_id": "4A-T1-W01-D57",
+  "study_pack": "4A-T1-W01-D57",
+  "course_version": "d165838a04cf23ff",
+  "title": "四上·第57课｜Unit 10 教室里的天气预报（口语）",
+  "week": 12,
+  "day": 2,
+  "course_type": "training",
+  "est_minutes": 10,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "Here is my weather report.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D57/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "It’s only five degrees in Shanghai.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D57/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "It’s cold and rainy.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D57/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "Let me see.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D57/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "How’s the weather in Auckland today?",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D57/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "It’s warm and sunny.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D57/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：今天是星期一。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D57/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：天气又冷又多雨。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D57/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：天气又暖和又晴朗。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D57/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：是的，那里是夏天。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D57/q10.mp3"
+    }
+  ]
+}

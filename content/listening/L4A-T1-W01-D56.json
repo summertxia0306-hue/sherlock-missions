@@ -1,0 +1,431 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D56",
+  "pair_id": "4A-T1-W01-D56",
+  "publication_status": "formal",
+  "week": 12,
+  "day": 1,
+  "scope": "4A Unit 10 p79-p81",
+  "difficulty": "L1",
+  "course_id": "L4A-T1-W01-D56",
+  "title": "四上·第56课｜Unit 10 天气词和喜欢的日子（听力）",
+  "course_type": "training",
+  "est_minutes": 12,
+  "scoring": {
+    "per_question": 5,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D56/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p81·基础复练：天气词汇辨别",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "options": [
+            "rainy",
+            "snowy",
+            "sunny"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "sunny"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p81·天气词汇辨别",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "options": [
+            "windy",
+            "cloudy",
+            "sunny"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "cloudy"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p81·天气词汇辨别",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "options": [
+            "windy",
+            "rainy",
+            "snowy"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "windy"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p81·天气词汇辨别",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "options": [
+            "weather",
+            "degree",
+            "weather report"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "weather report"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p81·基础复练：信息对应",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "display": "Father likes sunny days. He runs in the sun.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Father likes sunny days. He runs in the sun."
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q05.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p81·信息对应",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "display": "Mother likes cloudy days. She listens to the rain.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "Mother likes rainy days. She listens to the rain."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p81·信息对应",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "display": "Brother likes windy days. He flies kites in the wind.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Brother likes windy days. He flies kites in the wind."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p81·信息对应",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "display": "Sister likes snowy days. She paints beautiful clouds.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "Sister likes cloudy days. She paints beautiful clouds."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p81·基础复练：句型与问答对应",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Rainy.",
+            "Cloudy.",
+            "Windy."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "Which weather word comes from the word rain?"
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q09.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p81·句型与问答对应",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Mother.",
+            "Sister.",
+            "Father."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "In the song, who runs in the sun?"
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q10.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p81·句型与问答对应",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "options": [
+            "He listens to the rain.",
+            "He flies kites.",
+            "He plays in the snow."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "In the song, what does Brother do in the wind?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p81·句型与问答对应",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "options": [
+            "I paint beautiful clouds.",
+            "I run in the sun.",
+            "I play in the snow."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "In the song, what do I do on snowy days?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p81·基础复练：天气情境与细节",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "question_text": "What does Mother do on rainy days?",
+          "options": [
+            "She runs in the sun.",
+            "She listens to the rain.",
+            "She flies kites."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "What days does Mother like in the song?"
+            ],
+            [
+              "m",
+              "She likes rainy days. She listens to the rain."
+            ],
+            [
+              "n",
+              "Question: What does Mother do on rainy days?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q13.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p81·天气情境与细节",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "question_text": "Which weather does Sister like?",
+          "options": [
+            "Windy days.",
+            "Snowy days.",
+            "Cloudy days."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "What days does Sister like?"
+            ],
+            [
+              "m",
+              "She likes cloudy days. She paints beautiful clouds."
+            ],
+            [
+              "n",
+              "Question: Which weather does Sister like?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q14.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p81·天气情境与细节",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "question_text": "What does he do on the snow?",
+          "options": [
+            "He skis.",
+            "He runs.",
+            "He paints."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "What days does my father like in Think and speak?"
+            ],
+            [
+              "m",
+              "He likes snowy days. He skis on the snow."
+            ],
+            [
+              "n",
+              "Question: What does he do on the snow?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q15.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p81·天气情境与细节",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "question_text": "What does the family enjoy?",
+          "options": [
+            "Only rainy days.",
+            "Only cloudy days.",
+            "Different weather."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "Does the family like the same weather?"
+            ],
+            [
+              "m",
+              "No, my family like different days. We enjoy different weather."
+            ],
+            [
+              "n",
+              "Question: What does the family enjoy?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D56/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p81·短文取证",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "statement": "Father likes sunny days.",
+          "answer": "true",
+          "id": 17
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p81·短文取证",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "statement": "Mother paints beautiful clouds.",
+          "answer": "false",
+          "id": 18
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p81·短文取证",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "statement": "Brother flies kites in the wind.",
+          "answer": "true",
+          "id": 19
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p81·短文取证",
+          "parent_note": "确认版教材p79-p81主线或不增加新知识的同语境受控重组",
+          "statement": "The speaker likes rainy days best.",
+          "answer": "false",
+          "id": 20
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D56/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "My family like different days. Father likes sunny days and runs in the sun. Mother likes rainy days and listens to the rain. Sister likes cloudy days and paints beautiful clouds. Brother likes windy days and flies kites in the wind. I like snowy days and play in the snow. We enjoy different weather."
+        ]
+      ]
+    }
+  ]
+}

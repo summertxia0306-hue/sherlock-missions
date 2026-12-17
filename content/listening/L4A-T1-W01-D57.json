@@ -1,0 +1,435 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D57",
+  "pair_id": "4A-T1-W01-D57",
+  "publication_status": "formal",
+  "week": 12,
+  "day": 2,
+  "scope": "4A Unit 10 p79-p82",
+  "difficulty": "L1",
+  "course_id": "L4A-T1-W01-D57",
+  "title": "四上·第57课｜Unit 10 教室里的天气预报（听力）",
+  "course_type": "training",
+  "est_minutes": 14,
+  "scoring": {
+    "per_question": 5,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D57/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p82·基础复练：天气词汇辨别",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "options": [
+            "different",
+            "today",
+            "weather"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "weather"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p82·天气词汇辨别",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "options": [
+            "degree",
+            "weather",
+            "today"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "degree"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p82·天气词汇辨别",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "options": [
+            "degree",
+            "different",
+            "today"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "different"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p82·天气词汇辨别",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "options": [
+            "today",
+            "sunny",
+            "rainy"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "today"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p82·基础复练：信息对应",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "display": "Shenshen and James are writing weather reports in class.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Shenshen and James are writing weather reports in class."
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q05.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p82·信息对应",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "display": "It is only five degrees in Shanghai. It is warm and sunny.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "It is only five degrees in Shanghai. It is cold and rainy."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p82·信息对应",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "display": "Auckland is James’s hometown.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Auckland is James’s hometown."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p82·信息对应",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "display": "It is cold and rainy in Auckland today.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "It is warm and sunny in Auckland today."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p82·基础复练：句型与问答对应",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Weather reports.",
+            "Birthday letters.",
+            "Breakfast menus."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "What are Shenshen and James writing in class?"
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q09.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p82·句型与问答对应",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Monday.",
+            "Sunday.",
+            "Thursday."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "What day is it in Shenshen’s weather report?"
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q10.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p82·句型与问答对应",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "options": [
+            "23°C",
+            "9°C",
+            "5°C"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "What is the temperature in Shanghai in Shenshen’s report?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p82·句型与问答对应",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Autumn.",
+            "Summer.",
+            "Winter."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "What season is it in Auckland in James’s report?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p82·基础复练：天气情境与细节",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "question_text": "What does Shenshen show James?",
+          "options": [
+            "Her weather report.",
+            "Her song.",
+            "Her storybook."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "Here is my weather report. Would you like to see it, James?"
+            ],
+            [
+              "m",
+              "Sure."
+            ],
+            [
+              "n",
+              "Question: What does Shenshen show James?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q13.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p82·天气情境与细节",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "question_text": "What does James say about Shenshen’s report?",
+          "options": [
+            "He does not see it.",
+            "He changes it.",
+            "He likes it."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "Today is Monday. It’s only five degrees in Shanghai."
+            ],
+            [
+              "m",
+              "Well done! I like your weather report."
+            ],
+            [
+              "n",
+              "Question: What does James say about Shenshen’s report?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q14.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p82·天气情境与细节",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "question_text": "Which city is James’s hometown?",
+          "options": [
+            "Shanghai.",
+            "Auckland.",
+            "London."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "Look, it’s my weather report for my hometown, Auckland."
+            ],
+            [
+              "m",
+              "Let me see. How’s the weather in Auckland today?"
+            ],
+            [
+              "n",
+              "Question: Which city is James’s hometown?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q15.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p82·天气情境与细节",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "question_text": "What is the temperature in Auckland?",
+          "options": [
+            "23°C",
+            "5°C",
+            "4°C"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "It’s warm and sunny. It’s twenty-three degrees."
+            ],
+            [
+              "m",
+              "Wow. Is it summer there?"
+            ],
+            [
+              "f",
+              "Yes, it is."
+            ],
+            [
+              "n",
+              "Question: What is the temperature in Auckland?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D57/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p82·短文取证",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "statement": "Shenshen and James are in class.",
+          "answer": "true",
+          "id": 17
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p82·短文取证",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "statement": "It is warm and sunny in Shanghai.",
+          "answer": "false",
+          "id": 18
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p82·短文取证",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "statement": "Auckland is James’s hometown.",
+          "answer": "true",
+          "id": 19
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p82·短文取证",
+          "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组",
+          "statement": "It is five degrees in Auckland.",
+          "answer": "false",
+          "id": 20
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D57/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "Shenshen and James are writing weather reports in class. In Shenshen’s report, today is Monday. It is cold and rainy in Shanghai, and it is only five degrees. James writes a weather report for his hometown, Auckland. It is warm and sunny in Auckland. It is twenty-three degrees, and it is summer there."
+        ]
+      ]
+    }
+  ]
+}

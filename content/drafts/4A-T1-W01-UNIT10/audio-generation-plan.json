@@ -1,0 +1,2042 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "generation_status": "READY_TO_GENERATE",
+  "publication_status": "formal",
+  "expected_listening_outputs": 98,
+  "expected_speaking_outputs": 56,
+  "expected_total_outputs": 154,
+  "items": [
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D56/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "sunny"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "cloudy"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "windy"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "weather report"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "Father likes sunny days. He runs in the sun."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "Mother likes rainy days. She listens to the rain."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "Brother likes windy days. He flies kites in the wind."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "Sister likes cloudy days. She paints beautiful clouds."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "Which weather word comes from the word rain?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "In the song, who runs in the sun?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "In the song, what does Brother do in the wind?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "In the song, what do I do on snowy days?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q13.mp3",
+      "clips": [
+        [
+          "f",
+          "What days does Mother like in the song?"
+        ],
+        [
+          "m",
+          "She likes rainy days. She listens to the rain."
+        ],
+        [
+          "n",
+          "Question: What does Mother do on rainy days?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q14.mp3",
+      "clips": [
+        [
+          "f",
+          "What days does Sister like?"
+        ],
+        [
+          "m",
+          "She likes cloudy days. She paints beautiful clouds."
+        ],
+        [
+          "n",
+          "Question: Which weather does Sister like?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q15.mp3",
+      "clips": [
+        [
+          "f",
+          "What days does my father like in Think and speak?"
+        ],
+        [
+          "m",
+          "He likes snowy days. He skis on the snow."
+        ],
+        [
+          "n",
+          "Question: What does he do on the snow?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D56/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "Does the family like the same weather?"
+        ],
+        [
+          "m",
+          "No, my family like different days. We enjoy different weather."
+        ],
+        [
+          "n",
+          "Question: What does the family enjoy?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D56",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D56/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "My family like different days. Father likes sunny days and runs in the sun. Mother likes rainy days and listens to the rain. Sister likes cloudy days and paints beautiful clouds. Brother likes windy days and flies kites in the wind. I like snowy days and play in the snow. We enjoy different weather."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D57/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "weather"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "degree"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "different"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "today"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "Shenshen and James are writing weather reports in class."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "It is only five degrees in Shanghai. It is cold and rainy."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "Auckland is James’s hometown."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "It is warm and sunny in Auckland today."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "What are Shenshen and James writing in class?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "What day is it in Shenshen’s weather report?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "What is the temperature in Shanghai in Shenshen’s report?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "What season is it in Auckland in James’s report?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q13.mp3",
+      "clips": [
+        [
+          "f",
+          "Here is my weather report. Would you like to see it, James?"
+        ],
+        [
+          "m",
+          "Sure."
+        ],
+        [
+          "n",
+          "Question: What does Shenshen show James?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q14.mp3",
+      "clips": [
+        [
+          "f",
+          "Today is Monday. It’s only five degrees in Shanghai."
+        ],
+        [
+          "m",
+          "Well done! I like your weather report."
+        ],
+        [
+          "n",
+          "Question: What does James say about Shenshen’s report?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q15.mp3",
+      "clips": [
+        [
+          "f",
+          "Look, it’s my weather report for my hometown, Auckland."
+        ],
+        [
+          "m",
+          "Let me see. How’s the weather in Auckland today?"
+        ],
+        [
+          "n",
+          "Question: Which city is James’s hometown?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D57/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "It’s warm and sunny. It’s twenty-three degrees."
+        ],
+        [
+          "m",
+          "Wow. Is it summer there?"
+        ],
+        [
+          "f",
+          "Yes, it is."
+        ],
+        [
+          "n",
+          "Question: What is the temperature in Auckland?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D57",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D57/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "Shenshen and James are writing weather reports in class. In Shenshen’s report, today is Monday. It is cold and rainy in Shanghai, and it is only five degrees. James writes a weather report for his hometown, Auckland. It is warm and sunny in Auckland. It is twenty-three degrees, and it is summer there."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D58/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "warm and sunny"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "cold and rainy"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "cold and windy"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "nine degrees"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "Today is Monday. It’s cold and windy in Shanghai."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s nine degrees in Shanghai."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "How’s the weather in Shanghai today? It’s cold and rainy."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "How’s the weather in Auckland today? It’s warm and sunny."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "Which question asks about the weather in Shanghai?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "In the card on page eighty-three, how is the weather in Shanghai on Monday?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "In the card on page eighty-three, what is the temperature in Shanghai?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "Which city is twenty-three degrees and warm and sunny?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q13.mp3",
+      "clips": [
+        [
+          "f",
+          "How’s the weather in Auckland today?"
+        ],
+        [
+          "m",
+          "It’s warm and sunny. It’s twenty-three degrees."
+        ],
+        [
+          "n",
+          "Question: What is the weather in Auckland?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q14.mp3",
+      "clips": [
+        [
+          "f",
+          "How’s the weather in Shanghai today?"
+        ],
+        [
+          "m",
+          "It’s cold and rainy. It’s five degrees."
+        ],
+        [
+          "n",
+          "Question: What temperature does the speaker say?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q15.mp3",
+      "clips": [
+        [
+          "f",
+          "Read the weather card for Shanghai."
+        ],
+        [
+          "m",
+          "Today is Monday. It’s cold and windy in Shanghai. It’s nine degrees."
+        ],
+        [
+          "n",
+          "Question: Which weather is on the card?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D58/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "Is the weather the same in Shanghai and Auckland?"
+        ],
+        [
+          "m",
+          "No, it is cold in Shanghai and warm in Auckland."
+        ],
+        [
+          "n",
+          "Question: What can we learn from the two cities?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D58",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D58/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "We can talk about the weather in different places. In the chart, Shanghai is cold and rainy, and the temperature is five degrees. Auckland is warm and sunny, and it is twenty-three degrees in summer. On the example card for Shanghai, today is Monday. It is cold and windy, and it is nine degrees."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D59/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "weather reporter"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "tortoise"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "sign of rain"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "hurry home"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "heavy rain"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "Little Lamb is on his way to his grandparents’ house."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "Tortoise tells Little Lamb to take an umbrella with him."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "Little Lamb looks up, and there is no sign of rain."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "Dragonflies are flying low."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "Very soon, a heavy rain begins to fall."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "Where is Little Lamb going at the beginning of the story?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "What does Tortoise tell Little Lamb to take?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q13.mp3",
+      "clips": [
+        [
+          "n",
+          "What is on Tortoise’s back before the rain comes?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q14.mp3",
+      "clips": [
+        [
+          "n",
+          "What are the fishes doing before the rain comes?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q15.mp3",
+      "clips": [
+        [
+          "n",
+          "What are the spiders doing before the rain comes?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "My friend, you’d better take an umbrella with you."
+        ],
+        [
+          "m",
+          "I look up, but there is no sign of rain."
+        ],
+        [
+          "n",
+          "Question: Why is Little Lamb surprised at first?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_17",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q17.mp3",
+      "clips": [
+        [
+          "f",
+          "Look at the water on my back."
+        ],
+        [
+          "m",
+          "What does that mean?"
+        ],
+        [
+          "f",
+          "The rain is coming soon."
+        ],
+        [
+          "n",
+          "Question: How does Tortoise know rain is coming?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_18",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q18.mp3",
+      "clips": [
+        [
+          "f",
+          "Look at the animal weather reporters around you."
+        ],
+        [
+          "m",
+          "Dragonflies are flying low, and fishes are jumping out of the water."
+        ],
+        [
+          "n",
+          "Question: Which animal is flying low?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_19",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q19.mp3",
+      "clips": [
+        [
+          "f",
+          "And spiders are taking back their webs."
+        ],
+        [
+          "m",
+          "I see. The rain is coming soon."
+        ],
+        [
+          "n",
+          "Question: What does Little Lamb understand now?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "question_20",
+      "path": "static/audio/listening/L4A-T1-W01-D59/q20.mp3",
+      "clips": [
+        [
+          "f",
+          "What does Little Lamb do at the end?"
+        ],
+        [
+          "m",
+          "He hurries home, and a heavy rain begins to fall."
+        ],
+        [
+          "n",
+          "Question: What happens soon after Little Lamb hurries home?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D59",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D59/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "Little Lamb is on his way to his grandparents’ house. Tortoise tells him to take an umbrella. Little Lamb looks up and sees no sign of rain. Tortoise shows the water on his back and points to the animal weather reporters around them. Dragonflies are flying low, fishes are jumping out of the water, and spiders are taking back their webs. Little Lamb says he sees, and he hurries home. Very soon, a heavy rain begins to fall."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "test_audio",
+      "path": "static/audio/listening/L4A-T1-W01-D60/hello.mp3",
+      "clips": [
+        [
+          "n",
+          "Hello! Can you hear me? Let us begin."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_01",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "Thursday"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_02",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "four degrees"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_03",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "cold and sunny"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_04",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "London"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_05",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "Thanks for listening"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_06",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "This is the weather report for Shanghai today."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_07",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s Thursday. It’s cold and sunny in Shanghai."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_08",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s only four degrees."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_09",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "Shenshen asks Lily about the weather in London."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_10",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "I can make a weather report."
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_11",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "In the project on page eighty-six, what day is it in Shenshen’s report?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_12",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "In Shenshen’s project report, how is the weather in Shanghai?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_13",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q13.mp3",
+      "clips": [
+        [
+          "n",
+          "In Shenshen’s project report, what is the temperature in Shanghai?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_14",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q14.mp3",
+      "clips": [
+        [
+          "n",
+          "In the project, which city does Lily give a weather report for?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_15",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q15.mp3",
+      "clips": [
+        [
+          "n",
+          "Which sentence ends Lily’s weather report?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_16",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q16.mp3",
+      "clips": [
+        [
+          "f",
+          "Hello, I’m Shenshen. This is the weather report for Shanghai today."
+        ],
+        [
+          "m",
+          "It’s Thursday. It’s cold and sunny. It’s only four degrees."
+        ],
+        [
+          "n",
+          "Question: What is the weather in Shanghai in Shenshen’s project report?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_17",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q17.mp3",
+      "clips": [
+        [
+          "f",
+          "How’s the weather in London, Lily?"
+        ],
+        [
+          "m",
+          "Hi, Shenshen. This is the weather report for London."
+        ],
+        [
+          "n",
+          "Question: Who gives the weather report for London?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_18",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q18.mp3",
+      "clips": [
+        [
+          "f",
+          "Change the noun wind into a weather word."
+        ],
+        [
+          "m",
+          "Windy. And sun becomes sunny."
+        ],
+        [
+          "n",
+          "Question: Which pair follows the Quick tip?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_19",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q19.mp3",
+      "clips": [
+        [
+          "f",
+          "How’s the weather in Auckland in James’s report?"
+        ],
+        [
+          "m",
+          "It’s warm and sunny. It’s twenty-three degrees."
+        ],
+        [
+          "n",
+          "Question: Which city is warm and sunny at twenty-three degrees?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "question_20",
+      "path": "static/audio/listening/L4A-T1-W01-D60/q20.mp3",
+      "clips": [
+        [
+          "f",
+          "Look at the special weather reporters."
+        ],
+        [
+          "m",
+          "Tortoises have water on their backs, and dragonflies fly low before rain."
+        ],
+        [
+          "n",
+          "Question: What do these animal signs tell us?"
+        ]
+      ]
+    },
+    {
+      "module": "listening",
+      "course_id": "L4A-T1-W01-D60",
+      "kind": "passage",
+      "path": "static/audio/listening/L4A-T1-W01-D60/p01.mp3",
+      "clips": [
+        [
+          "n",
+          "Shenshen and Lily make weather reports for two cities. Shenshen gives the weather report for Shanghai today. It is Thursday. It is cold and sunny, and it is only four degrees. Then Shenshen asks Lily about the weather in London. Lily begins her weather report for London and ends with Thanks for listening."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D56",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D56/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "Father likes sunny days."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D56",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D56/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "Mother likes rainy days."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D56",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D56/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "Sister paints beautiful clouds."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D56",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D56/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "Brother flies kites in the wind."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D56",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D56/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "I play in the snow."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D56",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D56/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "We enjoy different weather."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D56",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D56/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "In the song, what days does Father like?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D56",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D56/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "In the song, what does Mother do on rainy days?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D56",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D56/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "In the song, what does Brother do in the wind?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D56",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D56/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "In the song, what do you do on snowy days?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D57",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D57/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "Here is my weather report."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D57",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D57/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s only five degrees in Shanghai."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D57",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D57/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s cold and rainy."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D57",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D57/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "Let me see."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D57",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D57/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "How’s the weather in Auckland today?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D57",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D57/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s warm and sunny."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D57",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D57/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "What day is it in Shenshen’s weather report?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D57",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D57/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "How’s the weather in Shanghai in Shenshen’s report?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D57",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D57/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "How’s the weather in Auckland today?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D57",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D57/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "In James’s report, is it summer in Auckland?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D58",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D58/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "How’s the weather in Shanghai today?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D58",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D58/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s cold and rainy in Shanghai."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D58",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D58/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s cold and windy in Shanghai."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D58",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D58/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s nine degrees."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D58",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D58/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s twenty-three degrees in Auckland."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D58",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D58/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "I can talk about the weather in different places."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D58",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D58/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "How’s the weather in Auckland today?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D58",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D58/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "How’s the weather in Shanghai in Find the rule?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D58",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D58/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "In the card on page eighty-three, what is the weather in Shanghai?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D58",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D58/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "In the card on page eighty-three, what is the temperature in Shanghai?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D58",
+      "kind": "question_11_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D58/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "What is the temperature in Auckland in the dialogue?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D58",
+      "kind": "question_12_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D58/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "Ask about the weather in Shanghai today."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D59",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D59/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "You’d better take an umbrella with you."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D59",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D59/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "There is no sign of rain."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D59",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D59/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "The rain is coming soon."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D59",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D59/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "Dragonflies are flying low."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D59",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D59/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "Fishes are jumping out of the water."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D59",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D59/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "Spiders are taking back their webs."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D59",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D59/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "In the story, what does Tortoise tell Little Lamb to take?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D59",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D59/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "What is on Tortoise’s back?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D59",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D59/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "What are the dragonflies doing?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D59",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D59/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "What are the fishes doing?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D59",
+      "kind": "question_11_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D59/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "What are the spiders doing?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D59",
+      "kind": "question_12_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D59/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "What does Little Lamb do at the end of the story?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D60",
+      "kind": "question_01_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D60/q01.mp3",
+      "clips": [
+        [
+          "n",
+          "This is the weather report for Shanghai today."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D60",
+      "kind": "question_02_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D60/q02.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s Thursday."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D60",
+      "kind": "question_03_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D60/q03.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s cold and sunny."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D60",
+      "kind": "question_04_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D60/q04.mp3",
+      "clips": [
+        [
+          "n",
+          "It’s only four degrees."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D60",
+      "kind": "question_05_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D60/q05.mp3",
+      "clips": [
+        [
+          "n",
+          "How’s the weather in London, Lily?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D60",
+      "kind": "question_06_repeat",
+      "path": "static/audio/speaking/S4A-T1-W01-D60/q06.mp3",
+      "clips": [
+        [
+          "n",
+          "Thanks for listening!"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D60",
+      "kind": "question_07_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D60/q07.mp3",
+      "clips": [
+        [
+          "n",
+          "In the project, what day is it in Shenshen’s report?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D60",
+      "kind": "question_08_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D60/q08.mp3",
+      "clips": [
+        [
+          "n",
+          "In the project, how’s the weather in Shanghai?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D60",
+      "kind": "question_09_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D60/q09.mp3",
+      "clips": [
+        [
+          "n",
+          "In the project, what is the temperature in Shanghai?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D60",
+      "kind": "question_10_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D60/q10.mp3",
+      "clips": [
+        [
+          "n",
+          "Ask Lily about the weather in London."
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D60",
+      "kind": "question_11_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D60/q11.mp3",
+      "clips": [
+        [
+          "n",
+          "How do you end a weather report?"
+        ]
+      ]
+    },
+    {
+      "module": "speaking",
+      "course_id": "S4A-T1-W01-D60",
+      "kind": "question_12_qa",
+      "path": "static/audio/speaking/S4A-T1-W01-D60/q12.mp3",
+      "clips": [
+        [
+          "n",
+          "What can you make after Unit ten?"
+        ]
+      ]
+    }
+  ]
+}

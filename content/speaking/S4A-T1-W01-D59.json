@@ -1,0 +1,125 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D59",
+  "pair_id": "4A-T1-W01-D59",
+  "publication_status": "formal",
+  "week": 12,
+  "day": 4,
+  "scope": "4A Unit 10 p79-p85",
+  "difficulty": "L2",
+  "course_id": "S4A-T1-W01-D59",
+  "title": "四上·第59课｜Unit 10 动物天气预报员（口语）",
+  "course_type": "training",
+  "est_minutes": 12,
+  "preview_first_demo": true,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "You’d better take an umbrella with you.",
+      "tag": "A主线·p79-p85·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D59/q01.mp3",
+      "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "There is no sign of rain.",
+      "tag": "A主线·p79-p85·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D59/q02.mp3",
+      "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "The rain is coming soon.",
+      "tag": "A主线·p79-p85·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D59/q03.mp3",
+      "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Dragonflies are flying low.",
+      "tag": "A主线·p79-p85·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D59/q04.mp3",
+      "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Fishes are jumping out of the water.",
+      "tag": "A主线·p79-p85·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D59/q05.mp3",
+      "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Spiders are taking back their webs.",
+      "tag": "A主线·p79-p85·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D59/q06.mp3",
+      "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "In the story, what does Tortoise tell Little Lamb to take?",
+      "expected": "Tortoise tells him to take an umbrella.",
+      "hint": "用完整句回答：陆龟告诉他带一把伞。",
+      "tag": "A主线·p79-p85·基础复练：引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D59/q07.mp3",
+      "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What is on Tortoise’s back?",
+      "expected": "There is water on his back.",
+      "hint": "用完整句回答：他的背上有水。",
+      "tag": "A主线·p79-p85·基础复练：引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D59/q08.mp3",
+      "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What are the dragonflies doing?",
+      "expected": "Dragonflies are flying low.",
+      "hint": "用完整句回答：蜻蜓正在低飞。",
+      "tag": "A主线·p79-p85·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D59/q09.mp3",
+      "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What are the fishes doing?",
+      "expected": "Fishes are jumping out of the water.",
+      "hint": "用完整句回答：鱼正在跳出水面。",
+      "tag": "A主线·p79-p85·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D59/q10.mp3",
+      "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What are the spiders doing?",
+      "expected": "Spiders are taking back their webs.",
+      "hint": "用完整句回答：蜘蛛正在收网。",
+      "tag": "A主线·p79-p85·引导问答与信息对应",
+      "id": 11,
+      "audio": "static/audio/speaking/S4A-T1-W01-D59/q11.mp3",
+      "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What does Little Lamb do at the end of the story?",
+      "expected": "Little Lamb hurries home.",
+      "hint": "用完整句回答：小羊赶快回家了。",
+      "tag": "A主线·p79-p85·引导问答与信息对应",
+      "id": 12,
+      "audio": "static/audio/speaking/S4A-T1-W01-D59/q12.mp3",
+      "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

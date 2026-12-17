@@ -1,0 +1,125 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D58",
+  "pair_id": "4A-T1-W01-D58",
+  "publication_status": "formal",
+  "week": 12,
+  "day": 3,
+  "scope": "4A Unit 10 p79-p83",
+  "difficulty": "L2",
+  "course_id": "S4A-T1-W01-D58",
+  "title": "四上·第58课｜Unit 10 询问各地天气（口语）",
+  "course_type": "training",
+  "est_minutes": 12,
+  "preview_first_demo": true,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "How’s the weather in Shanghai today?",
+      "tag": "A主线·p79-p83·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D58/q01.mp3",
+      "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s cold and rainy in Shanghai.",
+      "tag": "A主线·p79-p83·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D58/q02.mp3",
+      "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s cold and windy in Shanghai.",
+      "tag": "A主线·p79-p83·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D58/q03.mp3",
+      "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s nine degrees.",
+      "tag": "A主线·p79-p83·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D58/q04.mp3",
+      "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s twenty-three degrees in Auckland.",
+      "tag": "A主线·p79-p83·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D58/q05.mp3",
+      "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "I can talk about the weather in different places.",
+      "tag": "A主线·p79-p83·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D58/q06.mp3",
+      "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "How’s the weather in Auckland today?",
+      "expected": "It’s warm and sunny.",
+      "hint": "用完整句回答：天气又暖和又晴朗。",
+      "tag": "A主线·p79-p83·基础复练：引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D58/q07.mp3",
+      "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "How’s the weather in Shanghai in Find the rule?",
+      "expected": "It’s cold and rainy.",
+      "hint": "用完整句回答：天气又冷又多雨。",
+      "tag": "A主线·p79-p83·基础复练：引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D58/q08.mp3",
+      "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "In the card on page eighty-three, what is the weather in Shanghai?",
+      "expected": "It’s cold and windy in Shanghai.",
+      "hint": "用完整句回答：上海又冷又多风。",
+      "tag": "A主线·p79-p83·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D58/q09.mp3",
+      "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "In the card on page eighty-three, what is the temperature in Shanghai?",
+      "expected": "It’s nine degrees.",
+      "hint": "用完整句回答：气温是九度。",
+      "tag": "A主线·p79-p83·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D58/q10.mp3",
+      "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What is the temperature in Auckland in the dialogue?",
+      "expected": "It’s twenty-three degrees.",
+      "hint": "用完整句回答：气温是二十三度。",
+      "tag": "A主线·p79-p83·引导问答与信息对应",
+      "id": 11,
+      "audio": "static/audio/speaking/S4A-T1-W01-D58/q11.mp3",
+      "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "Ask about the weather in Shanghai today.",
+      "expected": "How’s the weather in Shanghai today?",
+      "hint": "用完整句回答：今天上海天气怎么样？",
+      "tag": "A主线·p79-p83·引导问答与信息对应",
+      "id": 12,
+      "audio": "static/audio/speaking/S4A-T1-W01-D58/q12.mp3",
+      "parent_note": "确认版教材p79-p83主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

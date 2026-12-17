@@ -1,0 +1,57 @@
+[
+  {
+    "course_id": "S4A-T1-W01-D56",
+    "course_version": "89b8c406fa2828bf",
+    "title": "四上·第56课｜Unit 10 天气词和喜欢的日子（口语）",
+    "course_type": "training",
+    "week": 12,
+    "day": 1,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D56",
+    "study_pack": "4A-T1-W01-D56"
+  },
+  {
+    "course_id": "S4A-T1-W01-D57",
+    "course_version": "d165838a04cf23ff",
+    "title": "四上·第57课｜Unit 10 教室里的天气预报（口语）",
+    "course_type": "training",
+    "week": 12,
+    "day": 2,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D57",
+    "study_pack": "4A-T1-W01-D57"
+  },
+  {
+    "course_id": "S4A-T1-W01-D58",
+    "course_version": "a87a2eee7e7a2795",
+    "title": "四上·第58课｜Unit 10 询问各地天气（口语）",
+    "course_type": "training",
+    "week": 12,
+    "day": 3,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D58",
+    "study_pack": "4A-T1-W01-D58"
+  },
+  {
+    "course_id": "S4A-T1-W01-D59",
+    "course_version": "74271611fd28d28d",
+    "title": "四上·第59课｜Unit 10 动物天气预报员（口语）",
+    "course_type": "training",
+    "week": 12,
+    "day": 4,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D59",
+    "study_pack": "4A-T1-W01-D59"
+  },
+  {
+    "course_id": "S4A-T1-W01-D60",
+    "course_version": "18fb19a9cd4263e1",
+    "title": "四上·第60课｜Unit 10 双城天气预报综合（口语）",
+    "course_type": "weekly_review",
+    "week": 12,
+    "day": 5,
+    "visible": true,
+    "pair_id": "4A-T1-W01-D60",
+    "study_pack": "4A-T1-W01-D60"
+  }
+]

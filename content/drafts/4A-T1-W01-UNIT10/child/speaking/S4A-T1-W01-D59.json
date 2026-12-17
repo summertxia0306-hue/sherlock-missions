@@ -1,0 +1,85 @@
+{
+  "course_id": "S4A-T1-W01-D59",
+  "pair_id": "4A-T1-W01-D59",
+  "study_pack": "4A-T1-W01-D59",
+  "course_version": "74271611fd28d28d",
+  "title": "四上·第59课｜Unit 10 动物天气预报员（口语）",
+  "week": 12,
+  "day": 4,
+  "course_type": "training",
+  "est_minutes": 12,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "You’d better take an umbrella with you.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D59/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "There is no sign of rain.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D59/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "The rain is coming soon.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D59/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "Dragonflies are flying low.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D59/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "Fishes are jumping out of the water.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D59/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "Spiders are taking back their webs.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D59/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：陆龟告诉他带一把伞。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D59/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：他的背上有水。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D59/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：蜻蜓正在低飞。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D59/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：鱼正在跳出水面。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D59/q10.mp3"
+    },
+    {
+      "id": 11,
+      "type": "qa",
+      "hint": "用完整句回答：蜘蛛正在收网。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D59/q11.mp3"
+    },
+    {
+      "id": 12,
+      "type": "qa",
+      "hint": "用完整句回答：小羊赶快回家了。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D59/q12.mp3"
+    }
+  ]
+}

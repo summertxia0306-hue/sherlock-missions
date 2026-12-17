@@ -1,0 +1,520 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D60",
+  "pair_id": "4A-T1-W01-D60",
+  "publication_status": "formal",
+  "week": 12,
+  "day": 5,
+  "scope": "4A Unit 10 p79-p86",
+  "difficulty": "L3",
+  "course_id": "L4A-T1-W01-D60",
+  "title": "四上·第60课｜Unit 10 双城天气预报综合（听力）",
+  "course_type": "weekly_test",
+  "est_minutes": 25,
+  "scoring": {
+    "per_question": 4,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D60/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p86·基础复练：天气词汇辨别",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Monday",
+            "Thursday",
+            "Sunday"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "Thursday"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p86·天气词汇辨别",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "options": [
+            "four degrees",
+            "five degrees",
+            "nine degrees"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "four degrees"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p86·天气词汇辨别",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "options": [
+            "cold and sunny",
+            "warm and sunny",
+            "cold and rainy"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "cold and sunny"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p86·天气词汇辨别",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Auckland",
+            "London",
+            "Shanghai"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "London"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q04.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p86·天气词汇辨别",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Let me see",
+            "I see",
+            "Thanks for listening"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "Thanks for listening"
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 1,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p86·基础复练：信息对应",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "display": "This is the weather report for Shanghai today.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "This is the weather report for Shanghai today."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p86·信息对应",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "display": "It’s Monday. It’s cold and sunny in Shanghai.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "It’s Thursday. It’s cold and sunny in Shanghai."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p86·信息对应",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "display": "It’s only four degrees.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "It’s only four degrees."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q08.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p86·信息对应",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "display": "Shenshen asks James about the weather in London.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "Shenshen asks Lily about the weather in London."
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q09.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p86·信息对应",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "display": "I can make a weather report.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "I can make a weather report."
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p86·基础复练：句型与问答对应",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Thursday.",
+            "Monday.",
+            "Friday."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "In the project on page eighty-six, what day is it in Shenshen’s report?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p86·句型与问答对应",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Cold and rainy.",
+            "Cold and sunny.",
+            "Warm and sunny."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "In Shenshen’s project report, how is the weather in Shanghai?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q12.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p86·句型与问答对应",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "options": [
+            "4°C",
+            "5°C",
+            "9°C"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "In Shenshen’s project report, what is the temperature in Shanghai?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q13.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p86·句型与问答对应",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Auckland.",
+            "London.",
+            "Shanghai."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "In the project, which city does Lily give a weather report for?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q14.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p86·句型与问答对应",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Let me see.",
+            "There is no sign of rain.",
+            "Thanks for listening!"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "Which sentence ends Lily’s weather report?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p86·基础复练：天气情境与细节",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "question_text": "What is the weather in Shanghai in Shenshen’s project report?",
+          "options": [
+            "Cold and rainy.",
+            "Cold and sunny.",
+            "Warm and sunny."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "Hello, I’m Shenshen. This is the weather report for Shanghai today."
+            ],
+            [
+              "m",
+              "It’s Thursday. It’s cold and sunny. It’s only four degrees."
+            ],
+            [
+              "n",
+              "Question: What is the weather in Shanghai in Shenshen’s project report?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q16.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p86·天气情境与细节",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "question_text": "Who gives the weather report for London?",
+          "options": [
+            "James.",
+            "Lily.",
+            "Shenshen."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "How’s the weather in London, Lily?"
+            ],
+            [
+              "m",
+              "Hi, Shenshen. This is the weather report for London."
+            ],
+            [
+              "n",
+              "Question: Who gives the weather report for London?"
+            ]
+          ],
+          "id": 17,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q17.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p86·天气情境与细节",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "question_text": "Which pair follows the Quick tip?",
+          "options": [
+            "Wind and windy.",
+            "Cloud and clouds.",
+            "Rain and wind."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "Change the noun wind into a weather word."
+            ],
+            [
+              "m",
+              "Windy. And sun becomes sunny."
+            ],
+            [
+              "n",
+              "Question: Which pair follows the Quick tip?"
+            ]
+          ],
+          "id": 18,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q18.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p86·天气情境与细节",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "question_text": "Which city is warm and sunny at twenty-three degrees?",
+          "options": [
+            "Auckland.",
+            "Shanghai.",
+            "London."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "How’s the weather in Auckland in James’s report?"
+            ],
+            [
+              "m",
+              "It’s warm and sunny. It’s twenty-three degrees."
+            ],
+            [
+              "n",
+              "Question: Which city is warm and sunny at twenty-three degrees?"
+            ]
+          ],
+          "id": 19,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q19.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p86·天气情境与细节",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "question_text": "What do these animal signs tell us?",
+          "options": [
+            "It is winter.",
+            "It is sunny all day.",
+            "The rain is coming soon."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "Look at the special weather reporters."
+            ],
+            [
+              "m",
+              "Tortoises have water on their backs, and dragonflies fly low before rain."
+            ],
+            [
+              "n",
+              "Question: What do these animal signs tell us?"
+            ]
+          ],
+          "id": 20,
+          "audio": "static/audio/listening/L4A-T1-W01-D60/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p86·短文取证",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "statement": "Shenshen and Lily make weather reports for two cities.",
+          "answer": "true",
+          "id": 21
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p86·短文取证",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "statement": "In Shenshen’s project report, it is Monday.",
+          "answer": "false",
+          "id": 22
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p86·短文取证",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "statement": "In Shenshen’s project report, Shanghai is cold and sunny.",
+          "answer": "true",
+          "id": 23
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p86·短文取证",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "statement": "Shenshen asks Lily about the weather in Auckland.",
+          "answer": "false",
+          "id": 24
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p86·短文取证",
+          "parent_note": "确认版教材p79-p86主线或不增加新知识的同语境受控重组",
+          "statement": "Lily ends her weather report with Thanks for listening.",
+          "answer": "true",
+          "id": 25
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D60/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "Shenshen and Lily make weather reports for two cities. Shenshen gives the weather report for Shanghai today. It is Thursday. It is cold and sunny, and it is only four degrees. Then Shenshen asks Lily about the weather in London. Lily begins her weather report for London and ends with Thanks for listening."
+        ]
+      ]
+    }
+  ]
+}

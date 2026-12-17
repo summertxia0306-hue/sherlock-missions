@@ -11795,6 +11795,816 @@
    "voice": "en-US-AnaNeural",
    "rate": "-10%",
    "text": "We play a board game about time. On one square, a digital clock shows seven twenty. On the next square, the hour hand is at four and the minute hand is at twelve. We say four o’clock. One square tells us to go back to nine. We finish at square twenty."
+  },
+  "d88e990bede5e80f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "sunny"
+  },
+  "d6485521cc53e7f7": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "cloudy"
+  },
+  "e8bf411e098f595b": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "windy"
+  },
+  "8b14db01e41a8b51": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "weather report"
+  },
+  "38c0aa559465539c": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Father likes sunny days. He runs in the sun."
+  },
+  "2af34006037b9242": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Mother likes rainy days. She listens to the rain."
+  },
+  "7998716da570fda8": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Brother likes windy days. He flies kites in the wind."
+  },
+  "e34556687faf703c": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Sister likes cloudy days. She paints beautiful clouds."
+  },
+  "2a844c656290399e": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which weather word comes from the word rain?"
+  },
+  "bbe5678d1ec4b52d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In the song, who runs in the sun?"
+  },
+  "9fc7d600b5777749": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In the song, what does Brother do in the wind?"
+  },
+  "4d5ccca140809621": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In the song, what do I do on snowy days?"
+  },
+  "322af51c23a3e1ce": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "What days does Mother like in the song?"
+  },
+  "3cfb9abb2077d8b2": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "She likes rainy days. She listens to the rain."
+  },
+  "8cae91977954d8df": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does Mother do on rainy days?"
+  },
+  "45fadaac582ede7e": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "What days does Sister like?"
+  },
+  "127ab51ea8394ee2": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "She likes cloudy days. She paints beautiful clouds."
+  },
+  "8b209e41fa766e78": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which weather does Sister like?"
+  },
+  "2f07c8f5074413b1": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "What days does my father like in Think and speak?"
+  },
+  "f62c38e212c477b0": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "He likes snowy days. He skis on the snow."
+  },
+  "7658d8cab02bd8bf": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does he do on the snow?"
+  },
+  "705645fd7a5bd1af": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Does the family like the same weather?"
+  },
+  "17332edf46c57598": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "No, my family like different days. We enjoy different weather."
+  },
+  "c5cfdf5e8a9256e9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does the family enjoy?"
+  },
+  "d137aeb7e7383a1b": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "My family like different days. Father likes sunny days and runs in the sun. Mother likes rainy days and listens to the rain. Sister likes cloudy days and paints beautiful clouds. Brother likes windy days and flies kites in the wind. I like snowy days and play in the snow. We enjoy different weather."
+  },
+  "c02d6ffad7d22aef": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "weather"
+  },
+  "2e398c43f0a82289": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "degree"
+  },
+  "d5affb5250246024": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "today"
+  },
+  "8e4b5efc431c58d1": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Shenshen and James are writing weather reports in class."
+  },
+  "4d87a474acfed5cd": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It is only five degrees in Shanghai. It is cold and rainy."
+  },
+  "56d6321b8219299e": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Auckland is James’s hometown."
+  },
+  "56de7e9c3b972332": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It is warm and sunny in Auckland today."
+  },
+  "83cb6ffecfcd487a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What are Shenshen and James writing in class?"
+  },
+  "5541f44277fb0078": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What day is it in Shenshen’s weather report?"
+  },
+  "8474153b3b984436": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What is the temperature in Shanghai in Shenshen’s report?"
+  },
+  "e7d9b650cbd29195": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What season is it in Auckland in James’s report?"
+  },
+  "e219054b89f07a03": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Here is my weather report. Would you like to see it, James?"
+  },
+  "33d49e323f8370a6": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Sure."
+  },
+  "9ee93311e6284d55": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does Shenshen show James?"
+  },
+  "a5e4498f53725bf0": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Today is Monday. It’s only five degrees in Shanghai."
+  },
+  "44db4fc2cb135236": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Well done! I like your weather report."
+  },
+  "bc77fc6362eaf117": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does James say about Shenshen’s report?"
+  },
+  "aa26eefaca312d1c": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Look, it’s my weather report for my hometown, Auckland."
+  },
+  "a748877acb66e18d": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Let me see. How’s the weather in Auckland today?"
+  },
+  "2d001b6d318abc47": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which city is James’s hometown?"
+  },
+  "06396db6f16f6a76": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "It’s warm and sunny. It’s twenty-three degrees."
+  },
+  "f00910f1a48320c1": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Wow. Is it summer there?"
+  },
+  "7b92866ee38e6dfc": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What is the temperature in Auckland?"
+  },
+  "505fb236f476a92a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Shenshen and James are writing weather reports in class. In Shenshen’s report, today is Monday. It is cold and rainy in Shanghai, and it is only five degrees. James writes a weather report for his hometown, Auckland. It is warm and sunny in Auckland. It is twenty-three degrees, and it is summer there."
+  },
+  "2db57ddd797aeece": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "warm and sunny"
+  },
+  "98c23878dcb09593": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "cold and rainy"
+  },
+  "321752419fd33eb2": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "cold and windy"
+  },
+  "008d346579d668ac": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "nine degrees"
+  },
+  "fe50280bfc1c4356": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Today is Monday. It’s cold and windy in Shanghai."
+  },
+  "6d8bc849a6ce3dd4": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s nine degrees in Shanghai."
+  },
+  "913a75da1c68a8c7": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "How’s the weather in Shanghai today? It’s cold and rainy."
+  },
+  "3cd5a90e9fa4f889": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "How’s the weather in Auckland today? It’s warm and sunny."
+  },
+  "b1f380300fc90d4d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which question asks about the weather in Shanghai?"
+  },
+  "5bf18652b27b0241": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In the card on page eighty-three, how is the weather in Shanghai on Monday?"
+  },
+  "9775e8c3fb9a43ec": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In the card on page eighty-three, what is the temperature in Shanghai?"
+  },
+  "3961e62a2aeadb80": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which city is twenty-three degrees and warm and sunny?"
+  },
+  "87acf74ce6ef5462": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "How’s the weather in Auckland today?"
+  },
+  "0a4ddc843fb7882f": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "It’s warm and sunny. It’s twenty-three degrees."
+  },
+  "81ce8b53c7434634": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What is the weather in Auckland?"
+  },
+  "b3e1058caad1db87": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "How’s the weather in Shanghai today?"
+  },
+  "a7833802aa083f18": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "It’s cold and rainy. It’s five degrees."
+  },
+  "a97b05dcad799560": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What temperature does the speaker say?"
+  },
+  "2c04defcde3d802e": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Read the weather card for Shanghai."
+  },
+  "0d5f808dbbef61a9": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Today is Monday. It’s cold and windy in Shanghai. It’s nine degrees."
+  },
+  "86f3adb33ed8db95": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which weather is on the card?"
+  },
+  "a0b2c1789596bc88": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Is the weather the same in Shanghai and Auckland?"
+  },
+  "f8ccb2bed6f49458": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "No, it is cold in Shanghai and warm in Auckland."
+  },
+  "4e1afec632d1ff1a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What can we learn from the two cities?"
+  },
+  "6857ef2ae0dc4914": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "We can talk about the weather in different places. In the chart, Shanghai is cold and rainy, and the temperature is five degrees. Auckland is warm and sunny, and it is twenty-three degrees in summer. On the example card for Shanghai, today is Monday. It is cold and windy, and it is nine degrees."
+  },
+  "24356098daf9131d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "weather reporter"
+  },
+  "2497098c4f7cbe84": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "tortoise"
+  },
+  "12c7a8b6b1efc4f0": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "sign of rain"
+  },
+  "e824ce53da228200": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "hurry home"
+  },
+  "2c4046313b9f5abc": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "heavy rain"
+  },
+  "8114387fdc438c26": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Little Lamb is on his way to his grandparents’ house."
+  },
+  "19285eb8d2c8cc9f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Tortoise tells Little Lamb to take an umbrella with him."
+  },
+  "af74fa178059b614": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Little Lamb looks up, and there is no sign of rain."
+  },
+  "675abee1fdebac1c": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Dragonflies are flying low."
+  },
+  "8da60379c75253c9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Very soon, a heavy rain begins to fall."
+  },
+  "fe139a76c91544ce": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Where is Little Lamb going at the beginning of the story?"
+  },
+  "6a195f165712d4b7": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What does Tortoise tell Little Lamb to take?"
+  },
+  "669e14019a6cac2d": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What is on Tortoise’s back before the rain comes?"
+  },
+  "e60aa2d0ca214607": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What are the fishes doing before the rain comes?"
+  },
+  "ba87592c34895d0f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "What are the spiders doing before the rain comes?"
+  },
+  "0f2566a5faebb361": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "My friend, you’d better take an umbrella with you."
+  },
+  "726e212f188c92cc": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "I look up, but there is no sign of rain."
+  },
+  "8559d20ba7b353f7": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Why is Little Lamb surprised at first?"
+  },
+  "5f5040b4e838b0d5": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Look at the water on my back."
+  },
+  "61ddef830f1d3ad8": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "What does that mean?"
+  },
+  "d1bb081d56170fd5": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "The rain is coming soon."
+  },
+  "7924c036ae3f3864": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: How does Tortoise know rain is coming?"
+  },
+  "5fa89942cab3b9ca": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Look at the animal weather reporters around you."
+  },
+  "67584b6b77018619": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Dragonflies are flying low, and fishes are jumping out of the water."
+  },
+  "4eb573cb11deaa95": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which animal is flying low?"
+  },
+  "ab726625bd59bbb4": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "And spiders are taking back their webs."
+  },
+  "99557b389b1dc442": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "I see. The rain is coming soon."
+  },
+  "843c48c7a59c0aa9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What does Little Lamb understand now?"
+  },
+  "218f9fb5b120719e": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "What does Little Lamb do at the end?"
+  },
+  "f6e758ca62753dd5": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "He hurries home, and a heavy rain begins to fall."
+  },
+  "8484b9713d506227": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What happens soon after Little Lamb hurries home?"
+  },
+  "18491eb00bbd3ff9": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Little Lamb is on his way to his grandparents’ house. Tortoise tells him to take an umbrella. Little Lamb looks up and sees no sign of rain. Tortoise shows the water on his back and points to the animal weather reporters around them. Dragonflies are flying low, fishes are jumping out of the water, and spiders are taking back their webs. Little Lamb says he sees, and he hurries home. Very soon, a heavy rain begins to fall."
+  },
+  "e49516b9a08682d7": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "four degrees"
+  },
+  "d6de89453ba7d523": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "cold and sunny"
+  },
+  "bfbdda7b94fbca26": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "London"
+  },
+  "5b9cf4fe98173020": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Thanks for listening"
+  },
+  "9191c4630fb57fc8": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "This is the weather report for Shanghai today."
+  },
+  "a843c3d16ca5c4b7": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s Thursday. It’s cold and sunny in Shanghai."
+  },
+  "9b00ede96c9860a8": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "It’s only four degrees."
+  },
+  "2359fe16a411779f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Shenshen asks Lily about the weather in London."
+  },
+  "052f5f1cb0aa6e3e": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "I can make a weather report."
+  },
+  "ff64b952dce39176": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In the project on page eighty-six, what day is it in Shenshen’s report?"
+  },
+  "321830640524705a": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In Shenshen’s project report, how is the weather in Shanghai?"
+  },
+  "d1f1e0d0a76a4492": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In Shenshen’s project report, what is the temperature in Shanghai?"
+  },
+  "8d9dc54d37870e6f": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "In the project, which city does Lily give a weather report for?"
+  },
+  "9e025292ade41302": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Which sentence ends Lily’s weather report?"
+  },
+  "64acfcce6b80fe82": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Hello, I’m Shenshen. This is the weather report for Shanghai today."
+  },
+  "7f7376c3260e9753": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "It’s Thursday. It’s cold and sunny. It’s only four degrees."
+  },
+  "cee084ece75ab665": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What is the weather in Shanghai in Shenshen’s project report?"
+  },
+  "553a8bdfa49847d4": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "How’s the weather in London, Lily?"
+  },
+  "a7575ba6d7163392": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Hi, Shenshen. This is the weather report for London."
+  },
+  "16f0c2355f307b83": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Who gives the weather report for London?"
+  },
+  "47d50db6e2d85afb": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Change the noun wind into a weather word."
+  },
+  "34156f2fc4e72f23": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Windy. And sun becomes sunny."
+  },
+  "5904a94df6d68e35": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which pair follows the Quick tip?"
+  },
+  "39aa58e9e2482d2e": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "How’s the weather in Auckland in James’s report?"
+  },
+  "addd9322392c569e": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: Which city is warm and sunny at twenty-three degrees?"
+  },
+  "bd016be19145f842": {
+   "role": "f",
+   "voice": "en-US-AriaNeural",
+   "rate": "-10%",
+   "text": "Look at the special weather reporters."
+  },
+  "6aa96208447b7999": {
+   "role": "m",
+   "voice": "en-US-GuyNeural",
+   "rate": "-10%",
+   "text": "Tortoises have water on their backs, and dragonflies fly low before rain."
+  },
+  "b2de1ac3521a16a1": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Question: What do these animal signs tell us?"
+  },
+  "e9b727e136db70a1": {
+   "role": "n",
+   "voice": "en-US-AnaNeural",
+   "rate": "-10%",
+   "text": "Shenshen and Lily make weather reports for two cities. Shenshen gives the weather report for Shanghai today. It is Thursday. It is cold and sunny, and it is only four degrees. Then Shenshen asks Lily about the weather in London. Lily begins her weather report for London and ends with Thanks for listening."
   }
  },
  "courses": {
@@ -13221,6 +14031,114 @@
    "static/audio/listening/L4A-T1-W01-D55/q19.mp3": "57a442edf3292408",
    "static/audio/listening/L4A-T1-W01-D55/q20.mp3": "7b98585dfc147359",
    "static/audio/listening/L4A-T1-W01-D55/p01.mp3": "0f395259536bcfe0"
+  },
+  "L4A-T1-W01-D56": {
+   "static/audio/listening/L4A-T1-W01-D56/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D56/q01.mp3": "8da0fa68482fac5e",
+   "static/audio/listening/L4A-T1-W01-D56/q02.mp3": "b1609f1a5b11bf8e",
+   "static/audio/listening/L4A-T1-W01-D56/q03.mp3": "ae684cc45b50bc95",
+   "static/audio/listening/L4A-T1-W01-D56/q04.mp3": "5af3804937f6da32",
+   "static/audio/listening/L4A-T1-W01-D56/q05.mp3": "501d1ff321518c8c",
+   "static/audio/listening/L4A-T1-W01-D56/q06.mp3": "9ab2883955938cdf",
+   "static/audio/listening/L4A-T1-W01-D56/q07.mp3": "aa2b75f0a470324a",
+   "static/audio/listening/L4A-T1-W01-D56/q08.mp3": "869af0a9e9eda876",
+   "static/audio/listening/L4A-T1-W01-D56/q09.mp3": "28234815e9462f15",
+   "static/audio/listening/L4A-T1-W01-D56/q10.mp3": "e754e917e8fd2e90",
+   "static/audio/listening/L4A-T1-W01-D56/q11.mp3": "2c33dda784025a13",
+   "static/audio/listening/L4A-T1-W01-D56/q12.mp3": "1668360f84f86372",
+   "static/audio/listening/L4A-T1-W01-D56/q13.mp3": "5387de47093bbad5",
+   "static/audio/listening/L4A-T1-W01-D56/q14.mp3": "2955d778fbba6c73",
+   "static/audio/listening/L4A-T1-W01-D56/q15.mp3": "725f27b3bb66aa2d",
+   "static/audio/listening/L4A-T1-W01-D56/q16.mp3": "928efbe573f4282a",
+   "static/audio/listening/L4A-T1-W01-D56/p01.mp3": "338921642efb4dc2"
+  },
+  "L4A-T1-W01-D57": {
+   "static/audio/listening/L4A-T1-W01-D57/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D57/q01.mp3": "224d000ce056eb3b",
+   "static/audio/listening/L4A-T1-W01-D57/q02.mp3": "a99f52185dbfa5c4",
+   "static/audio/listening/L4A-T1-W01-D57/q03.mp3": "ec684f2f2686a173",
+   "static/audio/listening/L4A-T1-W01-D57/q04.mp3": "2cf5def1b9f47932",
+   "static/audio/listening/L4A-T1-W01-D57/q05.mp3": "b9b3e3a784d0d3a6",
+   "static/audio/listening/L4A-T1-W01-D57/q06.mp3": "9f351bb0fe3ad483",
+   "static/audio/listening/L4A-T1-W01-D57/q07.mp3": "813fdabc44ca4eda",
+   "static/audio/listening/L4A-T1-W01-D57/q08.mp3": "e61e876b5d59e00b",
+   "static/audio/listening/L4A-T1-W01-D57/q09.mp3": "4dc647c861e18e54",
+   "static/audio/listening/L4A-T1-W01-D57/q10.mp3": "ab42572e393e52ec",
+   "static/audio/listening/L4A-T1-W01-D57/q11.mp3": "5a6e68c3e6433b2b",
+   "static/audio/listening/L4A-T1-W01-D57/q12.mp3": "38649dab727481f6",
+   "static/audio/listening/L4A-T1-W01-D57/q13.mp3": "c0c4f1961c1f132d",
+   "static/audio/listening/L4A-T1-W01-D57/q14.mp3": "1ffc665bda596bcc",
+   "static/audio/listening/L4A-T1-W01-D57/q15.mp3": "d77a7f2588b2c83b",
+   "static/audio/listening/L4A-T1-W01-D57/q16.mp3": "c6bc488881e34258",
+   "static/audio/listening/L4A-T1-W01-D57/p01.mp3": "565778a8e327a2dd"
+  },
+  "L4A-T1-W01-D58": {
+   "static/audio/listening/L4A-T1-W01-D58/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D58/q01.mp3": "4db9a9c8938db7f0",
+   "static/audio/listening/L4A-T1-W01-D58/q02.mp3": "41ace2b6852524ee",
+   "static/audio/listening/L4A-T1-W01-D58/q03.mp3": "2dcd71b72cc307cb",
+   "static/audio/listening/L4A-T1-W01-D58/q04.mp3": "0afb664eab0553cc",
+   "static/audio/listening/L4A-T1-W01-D58/q05.mp3": "3f419ec8259d7567",
+   "static/audio/listening/L4A-T1-W01-D58/q06.mp3": "557b9c9351c0fba2",
+   "static/audio/listening/L4A-T1-W01-D58/q07.mp3": "9026975e868c1def",
+   "static/audio/listening/L4A-T1-W01-D58/q08.mp3": "131b2a51e40bba4a",
+   "static/audio/listening/L4A-T1-W01-D58/q09.mp3": "7df9de3ebd302546",
+   "static/audio/listening/L4A-T1-W01-D58/q10.mp3": "2d26ca4ab905bb54",
+   "static/audio/listening/L4A-T1-W01-D58/q11.mp3": "bc831e856a3417bc",
+   "static/audio/listening/L4A-T1-W01-D58/q12.mp3": "684ac46ff9f5211f",
+   "static/audio/listening/L4A-T1-W01-D58/q13.mp3": "689bf23dee3ac2ec",
+   "static/audio/listening/L4A-T1-W01-D58/q14.mp3": "d99bedd01a54c540",
+   "static/audio/listening/L4A-T1-W01-D58/q15.mp3": "71476c8a0aa31476",
+   "static/audio/listening/L4A-T1-W01-D58/q16.mp3": "71e48793835f9f06",
+   "static/audio/listening/L4A-T1-W01-D58/p01.mp3": "76db2bffd04af295"
+  },
+  "L4A-T1-W01-D59": {
+   "static/audio/listening/L4A-T1-W01-D59/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D59/q01.mp3": "bd4f1944268d9249",
+   "static/audio/listening/L4A-T1-W01-D59/q02.mp3": "fecff54509d94e22",
+   "static/audio/listening/L4A-T1-W01-D59/q03.mp3": "d2af66754da3df26",
+   "static/audio/listening/L4A-T1-W01-D59/q04.mp3": "a30f053527e4f36a",
+   "static/audio/listening/L4A-T1-W01-D59/q05.mp3": "24a982e6e32130ce",
+   "static/audio/listening/L4A-T1-W01-D59/q06.mp3": "3e6b7bd96c9cbba2",
+   "static/audio/listening/L4A-T1-W01-D59/q07.mp3": "3c2c015e2bcb745d",
+   "static/audio/listening/L4A-T1-W01-D59/q08.mp3": "59f4e3c67334e98a",
+   "static/audio/listening/L4A-T1-W01-D59/q09.mp3": "71fc1533518a8dde",
+   "static/audio/listening/L4A-T1-W01-D59/q10.mp3": "084fce37c6b932d7",
+   "static/audio/listening/L4A-T1-W01-D59/q11.mp3": "37515be8576a44f8",
+   "static/audio/listening/L4A-T1-W01-D59/q12.mp3": "efa2733801853836",
+   "static/audio/listening/L4A-T1-W01-D59/q13.mp3": "66e2936a4049af70",
+   "static/audio/listening/L4A-T1-W01-D59/q14.mp3": "1770d68b21ab13bd",
+   "static/audio/listening/L4A-T1-W01-D59/q15.mp3": "8006df93cefd27fa",
+   "static/audio/listening/L4A-T1-W01-D59/q16.mp3": "13fd46bef3126ff6",
+   "static/audio/listening/L4A-T1-W01-D59/q17.mp3": "2d7822cb45025e4f",
+   "static/audio/listening/L4A-T1-W01-D59/q18.mp3": "8426f7949b8e60a4",
+   "static/audio/listening/L4A-T1-W01-D59/q19.mp3": "133e3b594d904dc7",
+   "static/audio/listening/L4A-T1-W01-D59/q20.mp3": "0d39c3a2647bae6e",
+   "static/audio/listening/L4A-T1-W01-D59/p01.mp3": "64e764e1d928e05b"
+  },
+  "L4A-T1-W01-D60": {
+   "static/audio/listening/L4A-T1-W01-D60/hello.mp3": "aba9bb5a772dd0cb",
+   "static/audio/listening/L4A-T1-W01-D60/q01.mp3": "49b37fc38b894ef1",
+   "static/audio/listening/L4A-T1-W01-D60/q02.mp3": "aae0ff360a564901",
+   "static/audio/listening/L4A-T1-W01-D60/q03.mp3": "858d73c49379daca",
+   "static/audio/listening/L4A-T1-W01-D60/q04.mp3": "c6745810cc90d48d",
+   "static/audio/listening/L4A-T1-W01-D60/q05.mp3": "cf8441c721ec5132",
+   "static/audio/listening/L4A-T1-W01-D60/q06.mp3": "b2ae7cbea1357ca8",
+   "static/audio/listening/L4A-T1-W01-D60/q07.mp3": "f7e9d79874ac34ec",
+   "static/audio/listening/L4A-T1-W01-D60/q08.mp3": "de6058ba531c48f6",
+   "static/audio/listening/L4A-T1-W01-D60/q09.mp3": "c6ebfe510f63a198",
+   "static/audio/listening/L4A-T1-W01-D60/q10.mp3": "e3afe48ec5753a71",
+   "static/audio/listening/L4A-T1-W01-D60/q11.mp3": "769117c687fb7df0",
+   "static/audio/listening/L4A-T1-W01-D60/q12.mp3": "4d4202ea1dc04d47",
+   "static/audio/listening/L4A-T1-W01-D60/q13.mp3": "781c955093950938",
+   "static/audio/listening/L4A-T1-W01-D60/q14.mp3": "90b1831cb7d87333",
+   "static/audio/listening/L4A-T1-W01-D60/q15.mp3": "8a90f86499d38ca7",
+   "static/audio/listening/L4A-T1-W01-D60/q16.mp3": "132e46c37da9b034",
+   "static/audio/listening/L4A-T1-W01-D60/q17.mp3": "89ad92cd83659027",
+   "static/audio/listening/L4A-T1-W01-D60/q18.mp3": "85356112de33775c",
+   "static/audio/listening/L4A-T1-W01-D60/q19.mp3": "300dc0e825a6ac62",
+   "static/audio/listening/L4A-T1-W01-D60/q20.mp3": "d57beba52d86324b",
+   "static/audio/listening/L4A-T1-W01-D60/p01.mp3": "6ea2254cc253d1ab"
   }
  }
 }

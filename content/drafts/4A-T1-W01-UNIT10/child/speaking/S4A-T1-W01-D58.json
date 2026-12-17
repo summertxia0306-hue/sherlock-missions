@@ -1,0 +1,85 @@
+{
+  "course_id": "S4A-T1-W01-D58",
+  "pair_id": "4A-T1-W01-D58",
+  "study_pack": "4A-T1-W01-D58",
+  "course_version": "a87a2eee7e7a2795",
+  "title": "四上·第58课｜Unit 10 询问各地天气（口语）",
+  "week": 12,
+  "day": 3,
+  "course_type": "training",
+  "est_minutes": 12,
+  "questions": [
+    {
+      "id": 1,
+      "type": "repeat",
+      "text": "How’s the weather in Shanghai today?",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D58/q01.mp3"
+    },
+    {
+      "id": 2,
+      "type": "repeat",
+      "text": "It’s cold and rainy in Shanghai.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D58/q02.mp3"
+    },
+    {
+      "id": 3,
+      "type": "repeat",
+      "text": "It’s cold and windy in Shanghai.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D58/q03.mp3"
+    },
+    {
+      "id": 4,
+      "type": "repeat",
+      "text": "It’s nine degrees.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D58/q04.mp3"
+    },
+    {
+      "id": 5,
+      "type": "repeat",
+      "text": "It’s twenty-three degrees in Auckland.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D58/q05.mp3"
+    },
+    {
+      "id": 6,
+      "type": "repeat",
+      "text": "I can talk about the weather in different places.",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D58/q06.mp3"
+    },
+    {
+      "id": 7,
+      "type": "qa",
+      "hint": "用完整句回答：天气又暖和又晴朗。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D58/q07.mp3"
+    },
+    {
+      "id": 8,
+      "type": "qa",
+      "hint": "用完整句回答：天气又冷又多雨。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D58/q08.mp3"
+    },
+    {
+      "id": 9,
+      "type": "qa",
+      "hint": "用完整句回答：上海又冷又多风。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D58/q09.mp3"
+    },
+    {
+      "id": 10,
+      "type": "qa",
+      "hint": "用完整句回答：气温是九度。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D58/q10.mp3"
+    },
+    {
+      "id": 11,
+      "type": "qa",
+      "hint": "用完整句回答：气温是二十三度。",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D58/q11.mp3"
+    },
+    {
+      "id": 12,
+      "type": "qa",
+      "hint": "用完整句回答：今天上海天气怎么样？",
+      "audio_asset": "audio/speaking/S4A-T1-W01-D58/q12.mp3"
+    }
+  ]
+}

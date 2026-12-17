@@ -1,0 +1,224 @@
+{
+  "course_id": "L4A-T1-W01-D56",
+  "pair_id": "4A-T1-W01-D56",
+  "study_pack": "4A-T1-W01-D56",
+  "course_version": "a5c28ac43654527e",
+  "title": "四上·第56课｜Unit 10 天气词和喜欢的日子（听力）",
+  "week": 12,
+  "day": 1,
+  "course_type": "training",
+  "est_minutes": 12,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D56/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "rainy",
+            "snowy",
+            "sunny"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "windy",
+            "cloudy",
+            "sunny"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "windy",
+            "rainy",
+            "snowy"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "weather",
+            "degree",
+            "weather report"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 5,
+          "type": "sentence_judge",
+          "display": "Father likes sunny days. He runs in the sun.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q05.mp3"
+        },
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "Mother likes cloudy days. She listens to the rain.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "Brother likes windy days. He flies kites in the wind.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "Sister likes snowy days. She paints beautiful clouds.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 9,
+          "type": "question_response",
+          "options": [
+            "Rainy.",
+            "Cloudy.",
+            "Windy."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "question_response",
+          "options": [
+            "Mother.",
+            "Sister.",
+            "Father."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q10.mp3"
+        },
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "He listens to the rain.",
+            "He flies kites.",
+            "He plays in the snow."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "I paint beautiful clouds.",
+            "I run in the sun.",
+            "I play in the snow."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 13,
+          "type": "dialogue_choice",
+          "options": [
+            "She runs in the sun.",
+            "She listens to the rain.",
+            "She flies kites."
+          ],
+          "question_text": "What does Mother do on rainy days?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "dialogue_choice",
+          "options": [
+            "Windy days.",
+            "Snowy days.",
+            "Cloudy days."
+          ],
+          "question_text": "Which weather does Sister like?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "dialogue_choice",
+          "options": [
+            "He skis.",
+            "He runs.",
+            "He paints."
+          ],
+          "question_text": "What does he do on the snow?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q15.mp3"
+        },
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "Only rainy days.",
+            "Only cloudy days.",
+            "Different weather."
+          ],
+          "question_text": "What does the family enjoy?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D56/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D56/p01.mp3",
+      "questions": [
+        {
+          "id": 17,
+          "type": "passage_judge",
+          "statement": "Father likes sunny days."
+        },
+        {
+          "id": 18,
+          "type": "passage_judge",
+          "statement": "Mother paints beautiful clouds."
+        },
+        {
+          "id": 19,
+          "type": "passage_judge",
+          "statement": "Brother flies kites in the wind."
+        },
+        {
+          "id": 20,
+          "type": "passage_judge",
+          "statement": "The speaker likes rainy days best."
+        }
+      ]
+    }
+  ]
+}

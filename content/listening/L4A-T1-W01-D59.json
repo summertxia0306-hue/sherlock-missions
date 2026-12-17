@@ -1,0 +1,524 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D59",
+  "pair_id": "4A-T1-W01-D59",
+  "publication_status": "formal",
+  "week": 12,
+  "day": 4,
+  "scope": "4A Unit 10 p79-p85",
+  "difficulty": "L2",
+  "course_id": "L4A-T1-W01-D59",
+  "title": "四上·第59课｜Unit 10 动物天气预报员（听力）",
+  "course_type": "training",
+  "est_minutes": 21,
+  "scoring": {
+    "per_question": 4,
+    "total": 100
+  },
+  "test_audio": "static/audio/listening/L4A-T1-W01-D59/hello.mp3",
+  "test_transcript": [
+    [
+      "n",
+      "Hello! Can you hear me? Let us begin."
+    ]
+  ],
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p85·基础复练：天气词汇辨别",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "options": [
+            "weather report",
+            "heavy rain",
+            "weather reporter"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "weather reporter"
+            ]
+          ],
+          "id": 1,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q01.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p85·天气词汇辨别",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "options": [
+            "tortoise",
+            "lamb",
+            "spider"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "tortoise"
+            ]
+          ],
+          "id": 2,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q02.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p85·天气词汇辨别",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "options": [
+            "heavy rain",
+            "sign of rain",
+            "umbrella"
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "sign of rain"
+            ]
+          ],
+          "id": 3,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q03.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p85·天气词汇辨别",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "options": [
+            "fly low",
+            "take back",
+            "hurry home"
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "hurry home"
+            ]
+          ],
+          "id": 4,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q04.mp3"
+        },
+        {
+          "type": "word_choice",
+          "tag": "A主线·p79-p85·天气词汇辨别",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "options": [
+            "heavy rain",
+            "sunny day",
+            "cold wind"
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "heavy rain"
+            ]
+          ],
+          "id": 5,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p85·基础复练：信息对应",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "display": "Little Lamb is on his way to his grandparents’ house.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Little Lamb is on his way to his grandparents’ house."
+            ]
+          ],
+          "id": 6,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q06.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p85·信息对应",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "display": "Tortoise tells Little Lamb to take a kite with him.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "Tortoise tells Little Lamb to take an umbrella with him."
+            ]
+          ],
+          "id": 7,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q07.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p85·信息对应",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "display": "Little Lamb looks up, and there is no sign of rain.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Little Lamb looks up, and there is no sign of rain."
+            ]
+          ],
+          "id": 8,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q08.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p85·信息对应",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "display": "Dragonflies are flying high.",
+          "answer": "different",
+          "transcript": [
+            [
+              "n",
+              "Dragonflies are flying low."
+            ]
+          ],
+          "id": 9,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q09.mp3"
+        },
+        {
+          "type": "sentence_judge",
+          "tag": "A主线·p79-p85·信息对应",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "display": "Very soon, a heavy rain begins to fall.",
+          "answer": "same",
+          "transcript": [
+            [
+              "n",
+              "Very soon, a heavy rain begins to fall."
+            ]
+          ],
+          "id": 10,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p85·基础复练：句型与问答对应",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "options": [
+            "To school.",
+            "To his grandparents’ house.",
+            "To the park."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "n",
+              "Where is Little Lamb going at the beginning of the story?"
+            ]
+          ],
+          "id": 11,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q11.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p85·句型与问答对应",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "options": [
+            "An umbrella.",
+            "A coat.",
+            "A weather card."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "What does Tortoise tell Little Lamb to take?"
+            ]
+          ],
+          "id": 12,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q12.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p85·句型与问答对应",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "options": [
+            "A web.",
+            "Snow.",
+            "Some water."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "What is on Tortoise’s back before the rain comes?"
+            ]
+          ],
+          "id": 13,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q13.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p85·句型与问答对应",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Jumping out of the water.",
+            "Flying low.",
+            "Taking back their webs."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "n",
+              "What are the fishes doing before the rain comes?"
+            ]
+          ],
+          "id": 14,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q14.mp3"
+        },
+        {
+          "type": "question_response",
+          "tag": "A主线·p79-p85·句型与问答对应",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "options": [
+            "Flying low.",
+            "Jumping out of the water.",
+            "Taking back their webs."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "n",
+              "What are the spiders doing before the rain comes?"
+            ]
+          ],
+          "id": 15,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p85·基础复练：天气情境与细节",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "question_text": "Why is Little Lamb surprised at first?",
+          "options": [
+            "He cannot find his grandparents’ house.",
+            "He does not have a friend.",
+            "There is no sign of rain in the sky."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "My friend, you’d better take an umbrella with you."
+            ],
+            [
+              "m",
+              "I look up, but there is no sign of rain."
+            ],
+            [
+              "n",
+              "Question: Why is Little Lamb surprised at first?"
+            ]
+          ],
+          "id": 16,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q16.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p85·天气情境与细节",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "question_text": "How does Tortoise know rain is coming?",
+          "options": [
+            "He reads a weather card.",
+            "He has some water on his back.",
+            "He hears heavy rain."
+          ],
+          "answer": 1,
+          "transcript": [
+            [
+              "f",
+              "Look at the water on my back."
+            ],
+            [
+              "m",
+              "What does that mean?"
+            ],
+            [
+              "f",
+              "The rain is coming soon."
+            ],
+            [
+              "n",
+              "Question: How does Tortoise know rain is coming?"
+            ]
+          ],
+          "id": 17,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q17.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p85·天气情境与细节",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "question_text": "Which animal is flying low?",
+          "options": [
+            "Dragonflies.",
+            "Fishes.",
+            "Spiders."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "Look at the animal weather reporters around you."
+            ],
+            [
+              "m",
+              "Dragonflies are flying low, and fishes are jumping out of the water."
+            ],
+            [
+              "n",
+              "Question: Which animal is flying low?"
+            ]
+          ],
+          "id": 18,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q18.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p85·天气情境与细节",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "question_text": "What does Little Lamb understand now?",
+          "options": [
+            "It will be sunny soon.",
+            "The spiders are sleeping.",
+            "The rain is coming soon."
+          ],
+          "answer": 2,
+          "transcript": [
+            [
+              "f",
+              "And spiders are taking back their webs."
+            ],
+            [
+              "m",
+              "I see. The rain is coming soon."
+            ],
+            [
+              "n",
+              "Question: What does Little Lamb understand now?"
+            ]
+          ],
+          "id": 19,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q19.mp3"
+        },
+        {
+          "type": "dialogue_choice",
+          "tag": "A主线·p79-p85·天气情境与细节",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "question_text": "What happens soon after Little Lamb hurries home?",
+          "options": [
+            "A heavy rain begins to fall.",
+            "Snow begins to fall.",
+            "The wind stops."
+          ],
+          "answer": 0,
+          "transcript": [
+            [
+              "f",
+              "What does Little Lamb do at the end?"
+            ],
+            [
+              "m",
+              "He hurries home, and a heavy rain begins to fall."
+            ],
+            [
+              "n",
+              "Question: What happens soon after Little Lamb hurries home?"
+            ]
+          ],
+          "id": 20,
+          "audio": "static/audio/listening/L4A-T1-W01-D59/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "questions": [
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p85·短文取证",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "statement": "Tortoise tells Little Lamb to take an umbrella.",
+          "answer": "true",
+          "id": 21
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p85·短文取证",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "statement": "Little Lamb sees dark rain right away when he looks up.",
+          "answer": "false",
+          "id": 22
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p85·短文取证",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "statement": "Dragonflies are flying low before the rain.",
+          "answer": "true",
+          "id": 23
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p85·短文取证",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "statement": "Spiders are jumping out of the water.",
+          "answer": "false",
+          "id": 24
+        },
+        {
+          "type": "passage_judge",
+          "tag": "A主线·p79-p85·短文取证",
+          "parent_note": "确认版教材p79-p85主线或不增加新知识的同语境受控重组",
+          "statement": "Little Lamb hurries home before a heavy rain begins to fall.",
+          "answer": "true",
+          "id": 25
+        }
+      ],
+      "shared_audio": true,
+      "passage_audio": "static/audio/listening/L4A-T1-W01-D59/p01.mp3",
+      "passage_transcript": [
+        [
+          "n",
+          "Little Lamb is on his way to his grandparents’ house. Tortoise tells him to take an umbrella. Little Lamb looks up and sees no sign of rain. Tortoise shows the water on his back and points to the animal weather reporters around them. Dragonflies are flying low, fishes are jumping out of the water, and spiders are taking back their webs. Little Lamb says he sees, and he hurries home. Very soon, a heavy rain begins to fall."
+        ]
+      ]
+    }
+  ]
+}

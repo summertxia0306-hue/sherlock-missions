@@ -1,0 +1,105 @@
+{
+  "weekly_batch_id": "4A-T1-W01",
+  "study_pack": "4A-T1-W01-D57",
+  "pair_id": "4A-T1-W01-D57",
+  "publication_status": "formal",
+  "week": 12,
+  "day": 2,
+  "scope": "4A Unit 10 p79-p82",
+  "difficulty": "L1",
+  "course_id": "S4A-T1-W01-D57",
+  "title": "四上·第57课｜Unit 10 教室里的天气预报（口语）",
+  "course_type": "training",
+  "est_minutes": 10,
+  "preview_first_demo": true,
+  "questions": [
+    {
+      "type": "repeat",
+      "text": "Here is my weather report.",
+      "tag": "A主线·p79-p82·教材句型跟读",
+      "id": 1,
+      "audio": "static/audio/speaking/S4A-T1-W01-D57/q01.mp3",
+      "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s only five degrees in Shanghai.",
+      "tag": "A主线·p79-p82·教材句型跟读",
+      "id": 2,
+      "audio": "static/audio/speaking/S4A-T1-W01-D57/q02.mp3",
+      "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s cold and rainy.",
+      "tag": "A主线·p79-p82·教材句型跟读",
+      "id": 3,
+      "audio": "static/audio/speaking/S4A-T1-W01-D57/q03.mp3",
+      "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "Let me see.",
+      "tag": "A主线·p79-p82·教材句型跟读",
+      "id": 4,
+      "audio": "static/audio/speaking/S4A-T1-W01-D57/q04.mp3",
+      "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "How’s the weather in Auckland today?",
+      "tag": "A主线·p79-p82·教材句型跟读",
+      "id": 5,
+      "audio": "static/audio/speaking/S4A-T1-W01-D57/q05.mp3",
+      "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "repeat",
+      "text": "It’s warm and sunny.",
+      "tag": "A主线·p79-p82·教材句型跟读",
+      "id": 6,
+      "audio": "static/audio/speaking/S4A-T1-W01-D57/q06.mp3",
+      "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "What day is it in Shenshen’s weather report?",
+      "expected": "Today is Monday.",
+      "hint": "用完整句回答：今天是星期一。",
+      "tag": "A主线·p79-p82·基础复练：引导问答与信息对应",
+      "id": 7,
+      "audio": "static/audio/speaking/S4A-T1-W01-D57/q07.mp3",
+      "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "How’s the weather in Shanghai in Shenshen’s report?",
+      "expected": "It’s cold and rainy.",
+      "hint": "用完整句回答：天气又冷又多雨。",
+      "tag": "A主线·p79-p82·基础复练：引导问答与信息对应",
+      "id": 8,
+      "audio": "static/audio/speaking/S4A-T1-W01-D57/q08.mp3",
+      "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "How’s the weather in Auckland today?",
+      "expected": "It’s warm and sunny.",
+      "hint": "用完整句回答：天气又暖和又晴朗。",
+      "tag": "A主线·p79-p82·引导问答与信息对应",
+      "id": 9,
+      "audio": "static/audio/speaking/S4A-T1-W01-D57/q09.mp3",
+      "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组"
+    },
+    {
+      "type": "qa",
+      "question": "In James’s report, is it summer in Auckland?",
+      "expected": "Yes, it is.",
+      "hint": "用完整句回答：是的，那里是夏天。",
+      "tag": "A主线·p79-p82·引导问答与信息对应",
+      "id": 10,
+      "audio": "static/audio/speaking/S4A-T1-W01-D57/q10.mp3",
+      "parent_note": "确认版教材p79-p82主线或不增加新知识的同语境受控重组"
+    }
+  ]
+}

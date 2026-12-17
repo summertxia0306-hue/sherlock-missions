@@ -1,0 +1,224 @@
+{
+  "course_id": "L4A-T1-W01-D57",
+  "pair_id": "4A-T1-W01-D57",
+  "study_pack": "4A-T1-W01-D57",
+  "course_version": "8988a9caefa16f1a",
+  "title": "四上·第57课｜Unit 10 教室里的天气预报（听力）",
+  "week": 12,
+  "day": 2,
+  "course_type": "training",
+  "est_minutes": 14,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D57/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "different",
+            "today",
+            "weather"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "degree",
+            "weather",
+            "today"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "degree",
+            "different",
+            "today"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "today",
+            "sunny",
+            "rainy"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 5,
+          "type": "sentence_judge",
+          "display": "Shenshen and James are writing weather reports in class.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q05.mp3"
+        },
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "It is only five degrees in Shanghai. It is warm and sunny.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "Auckland is James’s hometown.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "It is cold and rainy in Auckland today.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 9,
+          "type": "question_response",
+          "options": [
+            "Weather reports.",
+            "Birthday letters.",
+            "Breakfast menus."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "question_response",
+          "options": [
+            "Monday.",
+            "Sunday.",
+            "Thursday."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q10.mp3"
+        },
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "23°C",
+            "9°C",
+            "5°C"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "Autumn.",
+            "Summer.",
+            "Winter."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 13,
+          "type": "dialogue_choice",
+          "options": [
+            "Her weather report.",
+            "Her song.",
+            "Her storybook."
+          ],
+          "question_text": "What does Shenshen show James?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "dialogue_choice",
+          "options": [
+            "He does not see it.",
+            "He changes it.",
+            "He likes it."
+          ],
+          "question_text": "What does James say about Shenshen’s report?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "dialogue_choice",
+          "options": [
+            "Shanghai.",
+            "Auckland.",
+            "London."
+          ],
+          "question_text": "Which city is James’s hometown?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q15.mp3"
+        },
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "23°C",
+            "5°C",
+            "4°C"
+          ],
+          "question_text": "What is the temperature in Auckland?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D57/q16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D57/p01.mp3",
+      "questions": [
+        {
+          "id": 17,
+          "type": "passage_judge",
+          "statement": "Shenshen and James are in class."
+        },
+        {
+          "id": 18,
+          "type": "passage_judge",
+          "statement": "It is warm and sunny in Shanghai."
+        },
+        {
+          "id": 19,
+          "type": "passage_judge",
+          "statement": "Auckland is James’s hometown."
+        },
+        {
+          "id": 20,
+          "type": "passage_judge",
+          "statement": "It is five degrees in Auckland."
+        }
+      ]
+    }
+  ]
+}

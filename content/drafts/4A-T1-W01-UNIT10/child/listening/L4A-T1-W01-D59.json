@@ -1,0 +1,266 @@
+{
+  "course_id": "L4A-T1-W01-D59",
+  "pair_id": "4A-T1-W01-D59",
+  "study_pack": "4A-T1-W01-D59",
+  "course_version": "52c2c22d4c0605cb",
+  "title": "四上·第59课｜Unit 10 动物天气预报员（听力）",
+  "week": 12,
+  "day": 4,
+  "course_type": "training",
+  "est_minutes": 21,
+  "test_audio_asset": "audio/listening/L4A-T1-W01-D59/hello.mp3",
+  "sections": [
+    {
+      "id": "word_discrimination",
+      "name": "听音选词",
+      "tip": "听录音，选出你听到的单词或短语",
+      "max_plays": 1,
+      "questions": [
+        {
+          "id": 1,
+          "type": "word_choice",
+          "options": [
+            "weather report",
+            "heavy rain",
+            "weather reporter"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q01.mp3"
+        },
+        {
+          "id": 2,
+          "type": "word_choice",
+          "options": [
+            "tortoise",
+            "lamb",
+            "spider"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q02.mp3"
+        },
+        {
+          "id": 3,
+          "type": "word_choice",
+          "options": [
+            "heavy rain",
+            "sign of rain",
+            "umbrella"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q03.mp3"
+        },
+        {
+          "id": 4,
+          "type": "word_choice",
+          "options": [
+            "fly low",
+            "take back",
+            "hurry home"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q04.mp3"
+        },
+        {
+          "id": 5,
+          "type": "word_choice",
+          "options": [
+            "heavy rain",
+            "sunny day",
+            "cold wind"
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sentence_meaning",
+      "name": "听句判断",
+      "tip": "听句子，判断和屏幕信息是否一致",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 6,
+          "type": "sentence_judge",
+          "display": "Little Lamb is on his way to his grandparents’ house.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q06.mp3"
+        },
+        {
+          "id": 7,
+          "type": "sentence_judge",
+          "display": "Tortoise tells Little Lamb to take a kite with him.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q07.mp3"
+        },
+        {
+          "id": 8,
+          "type": "sentence_judge",
+          "display": "Little Lamb looks up, and there is no sign of rain.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q08.mp3"
+        },
+        {
+          "id": 9,
+          "type": "sentence_judge",
+          "display": "Dragonflies are flying high.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q09.mp3"
+        },
+        {
+          "id": 10,
+          "type": "sentence_judge",
+          "display": "Very soon, a heavy rain begins to fall.",
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "question_response",
+      "name": "听问句选答语",
+      "tip": "听问句，选出最合适的回答",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 11,
+          "type": "question_response",
+          "options": [
+            "To school.",
+            "To his grandparents’ house.",
+            "To the park."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q11.mp3"
+        },
+        {
+          "id": 12,
+          "type": "question_response",
+          "options": [
+            "An umbrella.",
+            "A coat.",
+            "A weather card."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q12.mp3"
+        },
+        {
+          "id": 13,
+          "type": "question_response",
+          "options": [
+            "A web.",
+            "Snow.",
+            "Some water."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q13.mp3"
+        },
+        {
+          "id": 14,
+          "type": "question_response",
+          "options": [
+            "Jumping out of the water.",
+            "Flying low.",
+            "Taking back their webs."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q14.mp3"
+        },
+        {
+          "id": 15,
+          "type": "question_response",
+          "options": [
+            "Flying low.",
+            "Jumping out of the water.",
+            "Taking back their webs."
+          ],
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "听对话选答案",
+      "tip": "听连续对话和问题，选出正确答案",
+      "max_plays": 2,
+      "questions": [
+        {
+          "id": 16,
+          "type": "dialogue_choice",
+          "options": [
+            "He cannot find his grandparents’ house.",
+            "He does not have a friend.",
+            "There is no sign of rain in the sky."
+          ],
+          "question_text": "Why is Little Lamb surprised at first?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q16.mp3"
+        },
+        {
+          "id": 17,
+          "type": "dialogue_choice",
+          "options": [
+            "He reads a weather card.",
+            "He has some water on his back.",
+            "He hears heavy rain."
+          ],
+          "question_text": "How does Tortoise know rain is coming?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q17.mp3"
+        },
+        {
+          "id": 18,
+          "type": "dialogue_choice",
+          "options": [
+            "Dragonflies.",
+            "Fishes.",
+            "Spiders."
+          ],
+          "question_text": "Which animal is flying low?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q18.mp3"
+        },
+        {
+          "id": 19,
+          "type": "dialogue_choice",
+          "options": [
+            "It will be sunny soon.",
+            "The spiders are sleeping.",
+            "The rain is coming soon."
+          ],
+          "question_text": "What does Little Lamb understand now?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q19.mp3"
+        },
+        {
+          "id": 20,
+          "type": "dialogue_choice",
+          "options": [
+            "A heavy rain begins to fall.",
+            "Snow begins to fall.",
+            "The wind stops."
+          ],
+          "question_text": "What happens soon after Little Lamb hurries home?",
+          "audio_asset": "audio/listening/L4A-T1-W01-D59/q20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "听短文判断",
+      "tip": "先听完整短文，再判断每句话是否正确",
+      "max_plays": 3,
+      "shared_audio": true,
+      "passage_audio_asset": "audio/listening/L4A-T1-W01-D59/p01.mp3",
+      "questions": [
+        {
+          "id": 21,
+          "type": "passage_judge",
+          "statement": "Tortoise tells Little Lamb to take an umbrella."
+        },
+        {
+          "id": 22,
+          "type": "passage_judge",
+          "statement": "Little Lamb sees dark rain right away when he looks up."
+        },
+        {
+          "id": 23,
+          "type": "passage_judge",
+          "statement": "Dragonflies are flying low before the rain."
+        },
+        {
+          "id": 24,
+          "type": "passage_judge",
+          "statement": "Spiders are jumping out of the water."
+        },
+        {
+          "id": 25,
+          "type": "passage_judge",
+          "statement": "Little Lamb hurries home before a heavy rain begins to fall."
+        }
+      ]
+    }
+  ]
+}
