@@ -55,9 +55,14 @@ _UNIT8_AUDIO_BASES = (
 _UNIT9_AUDIO_BASES = (
     "https://raw.githubusercontent.com/summertxia0306-hue/sherlock-missions/3e625677f4b80f0e7bd6e2390e54ea74b0bef6c7/",
 )
+_UNIT10_AUDIO_BASES = (
+    "https://raw.githubusercontent.com/summertxia0306-hue/sherlock-missions/336f2a43cc266e6fee5680d05e8356538bb05ede/",
+)
 
 
 def _bases_for(repo_path):
+    if re.match(r"^static/audio/(?:listening/L|speaking/S)4A-T1-W01-D(?:56|57|58|59|60)/", repo_path):
+        return _UNIT10_AUDIO_BASES
     if re.match(r"^static/audio/(?:listening/L|speaking/S)4A-T1-W01-D5[1-5]/", repo_path):
         return _UNIT9_AUDIO_BASES
     if re.match(r"^static/audio/(?:listening/L|speaking/S)4A-T1-W01-D(?:46|47|48|49|50)/", repo_path):

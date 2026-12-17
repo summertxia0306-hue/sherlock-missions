@@ -1,0 +1,996 @@
+{
+  "startedAt": "2026-12-17T02:41:49.492Z",
+  "verifiedAt": "2026-12-17T02:42:06.910Z",
+  "host": "http://127.0.0.1:8760/",
+  "environment": "Windows_NT 10.0.26200 / headless Chromium 158.0.8127.109",
+  "release": null,
+  "audioRevision": "336f2a43cc266e6fee5680d05e8356538bb05ede",
+  "cataloguesChecked": 0,
+  "courses": [
+    {
+      "id": "L4A-T1-W01-D56",
+      "url": "http://127.0.0.1:8760/?course_id=L4A-T1-W01-D56",
+      "count": 20,
+      "playback": [
+        {
+          "file": "static/audio/listening/L4A-T1-W01-D56/hello.mp3",
+          "elapsedMs": 53,
+          "timeAtPlaying": 0.007849,
+          "currentTime": 0.106769,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/hello.mp3?v=8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c",
+          "used": 1
+        },
+        {
+          "file": "static/audio/listening/L4A-T1-W01-D56/q01.mp3",
+          "elapsedMs": 54,
+          "timeAtPlaying": 0,
+          "currentTime": 0.115316,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q01.mp3?v=a5185bc62fa8341150c261c36a8073bd15922c1131abcb2ebb8fc08cb0f666ad",
+          "used": 1
+        }
+      ]
+    },
+    {
+      "id": "S4A-T1-W01-D56",
+      "url": "http://127.0.0.1:8760/?course_id=S4A-T1-W01-D56",
+      "count": 10,
+      "playback": [
+        {
+          "file": "static/audio/speaking/S4A-T1-W01-D56/q01.mp3",
+          "elapsedMs": 97,
+          "timeAtPlaying": 0.015449,
+          "currentTime": 0.107177,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D56/q01.mp3?v=f2d4e6d96452d2895b3e05ad98a19d50ff343f9acb02264d59733d49e6179dd0",
+          "used": 1
+        }
+      ]
+    },
+    {
+      "id": "L4A-T1-W01-D57",
+      "url": "http://127.0.0.1:8760/?course_id=L4A-T1-W01-D57",
+      "count": 20,
+      "playback": [
+        {
+          "file": "static/audio/listening/L4A-T1-W01-D57/hello.mp3",
+          "elapsedMs": 90,
+          "timeAtPlaying": 0.013716,
+          "currentTime": 0.127509,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/hello.mp3?v=8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c",
+          "used": 1
+        },
+        {
+          "file": "static/audio/listening/L4A-T1-W01-D57/q01.mp3",
+          "elapsedMs": 45,
+          "timeAtPlaying": 0,
+          "currentTime": 0.102053,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q01.mp3?v=0afff9f23948d420dc5f10e169738c838229d0cf9609a694ab6dda27e69cd299",
+          "used": 1
+        }
+      ]
+    },
+    {
+      "id": "S4A-T1-W01-D57",
+      "url": "http://127.0.0.1:8760/?course_id=S4A-T1-W01-D57",
+      "count": 10,
+      "playback": [
+        {
+          "file": "static/audio/speaking/S4A-T1-W01-D57/q01.mp3",
+          "elapsedMs": 59,
+          "timeAtPlaying": 0.016631,
+          "currentTime": 0.137075,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D57/q01.mp3?v=81b023022656012c3c5361bdc2f60d0c1ea44787c6fc3ddcaf80d46d9553ca2f",
+          "used": 1
+        }
+      ]
+    },
+    {
+      "id": "L4A-T1-W01-D58",
+      "url": "http://127.0.0.1:8760/?course_id=L4A-T1-W01-D58",
+      "count": 20,
+      "playback": [
+        {
+          "file": "static/audio/listening/L4A-T1-W01-D58/hello.mp3",
+          "elapsedMs": 64,
+          "timeAtPlaying": 0,
+          "currentTime": 0.110198,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/hello.mp3?v=8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c",
+          "used": 1
+        },
+        {
+          "file": "static/audio/listening/L4A-T1-W01-D58/q01.mp3",
+          "elapsedMs": 43,
+          "timeAtPlaying": 0,
+          "currentTime": 0.092752,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q01.mp3?v=ed2bdea0c003698215a71e871291c79a4ec77226f1706a02a9659ce866598b4b",
+          "used": 1
+        }
+      ]
+    },
+    {
+      "id": "S4A-T1-W01-D58",
+      "url": "http://127.0.0.1:8760/?course_id=S4A-T1-W01-D58",
+      "count": 12,
+      "playback": [
+        {
+          "file": "static/audio/speaking/S4A-T1-W01-D58/q01.mp3",
+          "elapsedMs": 57,
+          "timeAtPlaying": 0,
+          "currentTime": 0.110075,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D58/q01.mp3?v=32688df76341048031f1d55282352419f6acf8af3e7084778881909f72220d39",
+          "used": 1
+        }
+      ]
+    },
+    {
+      "id": "L4A-T1-W01-D59",
+      "url": "http://127.0.0.1:8760/?course_id=L4A-T1-W01-D59",
+      "count": 25,
+      "playback": [
+        {
+          "file": "static/audio/listening/L4A-T1-W01-D59/hello.mp3",
+          "elapsedMs": 60,
+          "timeAtPlaying": 0,
+          "currentTime": 0.116076,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/hello.mp3?v=8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c",
+          "used": 1
+        },
+        {
+          "file": "static/audio/listening/L4A-T1-W01-D59/q01.mp3",
+          "elapsedMs": 56,
+          "timeAtPlaying": 0.000754,
+          "currentTime": 0.11036,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q01.mp3?v=2b710795e577027acb3defd32c72ae39201c2783a6eedc0394e03630363195d4",
+          "used": 1
+        }
+      ]
+    },
+    {
+      "id": "S4A-T1-W01-D59",
+      "url": "http://127.0.0.1:8760/?course_id=S4A-T1-W01-D59",
+      "count": 12,
+      "playback": [
+        {
+          "file": "static/audio/speaking/S4A-T1-W01-D59/q01.mp3",
+          "elapsedMs": 63,
+          "timeAtPlaying": 0.001907,
+          "currentTime": 0.113779,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D59/q01.mp3?v=b49c5c747b8d095461a180e0ee90034cd09fece6b162b7df0e5bf84feae9f52b",
+          "used": 1
+        }
+      ]
+    },
+    {
+      "id": "L4A-T1-W01-D60",
+      "url": "http://127.0.0.1:8760/?course_id=L4A-T1-W01-D60",
+      "count": 25,
+      "playback": [
+        {
+          "file": "static/audio/listening/L4A-T1-W01-D60/hello.mp3",
+          "elapsedMs": 70,
+          "timeAtPlaying": 0,
+          "currentTime": 0.124785,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/hello.mp3?v=8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c",
+          "used": 1
+        },
+        {
+          "file": "static/audio/listening/L4A-T1-W01-D60/q01.mp3",
+          "elapsedMs": 49,
+          "timeAtPlaying": 0,
+          "currentTime": 0.115776,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q01.mp3?v=3c0ebfab1b449acfcc53730f8e9257af0884314087afc1c2ad6f3ff64af95bb2",
+          "used": 1
+        }
+      ]
+    },
+    {
+      "id": "S4A-T1-W01-D60",
+      "url": "http://127.0.0.1:8760/?course_id=S4A-T1-W01-D60",
+      "count": 12,
+      "playback": [
+        {
+          "file": "static/audio/speaking/S4A-T1-W01-D60/q01.mp3",
+          "elapsedMs": 63,
+          "timeAtPlaying": 0.004926,
+          "currentTime": 0.108304,
+          "currentSrc": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D60/q01.mp3?v=5bc0614b7dafa430130ca62ae8876813219cf268dd308db9a047853c4d3cbb02",
+          "used": 1
+        }
+      ]
+    }
+  ],
+  "olderCourse": [
+    {
+      "id": "L4A-T1-W01-D55",
+      "file": "static/audio/listening/L4A-T1-W01-D55/hello.mp3",
+      "elapsedMs": 58,
+      "timeAtPlaying": 0.014153,
+      "currentTime": 0.129539,
+      "currentSrc": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D55/hello.mp3?v=8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c",
+      "used": 1
+    },
+    {
+      "id": "S4A-T1-W01-D55",
+      "count": 12,
+      "sha256": "f86316dd1792af2462006b34cf0100f478f57e77b4494a0494f6a98bb0bcec57"
+    }
+  ],
+  "fallbacks": [],
+  "sameOriginAudioShaMatches": 154,
+  "immutableBackupShaMatches": 0,
+  "pageErrors": 0,
+  "resultSubmissions": 0,
+  "recordings": 0,
+  "startedSpeakingAttempts": 0,
+  "files": [
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/hello.mp3",
+      "sha256": "8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/hello.mp3?v=8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q01.mp3",
+      "sha256": "a5185bc62fa8341150c261c36a8073bd15922c1131abcb2ebb8fc08cb0f666ad",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q01.mp3?v=a5185bc62fa8341150c261c36a8073bd15922c1131abcb2ebb8fc08cb0f666ad"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q02.mp3",
+      "sha256": "8f209a409aa54ed3b477a9c80075c810b788811e1abb0cd718e76765ff70cc33",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q02.mp3?v=8f209a409aa54ed3b477a9c80075c810b788811e1abb0cd718e76765ff70cc33"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q03.mp3",
+      "sha256": "4bd9f68e7aab5f3195305c330e1d52a690bb8015afaf0c3a9dc5cc29b0635c52",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q03.mp3?v=4bd9f68e7aab5f3195305c330e1d52a690bb8015afaf0c3a9dc5cc29b0635c52"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q04.mp3",
+      "sha256": "9d788cbe291f0af29a43fcf55c49d0950a5740293c9426b179641e5e46cc9fec",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q04.mp3?v=9d788cbe291f0af29a43fcf55c49d0950a5740293c9426b179641e5e46cc9fec"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q05.mp3",
+      "sha256": "9bd26389fe6ee0f0d8fb62268a9833a459b760f8cc462958180f1554c4fbac3f",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q05.mp3?v=9bd26389fe6ee0f0d8fb62268a9833a459b760f8cc462958180f1554c4fbac3f"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q06.mp3",
+      "sha256": "36623dc91224e122720ea9105a82d20300cd31294da0967c8fa8d89338a4e8ec",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q06.mp3?v=36623dc91224e122720ea9105a82d20300cd31294da0967c8fa8d89338a4e8ec"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q07.mp3",
+      "sha256": "01ceca533afef6aa4b707f0a24dc8b6260a8b34104bab0b1a08474c30e5fa4ae",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q07.mp3?v=01ceca533afef6aa4b707f0a24dc8b6260a8b34104bab0b1a08474c30e5fa4ae"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q08.mp3",
+      "sha256": "53db6b8a6afb0724b8423766a3b4a7b773762948cc69f205211c3099e75ff44f",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q08.mp3?v=53db6b8a6afb0724b8423766a3b4a7b773762948cc69f205211c3099e75ff44f"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q09.mp3",
+      "sha256": "8e85157e4be90eaf4bd8bafbde22cf97eeecaccb46ec79033642821e59ae50e6",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q09.mp3?v=8e85157e4be90eaf4bd8bafbde22cf97eeecaccb46ec79033642821e59ae50e6"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q10.mp3",
+      "sha256": "f988e1b0e2c5368ae92d96cebc8a59b34daa4ec23b4e5e286b3bd1403d207e98",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q10.mp3?v=f988e1b0e2c5368ae92d96cebc8a59b34daa4ec23b4e5e286b3bd1403d207e98"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q11.mp3",
+      "sha256": "ff5635d19719f6cba1b74be377d2656d14e80d2185ad4cb0bcd39050f0ac481b",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q11.mp3?v=ff5635d19719f6cba1b74be377d2656d14e80d2185ad4cb0bcd39050f0ac481b"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q12.mp3",
+      "sha256": "700c18f2389ce0c316647dc16345bc75f6a10c0422675118b3f4874bb9ed9014",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q12.mp3?v=700c18f2389ce0c316647dc16345bc75f6a10c0422675118b3f4874bb9ed9014"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q13.mp3",
+      "sha256": "b6e079957b7acbe52526fbb415ab82a4a454877e2212069505f7fab7683bf31b",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q13.mp3?v=b6e079957b7acbe52526fbb415ab82a4a454877e2212069505f7fab7683bf31b"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q14.mp3",
+      "sha256": "dcf561dcb36a3fc09f0e5c7fed4cb5c45a32251ea2a70ee24a612e8bfbdd364b",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q14.mp3?v=dcf561dcb36a3fc09f0e5c7fed4cb5c45a32251ea2a70ee24a612e8bfbdd364b"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q15.mp3",
+      "sha256": "81919e5d93f5f07e97c4005733b988a6d33a5e49f356dd54b14d16af331b8b33",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q15.mp3?v=81919e5d93f5f07e97c4005733b988a6d33a5e49f356dd54b14d16af331b8b33"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/q16.mp3",
+      "sha256": "af476794237bee21caa4747fb6b893351ec37bc4682f7abf3a64fe7b660e0993",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/q16.mp3?v=af476794237bee21caa4747fb6b893351ec37bc4682f7abf3a64fe7b660e0993"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D56/p01.mp3",
+      "sha256": "5d75544a949ed41c50fc7318cbd0019521402819987299d8eb52f2bc7120ec28",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D56/p01.mp3?v=5d75544a949ed41c50fc7318cbd0019521402819987299d8eb52f2bc7120ec28"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/hello.mp3",
+      "sha256": "8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/hello.mp3?v=8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q01.mp3",
+      "sha256": "0afff9f23948d420dc5f10e169738c838229d0cf9609a694ab6dda27e69cd299",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q01.mp3?v=0afff9f23948d420dc5f10e169738c838229d0cf9609a694ab6dda27e69cd299"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q02.mp3",
+      "sha256": "06cd23bad629f56646188bdf42419092f531420be63df06dfbc53af6726a0c9b",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q02.mp3?v=06cd23bad629f56646188bdf42419092f531420be63df06dfbc53af6726a0c9b"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q03.mp3",
+      "sha256": "863525016990d35e0b938523d2fdc5d8093766a4aa6e89c94c753cf0f39e7aa8",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q03.mp3?v=863525016990d35e0b938523d2fdc5d8093766a4aa6e89c94c753cf0f39e7aa8"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q04.mp3",
+      "sha256": "caab393231717c9817a493f1c4aed2e31fb38e6d20f14fd22fbe776dbdf78ab7",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q04.mp3?v=caab393231717c9817a493f1c4aed2e31fb38e6d20f14fd22fbe776dbdf78ab7"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q05.mp3",
+      "sha256": "dff4f9fa4a78388167ad07b20a97bc10efefd4fe6220d96454531554f522bc1f",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q05.mp3?v=dff4f9fa4a78388167ad07b20a97bc10efefd4fe6220d96454531554f522bc1f"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q06.mp3",
+      "sha256": "3f1e08e93de14701ea407c1a73298905783aac2c24049263a22a804ad36fbc22",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q06.mp3?v=3f1e08e93de14701ea407c1a73298905783aac2c24049263a22a804ad36fbc22"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q07.mp3",
+      "sha256": "972ffae9bedd71960c805e00d988835db1d9258ddfd80357e2e74a9c46e9cdcb",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q07.mp3?v=972ffae9bedd71960c805e00d988835db1d9258ddfd80357e2e74a9c46e9cdcb"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q08.mp3",
+      "sha256": "48ed41f653a491f7e3e65502f0a4932b6b3666b4ac135aef9813af77b75c8b6a",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q08.mp3?v=48ed41f653a491f7e3e65502f0a4932b6b3666b4ac135aef9813af77b75c8b6a"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q09.mp3",
+      "sha256": "ed22399a003435248df3650c38b5eaa858efd1219cff821af7c6d8357ad9ac0e",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q09.mp3?v=ed22399a003435248df3650c38b5eaa858efd1219cff821af7c6d8357ad9ac0e"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q10.mp3",
+      "sha256": "35cda505322947084752de8f557ced5cd4deb740c2a5c5bdb736b5c76e2adc17",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q10.mp3?v=35cda505322947084752de8f557ced5cd4deb740c2a5c5bdb736b5c76e2adc17"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q11.mp3",
+      "sha256": "325b6f4e13e9825c67013f26d362f25b7321aed45823bd732e4a54f3b30eaeca",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q11.mp3?v=325b6f4e13e9825c67013f26d362f25b7321aed45823bd732e4a54f3b30eaeca"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q12.mp3",
+      "sha256": "62511ae0b488f70f32343a2888761b7d0eb9cb5c9f57965d4d01999102781953",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q12.mp3?v=62511ae0b488f70f32343a2888761b7d0eb9cb5c9f57965d4d01999102781953"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q13.mp3",
+      "sha256": "3b44b84dffd71829960c699a82499f754b0b8c7c9361ebf59706fda91758789c",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q13.mp3?v=3b44b84dffd71829960c699a82499f754b0b8c7c9361ebf59706fda91758789c"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q14.mp3",
+      "sha256": "83aa63001b96d6208da70c3f787076dea910d2d20ec58c308dd59a1165dc4bda",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q14.mp3?v=83aa63001b96d6208da70c3f787076dea910d2d20ec58c308dd59a1165dc4bda"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q15.mp3",
+      "sha256": "3e4ae1aa1a8b6dff53d73d4caba6fbf233e345c7acc9793673aeaaf88251d00c",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q15.mp3?v=3e4ae1aa1a8b6dff53d73d4caba6fbf233e345c7acc9793673aeaaf88251d00c"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/q16.mp3",
+      "sha256": "c16012baf692b52aef6034bbaab73b66a17e71b9b8fa0e00d229fb51294ad878",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/q16.mp3?v=c16012baf692b52aef6034bbaab73b66a17e71b9b8fa0e00d229fb51294ad878"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D57/p01.mp3",
+      "sha256": "cbbaccda95617d188ae610215186dcbe6cdb568b208438ef1673f57e4f7b215d",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D57/p01.mp3?v=cbbaccda95617d188ae610215186dcbe6cdb568b208438ef1673f57e4f7b215d"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/hello.mp3",
+      "sha256": "8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/hello.mp3?v=8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q01.mp3",
+      "sha256": "ed2bdea0c003698215a71e871291c79a4ec77226f1706a02a9659ce866598b4b",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q01.mp3?v=ed2bdea0c003698215a71e871291c79a4ec77226f1706a02a9659ce866598b4b"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q02.mp3",
+      "sha256": "2c4a171815d181cfb25732930e91f780dd1cfb8b91b9476dcbb2a95c48648bb5",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q02.mp3?v=2c4a171815d181cfb25732930e91f780dd1cfb8b91b9476dcbb2a95c48648bb5"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q03.mp3",
+      "sha256": "62cc909a8e9f2e84c903199331f199129a892d4369b517fb7c1a75dd1d1747cc",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q03.mp3?v=62cc909a8e9f2e84c903199331f199129a892d4369b517fb7c1a75dd1d1747cc"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q04.mp3",
+      "sha256": "7e60d813eef186afb68e90d507d12e21f742dcddf9bc56c40b868463df06569e",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q04.mp3?v=7e60d813eef186afb68e90d507d12e21f742dcddf9bc56c40b868463df06569e"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q05.mp3",
+      "sha256": "3fdbaccc26ec911ba35aca17ccd8f77ab82fe73a79227c59eac27589c312bf57",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q05.mp3?v=3fdbaccc26ec911ba35aca17ccd8f77ab82fe73a79227c59eac27589c312bf57"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q06.mp3",
+      "sha256": "de6d2b7b87273fa13811f8820e6731c8a46ca1a41a44e345d3e3e0b936bd7621",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q06.mp3?v=de6d2b7b87273fa13811f8820e6731c8a46ca1a41a44e345d3e3e0b936bd7621"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q07.mp3",
+      "sha256": "f0cffe93fbed36201981fbb310c033487c47374e0972da4c51ea5eaae85dfbae",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q07.mp3?v=f0cffe93fbed36201981fbb310c033487c47374e0972da4c51ea5eaae85dfbae"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q08.mp3",
+      "sha256": "a0aa3b554abdee59d614a402858d9018156021598dfa7599ae47d7c452222877",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q08.mp3?v=a0aa3b554abdee59d614a402858d9018156021598dfa7599ae47d7c452222877"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q09.mp3",
+      "sha256": "e928a6de6a55f212801b56c1357d91252b8ee4a78175bc7203614b9a1b049a94",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q09.mp3?v=e928a6de6a55f212801b56c1357d91252b8ee4a78175bc7203614b9a1b049a94"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q10.mp3",
+      "sha256": "ef483281d6a1ddda8f2434d23da957c6299f07fd2fe25dc19cf23f6ae476ff8e",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q10.mp3?v=ef483281d6a1ddda8f2434d23da957c6299f07fd2fe25dc19cf23f6ae476ff8e"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q11.mp3",
+      "sha256": "2b37f6ad036e23205a27a3d3196b7abf80cf9e31a757b5c4be6da2a693ec5931",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q11.mp3?v=2b37f6ad036e23205a27a3d3196b7abf80cf9e31a757b5c4be6da2a693ec5931"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q12.mp3",
+      "sha256": "0ab3fa8568e2d707fe788e5c6243bfd04ef6c49a0936208b085c53569b20c12d",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q12.mp3?v=0ab3fa8568e2d707fe788e5c6243bfd04ef6c49a0936208b085c53569b20c12d"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q13.mp3",
+      "sha256": "7c42227e1b0afd4a7b9c12480029e1b3db13f45a2fde22f52cffe62d7e47489c",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q13.mp3?v=7c42227e1b0afd4a7b9c12480029e1b3db13f45a2fde22f52cffe62d7e47489c"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q14.mp3",
+      "sha256": "82b74c5cf9ade5db703a8d143df7d234e37e759756466efae5c6bddf89480a9c",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q14.mp3?v=82b74c5cf9ade5db703a8d143df7d234e37e759756466efae5c6bddf89480a9c"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q15.mp3",
+      "sha256": "e06a707d367511017624e9335489eeb8f227e2e569cf0106fba1fb54facfdf09",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q15.mp3?v=e06a707d367511017624e9335489eeb8f227e2e569cf0106fba1fb54facfdf09"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/q16.mp3",
+      "sha256": "517366859e307e6450d21fae6aac290ba0203b18aefe5dda90b5e3d6a2592c26",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/q16.mp3?v=517366859e307e6450d21fae6aac290ba0203b18aefe5dda90b5e3d6a2592c26"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D58/p01.mp3",
+      "sha256": "e40b348e7e515b6bc36600be6beea2f625451c60ef4dab5cd0340ce536cf3230",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D58/p01.mp3?v=e40b348e7e515b6bc36600be6beea2f625451c60ef4dab5cd0340ce536cf3230"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/hello.mp3",
+      "sha256": "8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/hello.mp3?v=8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q01.mp3",
+      "sha256": "2b710795e577027acb3defd32c72ae39201c2783a6eedc0394e03630363195d4",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q01.mp3?v=2b710795e577027acb3defd32c72ae39201c2783a6eedc0394e03630363195d4"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q02.mp3",
+      "sha256": "dd3226d61da6cfce3af939e72fc6d608d16bdfa4fa4af8a8f5fee064ed0fbabc",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q02.mp3?v=dd3226d61da6cfce3af939e72fc6d608d16bdfa4fa4af8a8f5fee064ed0fbabc"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q03.mp3",
+      "sha256": "65b231e961424c5709ae3da1542876d9cdf12d9d9945c781fe01e7be5ae424e1",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q03.mp3?v=65b231e961424c5709ae3da1542876d9cdf12d9d9945c781fe01e7be5ae424e1"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q04.mp3",
+      "sha256": "762ccb53bede94c3d3274460d3a86794721159efeb72205ca62088c1589591c9",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q04.mp3?v=762ccb53bede94c3d3274460d3a86794721159efeb72205ca62088c1589591c9"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q05.mp3",
+      "sha256": "fd4970c9049de03d8d5848aba70e67b7d2dc35e630569dfeb79a45ca013ad118",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q05.mp3?v=fd4970c9049de03d8d5848aba70e67b7d2dc35e630569dfeb79a45ca013ad118"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q06.mp3",
+      "sha256": "10029b147610952e195d332a3998b7468a394baf7edd0c41ebcf73e973c373ac",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q06.mp3?v=10029b147610952e195d332a3998b7468a394baf7edd0c41ebcf73e973c373ac"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q07.mp3",
+      "sha256": "63b6df50601cb9757290a6a4fd0d3be0358585afc363baee1fbe97f623188e58",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q07.mp3?v=63b6df50601cb9757290a6a4fd0d3be0358585afc363baee1fbe97f623188e58"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q08.mp3",
+      "sha256": "985558e5585d68626fc683d39e6c3ba1aaf0f3320ab308ffd8b6d253216eec90",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q08.mp3?v=985558e5585d68626fc683d39e6c3ba1aaf0f3320ab308ffd8b6d253216eec90"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q09.mp3",
+      "sha256": "41d4a902e2bce6a006047833810f9641752b91ef74736a2ece047a17a517b971",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q09.mp3?v=41d4a902e2bce6a006047833810f9641752b91ef74736a2ece047a17a517b971"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q10.mp3",
+      "sha256": "51813849f3917cfda512847f6445367b889275d9d623e92b164f1051558e5673",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q10.mp3?v=51813849f3917cfda512847f6445367b889275d9d623e92b164f1051558e5673"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q11.mp3",
+      "sha256": "c9ccabe4cbb52814df0c1e4d041900297ac69b8e9f781ca9c6ff025861012818",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q11.mp3?v=c9ccabe4cbb52814df0c1e4d041900297ac69b8e9f781ca9c6ff025861012818"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q12.mp3",
+      "sha256": "ee481a10eac786738631d5224f4daddafd14d516e5ad730924f7337f309a45a6",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q12.mp3?v=ee481a10eac786738631d5224f4daddafd14d516e5ad730924f7337f309a45a6"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q13.mp3",
+      "sha256": "f9140654d3f132ee4d089c85bedc55bb0678272494aaec6c9010a0db9c3fad63",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q13.mp3?v=f9140654d3f132ee4d089c85bedc55bb0678272494aaec6c9010a0db9c3fad63"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q14.mp3",
+      "sha256": "a192ad0c793b7d87493da48bd3b23d29629e07bce2c519d39a7bd86ec9257c3e",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q14.mp3?v=a192ad0c793b7d87493da48bd3b23d29629e07bce2c519d39a7bd86ec9257c3e"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q15.mp3",
+      "sha256": "487e69b1ca801baf42d2667e096d700feb3e3983e7200d92230febee5c430c22",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q15.mp3?v=487e69b1ca801baf42d2667e096d700feb3e3983e7200d92230febee5c430c22"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q16.mp3",
+      "sha256": "5a74121192f1beddfc8742588885bd38870ab4a0d3bd644e5bfafd5e4b463dbe",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q16.mp3?v=5a74121192f1beddfc8742588885bd38870ab4a0d3bd644e5bfafd5e4b463dbe"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q17.mp3",
+      "sha256": "e79dc3a9c2f63561ab7093b6ba45a902e7d212723f205edcaafe7a234f298353",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q17.mp3?v=e79dc3a9c2f63561ab7093b6ba45a902e7d212723f205edcaafe7a234f298353"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q18.mp3",
+      "sha256": "f761093b1f65417cb133ef630ba73679677792e4dc951450d25c59c707fca469",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q18.mp3?v=f761093b1f65417cb133ef630ba73679677792e4dc951450d25c59c707fca469"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q19.mp3",
+      "sha256": "8461c525f7a490669bdabda28c9d8c4a975c359edea568e4eec0f876fd975c29",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q19.mp3?v=8461c525f7a490669bdabda28c9d8c4a975c359edea568e4eec0f876fd975c29"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/q20.mp3",
+      "sha256": "332237f50cc9fbdd8fcf553f38f35e258bad2b2509b26c53b75b6278371674fb",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/q20.mp3?v=332237f50cc9fbdd8fcf553f38f35e258bad2b2509b26c53b75b6278371674fb"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D59/p01.mp3",
+      "sha256": "47da222958ed208145b24720ad61cdc76efaad747b8e7b8d439d4694f87200a4",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D59/p01.mp3?v=47da222958ed208145b24720ad61cdc76efaad747b8e7b8d439d4694f87200a4"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/hello.mp3",
+      "sha256": "8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/hello.mp3?v=8fbabcffedbf5ff608f1ae5e448417dd0ffa6a043bfae708255c42076ebbfa9c"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q01.mp3",
+      "sha256": "3c0ebfab1b449acfcc53730f8e9257af0884314087afc1c2ad6f3ff64af95bb2",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q01.mp3?v=3c0ebfab1b449acfcc53730f8e9257af0884314087afc1c2ad6f3ff64af95bb2"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q02.mp3",
+      "sha256": "2a8dbdcb672c92839db7e8a7863621012806032d92620518c4dc6256e2d96071",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q02.mp3?v=2a8dbdcb672c92839db7e8a7863621012806032d92620518c4dc6256e2d96071"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q03.mp3",
+      "sha256": "64948adb070497cea3f8202a42011b51128c1271dece6e163d41032fb3d8abbe",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q03.mp3?v=64948adb070497cea3f8202a42011b51128c1271dece6e163d41032fb3d8abbe"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q04.mp3",
+      "sha256": "4f00a9546a8c4c5e9a8067e6dc4358af0a0f44beaf708c957e8684052d9a1786",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q04.mp3?v=4f00a9546a8c4c5e9a8067e6dc4358af0a0f44beaf708c957e8684052d9a1786"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q05.mp3",
+      "sha256": "cf2a2278b3f53e88c2e60aea7a7397b14cfb800a048d8e98f3668db3b5234da0",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q05.mp3?v=cf2a2278b3f53e88c2e60aea7a7397b14cfb800a048d8e98f3668db3b5234da0"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q06.mp3",
+      "sha256": "5bc0614b7dafa430130ca62ae8876813219cf268dd308db9a047853c4d3cbb02",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q06.mp3?v=5bc0614b7dafa430130ca62ae8876813219cf268dd308db9a047853c4d3cbb02"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q07.mp3",
+      "sha256": "fe4774433d279b6e8dcabfcd57dc3535fc97df4219df8c19deca2caf4de7d856",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q07.mp3?v=fe4774433d279b6e8dcabfcd57dc3535fc97df4219df8c19deca2caf4de7d856"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q08.mp3",
+      "sha256": "76f45e4fb2d529099565b2eafc08a699b8b6cf0757346bb39ddbf859bfd2ad42",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q08.mp3?v=76f45e4fb2d529099565b2eafc08a699b8b6cf0757346bb39ddbf859bfd2ad42"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q09.mp3",
+      "sha256": "2d22d53d4ab65fe938f5aa02cb0f81bc093af3151955d0988b58ee40a27bc39e",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q09.mp3?v=2d22d53d4ab65fe938f5aa02cb0f81bc093af3151955d0988b58ee40a27bc39e"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q10.mp3",
+      "sha256": "1bb447d3d76981b845509a88c2a5ea20f6e1640f6865353fe2b14b12a4990117",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q10.mp3?v=1bb447d3d76981b845509a88c2a5ea20f6e1640f6865353fe2b14b12a4990117"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q11.mp3",
+      "sha256": "1572b8524f0117bee60f6785717abd9ce27e5a57a10b7d372db69c3d89b9ebeb",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q11.mp3?v=1572b8524f0117bee60f6785717abd9ce27e5a57a10b7d372db69c3d89b9ebeb"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q12.mp3",
+      "sha256": "71c3633d2c37609602f418d445afe70a2aa90df33bf7912c3019be62eded5c5a",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q12.mp3?v=71c3633d2c37609602f418d445afe70a2aa90df33bf7912c3019be62eded5c5a"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q13.mp3",
+      "sha256": "9b69910100325814e015eb22f228e9aa3a9345cd78537553805ca6b65a7749c7",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q13.mp3?v=9b69910100325814e015eb22f228e9aa3a9345cd78537553805ca6b65a7749c7"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q14.mp3",
+      "sha256": "5ad054cfd737346b2163a637eae59795f8847460474af4a687f8406259cabf05",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q14.mp3?v=5ad054cfd737346b2163a637eae59795f8847460474af4a687f8406259cabf05"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q15.mp3",
+      "sha256": "2209cd0f2bd35e2508242bc63407fa76f235a3c60c822f65238ae3e2ab346938",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q15.mp3?v=2209cd0f2bd35e2508242bc63407fa76f235a3c60c822f65238ae3e2ab346938"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q16.mp3",
+      "sha256": "8056d0cdaee30ac6efd6127aa39f31b4d69353b52f99b5674167ffac2d9ff81b",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q16.mp3?v=8056d0cdaee30ac6efd6127aa39f31b4d69353b52f99b5674167ffac2d9ff81b"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q17.mp3",
+      "sha256": "13f69258c1f5053ccba4a22ccd1d4d6a1b089a7849c532cc8a3001354881494f",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q17.mp3?v=13f69258c1f5053ccba4a22ccd1d4d6a1b089a7849c532cc8a3001354881494f"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q18.mp3",
+      "sha256": "b981d70a4a57c11a59f3063560f8974d1be47bbc55e29ed07b130b8387d0a1da",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q18.mp3?v=b981d70a4a57c11a59f3063560f8974d1be47bbc55e29ed07b130b8387d0a1da"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q19.mp3",
+      "sha256": "b9abbb9b1e4467e04d22ebcbcdcc182ecee8b87c260a568e05875ab3e93d97ca",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q19.mp3?v=b9abbb9b1e4467e04d22ebcbcdcc182ecee8b87c260a568e05875ab3e93d97ca"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/q20.mp3",
+      "sha256": "69618d57202c29187115648ec6e6927f247a23f339eb3b54aafff5a0a8884495",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/q20.mp3?v=69618d57202c29187115648ec6e6927f247a23f339eb3b54aafff5a0a8884495"
+    },
+    {
+      "file": "static/audio/listening/L4A-T1-W01-D60/p01.mp3",
+      "sha256": "f0e88baecaa2973c9a6b090cb6d61db4fef5c74ce0b3aee05dead66fcc051478",
+      "primary": "http://127.0.0.1:8760/app/static/audio/listening/L4A-T1-W01-D60/p01.mp3?v=f0e88baecaa2973c9a6b090cb6d61db4fef5c74ce0b3aee05dead66fcc051478"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D56/q01.mp3",
+      "sha256": "f2d4e6d96452d2895b3e05ad98a19d50ff343f9acb02264d59733d49e6179dd0",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D56/q01.mp3?v=f2d4e6d96452d2895b3e05ad98a19d50ff343f9acb02264d59733d49e6179dd0"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D56/q02.mp3",
+      "sha256": "39f042a07cfda31678424370911ed25b2056b9d6cc8040b7b56c7e8b51b9f7cb",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D56/q02.mp3?v=39f042a07cfda31678424370911ed25b2056b9d6cc8040b7b56c7e8b51b9f7cb"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D56/q03.mp3",
+      "sha256": "a3493a2f2bdf81d625605444dc5a866f65a0e531ebc28b0c61f793ef52448f43",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D56/q03.mp3?v=a3493a2f2bdf81d625605444dc5a866f65a0e531ebc28b0c61f793ef52448f43"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D56/q04.mp3",
+      "sha256": "5fd04630c2ade796070cd78b0c52c6a96cc0668ce09ef53ca1ec238f5ca9b5fa",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D56/q04.mp3?v=5fd04630c2ade796070cd78b0c52c6a96cc0668ce09ef53ca1ec238f5ca9b5fa"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D56/q05.mp3",
+      "sha256": "d8a2a0452dd896a06128cec978fefa0d92ea8bfc0a1281fd52de4a9bc73202ad",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D56/q05.mp3?v=d8a2a0452dd896a06128cec978fefa0d92ea8bfc0a1281fd52de4a9bc73202ad"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D56/q06.mp3",
+      "sha256": "89670880056b1b2f86296d5458f36a001f7d9bdf40b739aad8b1c3547dc90ab3",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D56/q06.mp3?v=89670880056b1b2f86296d5458f36a001f7d9bdf40b739aad8b1c3547dc90ab3"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D56/q07.mp3",
+      "sha256": "121c6f00c7ee1a8fb84a4b636b1e44524632802119f4de7bed709b60b36ab5ec",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D56/q07.mp3?v=121c6f00c7ee1a8fb84a4b636b1e44524632802119f4de7bed709b60b36ab5ec"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D56/q08.mp3",
+      "sha256": "2183cc13fcedfb4492df8c6cc0dd174d4a87d47d1470c602e5cca0d9d3d37b5f",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D56/q08.mp3?v=2183cc13fcedfb4492df8c6cc0dd174d4a87d47d1470c602e5cca0d9d3d37b5f"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D56/q09.mp3",
+      "sha256": "ff5635d19719f6cba1b74be377d2656d14e80d2185ad4cb0bcd39050f0ac481b",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D56/q09.mp3?v=ff5635d19719f6cba1b74be377d2656d14e80d2185ad4cb0bcd39050f0ac481b"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D56/q10.mp3",
+      "sha256": "d1b77165c12d8238338df877d18992ef3fb11f68b4f84ada373b7d41930920a3",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D56/q10.mp3?v=d1b77165c12d8238338df877d18992ef3fb11f68b4f84ada373b7d41930920a3"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D57/q01.mp3",
+      "sha256": "81b023022656012c3c5361bdc2f60d0c1ea44787c6fc3ddcaf80d46d9553ca2f",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D57/q01.mp3?v=81b023022656012c3c5361bdc2f60d0c1ea44787c6fc3ddcaf80d46d9553ca2f"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D57/q02.mp3",
+      "sha256": "cd2e7df60284cae55a81c260eb8a348d11ab0436fbb7d5afdef1277d0046cf26",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D57/q02.mp3?v=cd2e7df60284cae55a81c260eb8a348d11ab0436fbb7d5afdef1277d0046cf26"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D57/q03.mp3",
+      "sha256": "505b59740657d777c4072c9261b5dbe7c95ac7c1b97ca2d8e1e84c4fd946c24e",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D57/q03.mp3?v=505b59740657d777c4072c9261b5dbe7c95ac7c1b97ca2d8e1e84c4fd946c24e"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D57/q04.mp3",
+      "sha256": "85b6d2252da550715ac06ace2a9c40b3551529c80d19f955dd043a4591671cf1",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D57/q04.mp3?v=85b6d2252da550715ac06ace2a9c40b3551529c80d19f955dd043a4591671cf1"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D57/q05.mp3",
+      "sha256": "283c67a6c286426ce241a58d0aeaa2efafc310b5dc0ae2df01ed2ffdd221ae1a",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D57/q05.mp3?v=283c67a6c286426ce241a58d0aeaa2efafc310b5dc0ae2df01ed2ffdd221ae1a"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D57/q06.mp3",
+      "sha256": "01968d5b96b6ace1ad40ba67193b6ef8e131c3d4d1d03a59359ebb58b248d7c3",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D57/q06.mp3?v=01968d5b96b6ace1ad40ba67193b6ef8e131c3d4d1d03a59359ebb58b248d7c3"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D57/q07.mp3",
+      "sha256": "35cda505322947084752de8f557ced5cd4deb740c2a5c5bdb736b5c76e2adc17",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D57/q07.mp3?v=35cda505322947084752de8f557ced5cd4deb740c2a5c5bdb736b5c76e2adc17"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D57/q08.mp3",
+      "sha256": "519af9391f308775d61bfebf9dc0ac32b9d5915a13d68a4fae830932e424ca24",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D57/q08.mp3?v=519af9391f308775d61bfebf9dc0ac32b9d5915a13d68a4fae830932e424ca24"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D57/q09.mp3",
+      "sha256": "283c67a6c286426ce241a58d0aeaa2efafc310b5dc0ae2df01ed2ffdd221ae1a",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D57/q09.mp3?v=283c67a6c286426ce241a58d0aeaa2efafc310b5dc0ae2df01ed2ffdd221ae1a"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D57/q10.mp3",
+      "sha256": "0e3b5644785dbab3a3518757ab1fb860f9b5e048c1976e36ec18640cb74c0e35",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D57/q10.mp3?v=0e3b5644785dbab3a3518757ab1fb860f9b5e048c1976e36ec18640cb74c0e35"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D58/q01.mp3",
+      "sha256": "32688df76341048031f1d55282352419f6acf8af3e7084778881909f72220d39",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D58/q01.mp3?v=32688df76341048031f1d55282352419f6acf8af3e7084778881909f72220d39"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D58/q02.mp3",
+      "sha256": "d80b26882b1b1aeaae9eb764e17b103a57d3edb31cd481415e36b7b814c9b4f8",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D58/q02.mp3?v=d80b26882b1b1aeaae9eb764e17b103a57d3edb31cd481415e36b7b814c9b4f8"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D58/q03.mp3",
+      "sha256": "fc210ceeb412a357c0edaaeb4962c8d7d104195c6c78ae6d1389b72669e1cdc6",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D58/q03.mp3?v=fc210ceeb412a357c0edaaeb4962c8d7d104195c6c78ae6d1389b72669e1cdc6"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D58/q04.mp3",
+      "sha256": "5c8ea6b5f0322c067f1a9912ddcc75a264d547513b3b8523105b6e06c11cf277",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D58/q04.mp3?v=5c8ea6b5f0322c067f1a9912ddcc75a264d547513b3b8523105b6e06c11cf277"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D58/q05.mp3",
+      "sha256": "04676d27c462b260bdd151e623c54c9b55c3a2c9ca3b455642e8465dc258caf9",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D58/q05.mp3?v=04676d27c462b260bdd151e623c54c9b55c3a2c9ca3b455642e8465dc258caf9"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D58/q06.mp3",
+      "sha256": "957bbe34dc1f48b178e4f538d11717ba807ab5cfcdce5a31c54d0e41ccf16d85",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D58/q06.mp3?v=957bbe34dc1f48b178e4f538d11717ba807ab5cfcdce5a31c54d0e41ccf16d85"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D58/q07.mp3",
+      "sha256": "283c67a6c286426ce241a58d0aeaa2efafc310b5dc0ae2df01ed2ffdd221ae1a",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D58/q07.mp3?v=283c67a6c286426ce241a58d0aeaa2efafc310b5dc0ae2df01ed2ffdd221ae1a"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D58/q08.mp3",
+      "sha256": "331d9c185feb74b76e893e3ea2c619d2bea7272c55fb9334e408cd3b7a93fae9",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D58/q08.mp3?v=331d9c185feb74b76e893e3ea2c619d2bea7272c55fb9334e408cd3b7a93fae9"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D58/q09.mp3",
+      "sha256": "b9055c96182e45d7fb997242ff7eb437e5c4139fac88fa910d9f2da9c62cc8e7",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D58/q09.mp3?v=b9055c96182e45d7fb997242ff7eb437e5c4139fac88fa910d9f2da9c62cc8e7"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D58/q10.mp3",
+      "sha256": "2b37f6ad036e23205a27a3d3196b7abf80cf9e31a757b5c4be6da2a693ec5931",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D58/q10.mp3?v=2b37f6ad036e23205a27a3d3196b7abf80cf9e31a757b5c4be6da2a693ec5931"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D58/q11.mp3",
+      "sha256": "48a04cb66ea3eb58c5919e8827f30243376d3a892c78a0cb6268b37cbe79df4c",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D58/q11.mp3?v=48a04cb66ea3eb58c5919e8827f30243376d3a892c78a0cb6268b37cbe79df4c"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D58/q12.mp3",
+      "sha256": "4c87f10df391abe8590162716a1c5ed1e29d52550abd423a43d88ad607a89aed",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D58/q12.mp3?v=4c87f10df391abe8590162716a1c5ed1e29d52550abd423a43d88ad607a89aed"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D59/q01.mp3",
+      "sha256": "b49c5c747b8d095461a180e0ee90034cd09fece6b162b7df0e5bf84feae9f52b",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D59/q01.mp3?v=b49c5c747b8d095461a180e0ee90034cd09fece6b162b7df0e5bf84feae9f52b"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D59/q02.mp3",
+      "sha256": "1e0a397e826ede55a8a0a5b6bc424a1124001013f63c1d5735b387ca0f3465fc",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D59/q02.mp3?v=1e0a397e826ede55a8a0a5b6bc424a1124001013f63c1d5735b387ca0f3465fc"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D59/q03.mp3",
+      "sha256": "0bdcfa829db0f7d7c81ff3b0ce7165e7de8178cc99169df9234bcf69eaf7184c",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D59/q03.mp3?v=0bdcfa829db0f7d7c81ff3b0ce7165e7de8178cc99169df9234bcf69eaf7184c"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D59/q04.mp3",
+      "sha256": "41d4a902e2bce6a006047833810f9641752b91ef74736a2ece047a17a517b971",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D59/q04.mp3?v=41d4a902e2bce6a006047833810f9641752b91ef74736a2ece047a17a517b971"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D59/q05.mp3",
+      "sha256": "19889d67c7b665709fbe00e95e84df6a5ae3d9cf02955b5840d5b9e621570d5a",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D59/q05.mp3?v=19889d67c7b665709fbe00e95e84df6a5ae3d9cf02955b5840d5b9e621570d5a"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D59/q06.mp3",
+      "sha256": "8e883a67c0aefd545497713a5cca359a43e6ee3e76822f8a66cd41ef5b5bf713",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D59/q06.mp3?v=8e883a67c0aefd545497713a5cca359a43e6ee3e76822f8a66cd41ef5b5bf713"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D59/q07.mp3",
+      "sha256": "61702992866dbe4b84d6facc3b569026e702ad3a8f982378f9c4073f538e6bd7",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D59/q07.mp3?v=61702992866dbe4b84d6facc3b569026e702ad3a8f982378f9c4073f538e6bd7"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D59/q08.mp3",
+      "sha256": "da4d4bfac170e5cf9491a381be6f617b4f9a5981709b1555ee074d427585cd43",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D59/q08.mp3?v=da4d4bfac170e5cf9491a381be6f617b4f9a5981709b1555ee074d427585cd43"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D59/q09.mp3",
+      "sha256": "20024921861d9edf548da85128e8faf9ef4c235fadbb993e14b07c1b6b462d44",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D59/q09.mp3?v=20024921861d9edf548da85128e8faf9ef4c235fadbb993e14b07c1b6b462d44"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D59/q10.mp3",
+      "sha256": "381e810a19a0d53f0d5da9d5de794d9e8cff9ea7aacffc93e70594bf87e16d2d",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D59/q10.mp3?v=381e810a19a0d53f0d5da9d5de794d9e8cff9ea7aacffc93e70594bf87e16d2d"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D59/q11.mp3",
+      "sha256": "af05a7f705ace658e2662db6ff6fd32d876b7b55443e6c018ce20b5af0ff6de9",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D59/q11.mp3?v=af05a7f705ace658e2662db6ff6fd32d876b7b55443e6c018ce20b5af0ff6de9"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D59/q12.mp3",
+      "sha256": "aa02098fd4b70a2779e2c10cc03732ee4e968050becd0ee35b1cbbea933717a0",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D59/q12.mp3?v=aa02098fd4b70a2779e2c10cc03732ee4e968050becd0ee35b1cbbea933717a0"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D60/q01.mp3",
+      "sha256": "5bc0614b7dafa430130ca62ae8876813219cf268dd308db9a047853c4d3cbb02",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D60/q01.mp3?v=5bc0614b7dafa430130ca62ae8876813219cf268dd308db9a047853c4d3cbb02"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D60/q02.mp3",
+      "sha256": "22e4b093e2fbaf7487bcb57258be132898e686339be807ac08f75524381711bd",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D60/q02.mp3?v=22e4b093e2fbaf7487bcb57258be132898e686339be807ac08f75524381711bd"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D60/q03.mp3",
+      "sha256": "bb24b367911d511c4693d89a7b2c26ade431e38b8bdf3727afc05a353118a9c8",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D60/q03.mp3?v=bb24b367911d511c4693d89a7b2c26ade431e38b8bdf3727afc05a353118a9c8"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D60/q04.mp3",
+      "sha256": "76f45e4fb2d529099565b2eafc08a699b8b6cf0757346bb39ddbf859bfd2ad42",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D60/q04.mp3?v=76f45e4fb2d529099565b2eafc08a699b8b6cf0757346bb39ddbf859bfd2ad42"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D60/q05.mp3",
+      "sha256": "43ff1fe5583f1a8f1176b369f4b41fa4e440b17161b21c1415aba6e3d4d6c116",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D60/q05.mp3?v=43ff1fe5583f1a8f1176b369f4b41fa4e440b17161b21c1415aba6e3d4d6c116"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D60/q06.mp3",
+      "sha256": "88db7ae1af6b86114ff354aa6346cb1b9e89f07b836f2b94d9e61b9c0e889ab7",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D60/q06.mp3?v=88db7ae1af6b86114ff354aa6346cb1b9e89f07b836f2b94d9e61b9c0e889ab7"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D60/q07.mp3",
+      "sha256": "650e15f2748d6aed7893ce56d776feb7a609a1af58278814aef3b555bd3dfe75",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D60/q07.mp3?v=650e15f2748d6aed7893ce56d776feb7a609a1af58278814aef3b555bd3dfe75"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D60/q08.mp3",
+      "sha256": "2ddaa415a6d23f9f77270aeb5f2b0298083a8669de8198de1e467aa34d502d87",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D60/q08.mp3?v=2ddaa415a6d23f9f77270aeb5f2b0298083a8669de8198de1e467aa34d502d87"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D60/q09.mp3",
+      "sha256": "51942c03abf1bea1cf148e86065ce62e5d7a16ed1720c3383ad70e390c07214f",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D60/q09.mp3?v=51942c03abf1bea1cf148e86065ce62e5d7a16ed1720c3383ad70e390c07214f"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D60/q10.mp3",
+      "sha256": "dcc5ada4badb242bc79065fb8b6fea181dce74f943cba507e60a5316dc9b3adf",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D60/q10.mp3?v=dcc5ada4badb242bc79065fb8b6fea181dce74f943cba507e60a5316dc9b3adf"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D60/q11.mp3",
+      "sha256": "9fc08e912d1a2d0b269fa005dc0d1dd2ceb107050c303d7e0a300d09732e7a59",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D60/q11.mp3?v=9fc08e912d1a2d0b269fa005dc0d1dd2ceb107050c303d7e0a300d09732e7a59"
+    },
+    {
+      "file": "static/audio/speaking/S4A-T1-W01-D60/q12.mp3",
+      "sha256": "b507c3e1ce0b81a9331b4aeab5c3606df3fbabd1a999016ae135ef4a4f0dedf4",
+      "primary": "http://127.0.0.1:8760/app/static/audio/speaking/S4A-T1-W01-D60/q12.mp3?v=b507c3e1ce0b81a9331b4aeab5c3606df3fbabd1a999016ae135ef4a4f0dedf4"
+    }
+  ]
+}

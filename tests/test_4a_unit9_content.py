@@ -112,7 +112,7 @@ class Unit9Tests(unittest.TestCase):
                 self.assertEqual(backup, audio.audio_url(path))
         for module, prefix in (("listening", "L"), ("speaking", "S")):
             self.assertIn("fdc7f23f", audio.audio_url(f"static/audio/{module}/{prefix}4A-T1-W01-D50/q01.mp3"))
-            self.assertIn("b5dbb07a", audio.audio_url(f"static/audio/{module}/{prefix}4A-T1-W01-D56/q01.mp3"))
+            self.assertIn("b5dbb07a", audio.audio_url(f"static/audio/{module}/{prefix}4A-T1-W01-D61/q01.mp3"))
 
     def test_hot_reload_refreshes_empty_u9_route_and_keeps_components(self):
         player = audio._component
